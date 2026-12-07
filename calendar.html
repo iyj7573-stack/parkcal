@@ -10,27 +10,62 @@ button{font-weight:bold;cursor:pointer}label{display:block;font-weight:bold;marg
 .grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.grid div.w{text-align:center;font-weight:bold}
 .day{min-height:84px;padding:3px;border-radius:8px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:17px;border:1px solid var(--line)}
 .day.today{border:3px solid #1a1a1a}.day.sel{background:#e8f1fb}.t{font-size:13px;border-radius:6px;padding:0 3px;font-weight:bold;line-height:1.5;white-space:nowrap}
-.o{background:#2e7d32;color:#fff}.c{background:#dcdcdc;color:#222}.s{background:#ffd8a8;color:#5c3200}@media(max-width:520px){.t{font-size:11px;padding:0 1px;letter-spacing:-.5px}.day{padding:2px 0}}</style></head><body><div class="wrap"><nav class="nav"><a href="index.html">구장 찾기</a><a href="calendar.html">월 달력</a><a href="changes.html">변경사항</a><a href="report.html">틀린 정보 알리기</a></nav><h1>예약·휴장 월 달력</h1><label for="c">구장 고르기</label><select id="c"></select>
+.o{background:#2e7d32;color:#fff}.c{background:#dcdcdc;color:#222}.s{background:#ffd8a8;color:#5c3200}@media(max-width:520px){.t{font-size:11px;padding:0 1px;letter-spacing:-.5px}.day{padding:2px 0}}.regions{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:6px;margin:10px 0}.regions button{padding:6px 0;font-size:18px;min-height:46px;color:var(--green);white-space:nowrap}.regions button[aria-pressed=true]{background:var(--green);color:#fff}
+.picker{display:none;flex-direction:column;background:#fafaf7;padding:12px;gap:8px}.picker.open{display:flex;position:fixed;inset:0;z-index:10}
+.phead{display:flex;justify-content:space-between;align-items:center;order:1}.phead b{font-size:23px}.phead button{width:auto;padding:8px 16px}
+.picker .regions{order:2;display:flex;flex-wrap:nowrap;overflow-x:auto;margin:0;flex:none;padding-bottom:4px}.picker .regions button{flex:0 0 auto;width:auto;padding:6px 16px}
+#q{order:3;flex:none}.clist{order:4;flex:1;min-height:0;overflow-y:auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 12px}
+.clist label{display:flex;gap:10px;align-items:center;margin:0;padding:10px 0;border-bottom:1px solid #eee;font-weight:normal;cursor:pointer}.clist label:last-child{border:0}
+.clist input{width:24px;height:24px;flex:none;accent-color:var(--green)}
+.pbar{order:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;flex:none}.pbar b{flex:1 0 100%}.pbar button{flex:1;width:auto;padding:10px 6px}#apply{background:var(--green);color:#fff}
+#openPick{background:var(--green);color:#fff;margin-top:6px}#now{margin:8px 0 0;color:#555}
+@media(min-width:900px){.wrap{max-width:1180px}.cols{display:grid;grid-template-columns:340px minmax(0,1fr);gap:20px;align-items:start}
+.picker,.picker.open{display:flex;position:sticky;top:10px;height:calc(100vh - 20px);min-height:620px;inset:auto;border:1px solid var(--line);border-radius:14px;z-index:auto}
+#closePick,#openPick{display:none}#q{order:2}.picker .regions{order:3;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible}.picker .regions button{width:100%;padding:4px 0;min-height:38px;font-size:16px}}
+</style></head><body><div class="wrap"><nav class="nav"><a href="index.html">구장 찾기</a><a href="calendar.html">월 달력</a><a href="changes.html">변경사항</a><a href="report.html">틀린 정보 알리기</a></nav><h1>예약·휴장 월 달력</h1><div class="cols">
+<aside class="picker" id="picker" aria-label="구장 고르기"><div class="phead"><b>구장 고르기</b><button id="closePick" type="button">닫기</button></div>
+<input type="search" id="q" placeholder="구장 이름 검색" aria-label="구장 이름 검색" autocomplete="off"><nav class="regions" id="r" aria-label="지역 선택"></nav>
+<div class="clist" id="list"></div><div class="pbar"><b id="count"></b><button id="all" type="button">전체 선택/해제</button><button id="apply" type="button">적용</button></div></aside>
+<main><button id="openPick" type="button">구장 고르기</button><p id="now"></p>
 <div class="head"><button id="prev">이전 달</button><b id="m"></b><button id="next">다음 달</button></div>
 <p><span class="t o">열림</span> 예약 여는 날 <span class="t c">휴장</span> 정기 휴장·이용 불가 <span class="t s">기간</span> 임시·계절 휴장</p>
 <div class="grid" id="g"></div><div class="box" id="d">날짜를 누르면 구장이 보여요.</div>
-<p><small>날짜가 확인된 일정만 표시해요. 표시가 없다고 꼭 문을 연다는 뜻은 아니에요. 공휴일·명절 휴장, 날짜가 정해지지 않은 잔디 휴장, 날씨 휴장은 구장에 전화로 확인하세요.</small></p></div><script src="data/courses.js"></script><script src="common.js"></script><script>(function(){
-var L=window.COURSES.courses, sel=document.getElementById("c"), now=new Date(), y=now.getFullYear(), m=now.getMonth(), picked=null;
-sel.innerHTML='<option value="">전체 구장</option>'+L.map(function(c){return '<option value="'+c.id+'">'+PG.esc(c.name)+'</option>';}).join("");
-sel.value=(location.search.match(/c=([\w-]+)/)||[])[1]||"";
+<p><small>날짜가 확인된 일정만 표시해요. 표시가 없다고 꼭 문을 연다는 뜻은 아니에요. 공휴일·명절 휴장, 날짜가 정해지지 않은 잔디 휴장, 날씨 휴장은 구장에 전화로 확인하세요.</small></p></main></div></div><script src="data/courses.js"></script><script src="common.js"></script><script>(function(){
+var L=window.COURSES.courses, now=new Date(), y=now.getFullYear(), m=now.getMonth(), picked=null;
+function $(i){return document.getElementById(i);}
+var ids=L.map(function(c){return c.id;}), one=(location.search.match(/[?&]c=([\w-]+)/)||[])[1], applied=null;
+if(one&&ids.indexOf(one)>=0)applied=[one];
+if(!applied){try{applied=JSON.parse(sessionStorage.getItem("pg-cal"));}catch(e){}}
+if(!Array.isArray(applied))applied=ids.slice();
+function toSet(a){var o={};a.forEach(function(i){o[i]=1;});return o;}
+var on=toSet(applied), draft=toSet(applied), region="전체";
+function shown(){var q=$("q").value.replace(/\s+/g,"").toLowerCase();return L.filter(function(c){return (region==="전체"||c.province===region)&&(!q||c.name.replace(/\s+/g,"").toLowerCase().indexOf(q)>=0);});}
+function count(){$("count").textContent="선택 "+Object.keys(draft).length+"곳";}
+function drawList(){[].forEach.call($("r").children,function(b){b.setAttribute("aria-pressed",b.textContent===region?"true":"false");});
+var v=shown();$("list").innerHTML=v.length?v.map(function(c){return '<label><input type="checkbox" value="'+c.id+'"'+(draft[c.id]?" checked":"")+'><span>'+PG.esc(c.name)+'</span></label>';}).join(""):"<p>해당 지역에 등록된 구장이 없습니다</p>";count();}
+PG.REGIONS.forEach(function(r){var b=document.createElement("button");b.type="button";b.textContent=r;b.onclick=function(){region=r;drawList();$("list").scrollTop=0;};$("r").appendChild(b);});
+$("q").oninput=drawList;
+$("list").onchange=function(e){if(e.target.checked)draft[e.target.value]=1;else delete draft[e.target.value];count();};
+$("all").onclick=function(){var v=shown(),full=v.every(function(c){return draft[c.id];});v.forEach(function(c){if(full)delete draft[c.id];else draft[c.id]=1;});drawList();};
+function close(){$("picker").classList.remove("open");document.body.style.overflow="";}
+$("openPick").onclick=function(){draft=toSet(Object.keys(on));drawList();$("picker").classList.add("open");document.body.style.overflow="hidden";};
+$("closePick").onclick=function(){draft=toSet(Object.keys(on));close();drawList();};
+function summary(){var n=Object.keys(on).length;$("now").textContent=n===L.length?"전체 구장 "+n+"곳을 보고 있어요.":n?"선택한 구장 "+n+"곳을 보고 있어요.":"선택한 구장이 없어요. 구장을 고르고 '적용'을 눌러 주세요.";}
+$("apply").onclick=function(){on=toSet(Object.keys(draft));try{sessionStorage.setItem("pg-cal",JSON.stringify(Object.keys(on)));}catch(e){}
+if(location.search)history.replaceState(null,"",location.pathname);close();summary();draw();};
 function key(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);}
-function events(d){var k=key(d),out=[];L.forEach(function(c){if(sel.value&&c.id!==sel.value)return;
+function events(d){var k=key(d),out=[];L.forEach(function(c){if(!on[c.id])return;
 (c.open_schedule||[]).forEach(function(o){if(String(o.opens).slice(0,10)===k)out.push(["o",c,"예약 열림 "+String(o.opens).slice(11,16)+" · "+o.for,o.src]);});
 var cd=c.closed_days; if(cd&&!PG.pending(cd)&&cd.src&&(cd.days||[]).indexOf(d.getDay())>=0)out.push(["c",c,cd.v.split("\n")[0],cd.src]);
 (c.closures||[]).forEach(function(x){if(k>=x.from&&k<=x.to)out.push([x.title.indexOf("정기")===0?"c":"s",c,x.title,x.src]);});});return out;}
 function detail(){var box=document.getElementById("d");if(!picked){box.textContent="날짜를 누르면 구장이 보여요.";return;}
-var e=events(picked);box.innerHTML="<b>"+(picked.getMonth()+1)+"월 "+picked.getDate()+"일</b>"+(e.length?e.map(function(x){return '<p><span class="t '+x[0]+'">'+({o:"열림",c:"휴장",s:"기간"})[x[0]]+'</span> <a href="courses/'+x[1].id+'.html">'+PG.esc(x[1].name)+'</a><br>'+PG.esc(x[2])+'<br><small>출처: '+PG.link(x[3]||(x[1].reserve_method||{}).src)+' · 확인일 '+x[1].checked+'</small></p>';}).join(""):"<p>이날 확인된 일정이 없어요.</p>");}
+var e=events(picked);box.innerHTML="<b>"+(picked.getMonth()+1)+"월 "+picked.getDate()+"일</b>"+(e.length?e.map(function(x){return '<p><span class="t '+x[0]+'">'+({o:"열림",c:"휴장",s:"기간"})[x[0]]+'</span> <a href="courses/'+x[1].id+'.html">'+PG.esc(x[1].name)+'</a> <a href="courses/'+x[1].id+'.html">상세정보 ›</a><br>'+PG.esc(x[2])+'<br><small>출처: '+PG.link(x[3]||(x[1].reserve_method||{}).src)+' · 확인일 '+x[1].checked+'</small></p>';}).join(""):"<p>이날 확인된 일정이 없어요.</p>");}
 function draw(){document.getElementById("m").textContent=y+"년 "+(m+1)+"월";var g=document.getElementById("g");g.innerHTML="일월화수목금토".split("").map(function(w){return '<div class="w">'+w+'</div>';}).join("");
 for(var i=0;i<new Date(y,m,1).getDay();i++)g.appendChild(document.createElement("span"));
 for(var n=1;n<=new Date(y,m+1,0).getDate();n++){(function(d){var b=document.createElement("div"),e=events(d),cnt={o:0,c:0,s:0};e.forEach(function(x){cnt[x[0]]++;});
 b.className="day"+(key(d)===key(now)?" today":"")+(picked&&key(d)===key(picked)?" sel":"");b.tabIndex=0;b.setAttribute("role","button");
-b.innerHTML=d.getDate()+[["o","열림"],["c","휴장"],["s","기간"]].map(function(t){return cnt[t[0]]?'<span class="t '+t[0]+'">'+t[1]+(sel.value?"":" "+cnt[t[0]])+'</span>':"";}).join("");
-b.onclick=function(){picked=d;draw();};b.onkeydown=function(ev){if(ev.key==="Enter")b.onclick();};g.appendChild(b);})(new Date(y,m,n));}detail();}
+b.innerHTML=d.getDate()+[["o","열림"],["c","휴장"],["s","기간"]].map(function(t){return cnt[t[0]]?'<span class="t '+t[0]+'">'+t[1]+(Object.keys(on).length===1?"":" "+cnt[t[0]])+'</span>':"";}).join("");
+b.onclick=function(){picked=d;draw();$("d").scrollIntoView({block:"nearest",behavior:"smooth"});};b.onkeydown=function(ev){if(ev.key==="Enter")b.onclick();};g.appendChild(b);})(new Date(y,m,n));}detail();}
 document.getElementById("prev").onclick=function(){if(--m<0){m=11;y--;}picked=null;draw();};
 document.getElementById("next").onclick=function(){if(++m>11){m=0;y++;}picked=null;draw();};
-sel.onchange=draw;draw();})();</script></body></html>
+drawList();summary();draw();})();</script></body></html>

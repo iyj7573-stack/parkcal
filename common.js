@@ -3,6 +3,7 @@
   function pending(f) { return !f || !f.v || f.v === "확인 중"; }
   window.PG = {
     pending: pending,
+    REGIONS: ["전체","서울","경기","인천","강원","충북","충남","대전","세종","전북","전남","경북","경남","부산","울산","대구","광주","제주"],
     status: function (c) {
       if (c.needs_check) return ["change", "변경 확인 필요"];
       var any = Object.keys(c).some(function (k) { return c[k] && c[k].src; });

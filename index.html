@@ -71,7 +71,7 @@
     <p id="siteUpdated" style="margin:4px 0 0;color:#555"></p>
     <nav class="menu"><a href="calendar.html">월 달력 보기</a><a href="changes.html">변경사항</a><a href="report.html">틀린 정보 알리기</a></nav>
     <input type="search" id="q" class="search" placeholder="구장 이름이나 지역을 써 보세요 (예: 창원, 오학)" aria-label="구장 찾기" autocomplete="off">
-    <nav class="regions" id="regions" aria-label="지역 고르기"></nav>
+    <nav class="regions" id="regions" aria-label="지역 선택"></nav>
   </header>
 
   <h2>오늘 예약 열리는 곳</h2>
@@ -125,11 +125,10 @@
   var query = "";
   function norm(s) { return String(s || "").replace(/\s+/g, "").toLowerCase(); }
   function inRegion(c) {
-    if (query) {
-      var hay = norm(c.name + c.province + c.region + c.sigun + (c.address ? c.address.v : ""));
-      return hay.indexOf(norm(query)) >= 0;
-    }
-    return region === "전체" || c.province === region;
+    if (region !== "전체" && c.province !== region) return false;
+    if (!query) return true;
+    var hay = norm([c.name, c.province, c.region, c.sigun, c.address && c.address.v].join(""));
+    return hay.indexOf(norm(query)) >= 0;
   }
 
   document.getElementById("today").textContent = "오늘은 " + today.getFullYear() + "년 " + md(today) + "입니다.";
@@ -191,9 +190,9 @@
     if (unknown.length) weekRows.push('<small class="ask">' + esc(unknown.join(", ")) + " — 쉬는 요일은 전화로 확인하세요.</small>");
     document.getElementById("closedWeek").innerHTML = listHtml(weekRows, "앞으로 7일 동안 정기 휴장인 구장이 없습니다.") + '<p class="weathernote">비·눈·폭염 등 기상 상황과 구장 운영 정책에 따라 임시로 쉴 수 있어요. 가시기 전에 전화로 한 번 확인해 주세요.</p>';
 
-    document.getElementById("courseTitle").textContent = (query ? "\u201c" + query + "\u201d 찾은 결과" : (region === "전체" ? "전체" : region) + " 구장 안내") + " (" + list.length + "곳)";
+    document.getElementById("courseTitle").textContent = (region === "전체" ? "전체" : region) + (query ? " \u201c" + query + "\u201d 찾은 결과" : " 구장 안내") + " (" + list.length + "곳)";
     var box = document.getElementById("courses");
-    if (!list.length) { box.innerHTML = '<div class="card"><p>' + esc(query || region) + (query ? " 구장은 아직 없어요. 다른 이름이나 시·군으로 찾아 보세요." : " 지역은 아직 등록된 구장이 없어요.") + "</p></div>"; return; }
+    if (!list.length) { box.innerHTML = '<div class="card"><p>해당 지역에 등록된 구장이 없습니다</p></div>'; return; }
     box.innerHTML = list.map(card).join("");
   }
 
