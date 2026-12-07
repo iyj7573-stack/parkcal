@@ -10,7 +10,7 @@ button{font-weight:bold;cursor:pointer}label{display:block;font-weight:bold;marg
 .grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.grid div.w{text-align:center;font-weight:bold}
 .day{min-height:84px;padding:3px;border-radius:8px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:17px;border:1px solid var(--line)}
 .day.today{border:3px solid #1a1a1a}.day.sel{background:#e8f1fb}.t{font-size:13px;border-radius:6px;padding:0 3px;font-weight:bold;line-height:1.5;white-space:nowrap}
-.o{background:#2e7d32;color:#fff}.c{background:#dcdcdc;color:#222}.s{background:#ffd8a8;color:#5c3200}</style></head><body><div class="wrap"><nav class="nav"><a href="index.html">구장 찾기</a><a href="calendar.html">월 달력</a><a href="changes.html">변경사항</a><a href="report.html">틀린 정보 알리기</a></nav><h1>예약·휴장 월 달력</h1><label for="c">구장 고르기</label><select id="c"></select>
+.o{background:#2e7d32;color:#fff}.c{background:#dcdcdc;color:#222}.s{background:#ffd8a8;color:#5c3200}@media(max-width:520px){.t{font-size:11px;padding:0 1px;letter-spacing:-.5px}.day{padding:2px 0}}</style></head><body><div class="wrap"><nav class="nav"><a href="index.html">구장 찾기</a><a href="calendar.html">월 달력</a><a href="changes.html">변경사항</a><a href="report.html">틀린 정보 알리기</a></nav><h1>예약·휴장 월 달력</h1><label for="c">구장 고르기</label><select id="c"></select>
 <div class="head"><button id="prev">이전 달</button><b id="m"></b><button id="next">다음 달</button></div>
 <p><span class="t o">열림</span> 예약 여는 날 <span class="t c">휴장</span> 정기 휴장·이용 불가 <span class="t s">기간</span> 임시·계절 휴장</p>
 <div class="grid" id="g"></div><div class="box" id="d">날짜를 누르면 구장이 보여요.</div>

@@ -59,6 +59,7 @@
   }
 .st{display:inline-block;border-radius:8px;padding:0 10px;font-size:17px;font-weight:bold;margin:2px 0 6px}.st.ok{background:#e3f2e4;color:#1b5e20}.st.ing{background:#fff4e5;color:#8a4b00}.st.change{background:#fde2e2;color:#9b1c1c}.st.none{background:#e9e9e9;color:#444}
 .menu{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.menu a{flex:1;min-width:140px;text-align:center;background:#fff;border:2px solid var(--green);border-radius:12px;padding:12px;font-weight:bold;color:var(--green-dark);text-decoration:none}
+@media (max-width:520px){.regions{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.regions button{padding:6px 0;font-size:18px;min-height:46px}}
 </style>
 <style>@import url(https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css);body{font-family:"Pretendard Variable",Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;letter-spacing:-0.012em;-webkit-font-smoothing:antialiased;text-wrap:pretty}h1,h2,h3{letter-spacing:-0.03em;text-wrap:balance}.btn{letter-spacing:-0.02em}dt{letter-spacing:-0.02em}body{word-break:keep-all;overflow-wrap:break-word}.btn{word-break:keep-all}a.src{display:none}</style></head>
 <body>
@@ -86,6 +87,7 @@
   <div id="courses"></div>
 
   <footer>
+    <p>'확인 완료'는 홀 수·외지인 요금·예약 방법·정기 휴장·전화번호 5가지를 출처에서 확인했다는 뜻입니다. 나머지 칸은 '확인 중'일 수 있어요.</p>
     <p>지자체·시설공단·협회 안내에서 확인했고, 전화로 확인한 값은 따로 표시했습니다. 구장마다 '정보 출처'와 '정보 확인일'을 적었습니다. '확인 중'은 아직 공식 안내를 찾지 못한 칸입니다.</p>
     <p>요금과 휴장일은 바뀔 수 있으니 가시기 전에 전화로 한 번 더 확인하세요. <span id="updated"></span></p>
   <p style="margin-top:24px;font-size:18px"><a href="about.html">사이트 소개</a> · <a href="privacy.html">개인정보 처리방침</a> · <a href="contact.html">문의</a></p></footer>
@@ -180,7 +182,8 @@
       var hits = [];
       for (var i = 0; i <= left; i++) {
         var d = new Date(t0 + i * day);
-        if (days.indexOf(d.getDay()) >= 0) hits.push(md(d));
+        var k = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+        if (days.indexOf(d.getDay()) >= 0 || (c.closures || []).some(function (x) { return k >= x.from && k <= x.to; })) hits.push(md(d));
       }
       if (hits.length) weekRows.push('<span class="when">' + hits.join(", ") + "</span> " + esc(c.name) + " (" + esc(regularOnly(c.closed_days.v)) + ")");
     });
