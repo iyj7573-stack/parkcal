@@ -65,7 +65,11 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
   var days = [1], known = true, names = "일월화수목금토";
   var sched = [];
   var now = new Date(), d = now.getDay(), t = "오늘(" + names[d] + "요일) ";
-  if (!known) t += "정기 휴장 요일은 확인 중이에요. 전화로 물어보세요.";
+  var closures = [];
+  var k = now.getFullYear() + "-" + ("0" + (now.getMonth()+1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
+  var hit = closures.filter(function(x){ return k >= x[0] && k <= x[1]; })[0];
+  if (hit) t += "휴장일이에요: " + hit[2] + ".";
+  else if (!known) t += "정기 휴장 요일은 확인 중이에요. 전화로 물어보세요.";
   else if (days.indexOf(d) >= 0) t += "정기 휴장일이에요.";
   else t += "정기 휴장 요일이 아니에요. 기간 휴장·날씨는 아래를 보세요.";
   for (var i = 0; i < sched.length; i++) {

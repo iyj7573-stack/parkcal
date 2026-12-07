@@ -43,7 +43,7 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
     <dt>홀 수</dt><dd><span class="pending">확인 중, 전화로 문의</span></dd>
     <dt>주소</dt><dd>1구장 유성구 탑립동 184-4번지 일원 / 2구장 유성구 용산동 51-2(용신교 상류)<br><a class="src" href="https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=7970" target="_blank" rel="noopener">출처: https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=7970</a></dd>
     <dt>전화</dt><dd>042-724-3236<br><span class="note">1구장</span><br><a class="src" href="https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=7970" target="_blank" rel="noopener">출처: https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=7970</a></dd>
-    <dt>임시 휴장일</dt><dd>정보 확인 중</dd><dt>예약 여는 날·이용 일정</dt><dd>정보 확인 중</dd><dt>공식 홈페이지</dt><dd><a href="https://www.djsiseol.or.kr/res" target="_blank" rel="noopener">공식 예약 홈페이지</a></dd>
+    <dt>임시 휴장일</dt><dd>2027-03-01 ~ 2027-04-30 잔디 생육기 휴장<br></dd><dt>예약 여는 날·이용 일정</dt><dd>정보 확인 중</dd><dt>공식 홈페이지</dt><dd><a href="https://www.djsiseol.or.kr/res" target="_blank" rel="noopener">공식 예약 홈페이지</a></dd>
   </dl>
 
   <div class="btns"><a class="btn post" href="../calendar.html?c=daejeon-gapcheon">이 구장 월 달력 보기</a><a class="btn post" href="../report.html">틀린 정보 알리기</a></div>
@@ -65,7 +65,11 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
   var days = [1], known = true, names = "일월화수목금토";
   var sched = [];
   var now = new Date(), d = now.getDay(), t = "오늘(" + names[d] + "요일) ";
-  if (!known) t += "정기 휴장 요일은 확인 중이에요. 전화로 물어보세요.";
+  var closures = [["2027-03-01", "2027-04-30", "\uc794\ub514 \uc0dd\uc721\uae30 \ud734\uc7a5"]];
+  var k = now.getFullYear() + "-" + ("0" + (now.getMonth()+1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
+  var hit = closures.filter(function(x){ return k >= x[0] && k <= x[1]; })[0];
+  if (hit) t += "휴장일이에요: " + hit[2] + ".";
+  else if (!known) t += "정기 휴장 요일은 확인 중이에요. 전화로 물어보세요.";
   else if (days.indexOf(d) >= 0) t += "정기 휴장일이에요.";
   else t += "정기 휴장 요일이 아니에요. 기간 휴장·날씨는 아래를 보세요.";
   for (var i = 0; i < sched.length; i++) {
