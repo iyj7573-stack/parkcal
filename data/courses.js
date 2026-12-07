@@ -1,0 +1,1891 @@
+window.COURSES = {
+ "updated": "2026-12-07",
+ "rules": "칸마다 v(값)와 src(공식 출처 주소)를 둔다. 공식 페이지에서 확인 못 한 칸은 v를 '확인 중', src를 빈칸으로 둔다. closed_days는 0=일 1=월 … 6=토.",
+ "courses": [
+  {
+   "id": "yesan-muhancheon",
+   "name": "예산 무한천 파크골프장",
+   "region": "충남",
+   "sigun": "예산군",
+   "address": {
+    "v": "충남 예산군 예산읍 주교리 524-117",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=CD02N004777"
+   },
+   "holes": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "fee_out": {
+    "v": "무료",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=CD02N004777"
+   },
+   "reserve_method": {
+    "v": "예약 필요 없음(공유누리 '예약불필요 자원'). 궁금한 점은 예산군 교육체육과에 전화 문의",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=CD02N004777"
+   },
+   "open_rule": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "확인 중",
+    "days": [],
+    "src": ""
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "",
+    "src": ""
+   },
+   "phone": {
+    "v": "041-339-8269",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=CD02N004777"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=CD02N004777"
+   },
+   "tistory": "https://creativezone.tistory.com/65",
+   "tistory_title": "/65 예산 무한천 파크골프장",
+   "checked": "2026-12-07",
+   "history": [
+    {
+     "date": "2026-12-07",
+     "category": "예약 방법",
+     "kind": "표기 수정",
+     "field": "예약 방법",
+     "before": "온라인 예약 화면 없음. 예산군 교육체육과에 전화로 예약 문의",
+     "after": "예약 필요 없음(공유누리 '예약불필요 자원'). 궁금한 점은 예산군 교육체육과에 전화 문의",
+     "text": "예약 방법 안내 수정",
+     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=CD02N004777"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "예약 방법",
+     "kind": "표기 수정",
+     "field": "전화 예약 여부",
+     "before": "예",
+     "after": "아니요",
+     "text": "전화 예약 여부 안내 수정",
+     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=CD02N004777"
+    }
+   ],
+   "memo": "우천·천재지변 시 사용 불가(공유누리 주의사항).",
+   "province": "충남",
+   "closures": []
+  },
+  {
+   "id": "hongseong",
+   "name": "홍성군 파크골프장",
+   "region": "충남",
+   "sigun": "홍성군",
+   "address": {
+    "v": "충남 홍성군 홍성읍 충서로1707번길 150",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BF18Q0958702"
+   },
+   "holes": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "fee_out": {
+    "v": "무료",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BF18Q0958702"
+   },
+   "reserve_method": {
+    "v": "전화로 접수·문의 (온라인 예약 없음)",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BF18Q0958702"
+   },
+   "open_rule": {
+    "v": "따로 없음 (상시 운영, 전화 문의)",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BF18Q0958702"
+   },
+   "open_time": {
+    "v": "해당 없음",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BF18Q0958702"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "확인 중",
+    "days": [],
+    "src": ""
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "",
+    "src": ""
+   },
+   "phone": {
+    "v": "041-630-9795",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BF18Q0958702"
+   },
+   "phone_reserve": {
+    "v": "예",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BF18Q0958702"
+   },
+   "tistory": "https://creativezone.tistory.com/66",
+   "tistory_title": "/66 홍성 내포 파크골프장",
+   "checked": "2026-12-07",
+   "memo": "기상 상황과 군 운영 정책에 따라 바뀜(공유누리).",
+   "province": "충남",
+   "closures": []
+  },
+  {
+   "id": "asan-yisunsin",
+   "name": "아산 이순신 파크골프장",
+   "region": "충남",
+   "sigun": "아산시",
+   "address": {
+    "v": "충남 아산시 염치읍 석정리 536-1",
+    "src": "https://www.asan.go.kr/sports/athletic/?PageNo=1&m_mode=view&pds_no=2023120515415683026"
+   },
+   "holes": {
+    "v": "36홀",
+    "src": "https://www.asan.go.kr/sports/athletic/?PageNo=1&m_mode=view&pds_no=2023120515415683026"
+   },
+   "fee_out": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_method": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_rule": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일, 법정공휴일",
+    "days": [
+     1
+    ],
+    "holidays": true,
+    "src": "https://www.asan.go.kr/sports/athletic/?PageNo=1&m_mode=view&pds_no=2023120515415683026"
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "",
+    "src": ""
+   },
+   "phone": {
+    "v": "041-540-2396",
+    "src": "https://www.asan.go.kr/sports/athletic/?PageNo=1&m_mode=view&pds_no=2023120515415683026"
+   },
+   "phone_reserve": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "tistory": "https://creativezone.tistory.com/67",
+   "tistory_title": "/67 아산 이순신 파크골프장",
+   "checked": "2026-12-07",
+   "memo": "운영: 아산시 체육진흥과 직영.",
+   "province": "충남",
+   "closures": []
+  },
+  {
+   "id": "seosan",
+   "name": "서산 파크골프장",
+   "region": "충남",
+   "sigun": "서산시",
+   "address": {
+    "v": "충남 서산시 남부순환로 482-36 (양대동)",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
+   },
+   "holes": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "fee_out": {
+    "v": "무료",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
+   },
+   "reserve_method": {
+    "v": "공유누리로는 예약을 받지 않음. 041-660-3984로 전화 문의",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
+   },
+   "open_rule": {
+    "v": "해당 없음 (예약 없음)",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
+   },
+   "open_time": {
+    "v": "해당 없음",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "없음\n* 평일·토요일·휴일 종일 개방",
+    "days": [],
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "",
+    "src": ""
+   },
+   "phone": {
+    "v": "041-660-3984",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
+   },
+   "phone_reserve": {
+    "v": "확인 중",
+    "note": "공유누리는 '공유누리 통한 예약은 받지 않으며 전화 문의 요망'이라고만 적음. 전화 예약 여부는 미확인",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
+   },
+   "tistory": "https://creativezone.tistory.com/68",
+   "tistory_title": "/68 서산 파크골프장",
+   "checked": "2026-12-07",
+   "history": [
+    {
+     "date": "2026-12-07",
+     "category": "예약 방법",
+     "kind": "표기 수정",
+     "field": "예약 방법",
+     "before": "예약 받지 않음. 궁금하면 체육진흥과에 전화 문의",
+     "after": "공유누리로는 예약을 받지 않음. 041-660-3984로 전화 문의",
+     "text": "예약 방법 안내 수정",
+     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "예약 방법",
+     "kind": "표기 수정",
+     "field": "전화 예약 여부",
+     "before": "아니요",
+     "after": "확인 중",
+     "text": "전화 예약 여부 안내 수정",
+     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
+    }
+   ],
+   "memo": "수용 인원 250명(공유누리). 체육진흥과 대표 041-660-2078(서산시청 체육시설 현황 페이지).",
+   "province": "충남",
+   "closures": []
+  },
+  {
+   "id": "dangjin-haenaru",
+   "name": "당진 해나루 파크골프장 (2구장)",
+   "region": "충남",
+   "sigun": "당진시",
+   "address": {
+    "v": "충남 당진시 석문면 통정리 1348",
+    "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+   },
+   "holes": {
+    "v": "36홀 (2구장)",
+    "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+   },
+   "fee_out": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_method": {
+    "v": "관외는 당진시 통합예약시스템 인터넷 예약 → 결제 → 담당자 승인(평일 9시·13시·18시). 당진시민은 예약 없이 이용. 당일 예약 안 됨",
+    "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+   },
+   "open_rule": {
+    "v": "예약 페이지에 공지한 날짜 오전 9시에 열림 (12월은 1~18일분·19~31일분 두 번, 1월분은 12/24)",
+    "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+   },
+   "open_time": {
+    "v": "오전 9시",
+    "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+   },
+   "open_schedule": [
+    {
+     "opens": "2026-11-24T09:00",
+     "for": "12월 1일~18일 이용분",
+     "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+    },
+    {
+     "opens": "2026-12-14T09:00",
+     "for": "12월 19일~31일 이용분",
+     "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+    },
+    {
+     "opens": "2026-12-24T09:00",
+     "for": "1월 이용분",
+     "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+    }
+   ],
+   "closed_days": {
+    "v": "매주 월요일\n* 날씨에 따라 임시 휴장",
+    "days": [
+     1
+    ],
+    "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490",
+    "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+   },
+   "phone": {
+    "v": "070-4403-3531",
+    "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "인터넷 예약이 원칙. 전화(당진시 체육회 파크골프팀)는 평일 9~18시 상담",
+    "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+   },
+   "tistory": "https://creativezone.tistory.com/70",
+   "tistory_title": "/70 당진 해나루 파크골프장",
+   "checked": "2026-12-07",
+   "history": [
+    {
+     "date": "2026-12-07",
+     "category": "예약 일정",
+     "kind": "표기 수정",
+     "field": "예약 여는 규칙",
+     "before": "보름 단위로 공지한 날 오전 9시에 열림",
+     "after": "예약 페이지에 공지한 날짜 오전 9시에 열림 (12월은 1~18일분·19~31일분 두 번, 1월분은 12/24)",
+     "text": "예약 여는 규칙 안내 수정",
+     "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+    }
+   ],
+   "memo": "오전(09~12시)과 오후는 예약 칸이 따로. 취소는 이용 하루 전까지, 위약금 10%. 예약 뒤 날짜 변경 불가.",
+   "guide": {
+    "images": [
+     "img/dangjin/1.png",
+     "img/dangjin/2.png",
+     "img/dangjin/3.png"
+    ],
+    "steps": [
+     "당진시 통합예약시스템 '대관신청'에서 센터 선택 칸을 눌러 '해나루 파크골프장 2구장 - 오전'(또는 오후)을 고릅니다.",
+     "오른쪽 검은 '예약하기' 버튼을 누릅니다.",
+     "달력에서 원하는 날짜의 '예약하기'를 누릅니다.",
+     "로그인 화면이 나옵니다. 처음이면 회원가입을 하는데, 휴대폰 본인인증이 필요합니다. 문자로 온 숫자 6개를 넣으세요.",
+     "인원을 넣고 신청한 뒤 결제합니다. 담당자 승인(평일 오전 9시·오후 1시·6시)이 나야 예약이 끝납니다."
+    ],
+    "note": "4~5번은 로그인 뒤 화면이라 캡처하지 않고 공식 안내(예약 페이지 팝업 '파크골프 예약방법'과 주의사항)를 글로 옮겼습니다."
+   },
+   "province": "충남",
+   "closures": []
+  },
+  {
+   "id": "daejeon-gapcheon",
+   "name": "대전 갑천 파크골프장 (1·2구장)",
+   "region": "대전·세종",
+   "sigun": "대전 유성구",
+   "address": {
+    "v": "1구장 유성구 탑립동 184-4번지 일원 / 2구장 유성구 용산동 51-2(용신교 상류)",
+    "src": "https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=7970"
+   },
+   "holes": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "fee_out": {
+    "v": "무료",
+    "src": "https://www.djsiseol.or.kr/portal/sub020716_02.asp"
+   },
+   "reserve_method": {
+    "v": "대전시민은 예약 없이 선착순. 관외는 대전시설관리공단 통합예약시스템 인터넷 예약(하루 1회, 오전 20명·오후 20명). 당일 관리사무소에서 스티커를 받아 붙이고 입장",
+    "src": "https://www.djsiseol.or.kr/portal/sub020716_02.asp"
+   },
+   "open_rule": {
+    "v": "이용일 4주 전부터 2일 전까지",
+    "src": "https://www.djsiseol.or.kr/portal/sub020716_02.asp"
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일, 비·눈 오는 날",
+    "days": [
+     1
+    ],
+    "src": "https://www.djsiseol.or.kr/portal/sub020716_02.asp"
+   },
+   "season_closed": {
+    "v": "3~4월\n* 잔디 생육기",
+    "src": "https://www.djsiseol.or.kr/portal/sub020716_02.asp"
+   },
+   "reserve_url": {
+    "v": "https://www.djsiseol.or.kr/res",
+    "src": "https://www.djsiseol.or.kr/portal/sub020716_02.asp"
+   },
+   "phone": {
+    "v": "042-724-3236",
+    "note": "1구장",
+    "src": "https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=7970"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "관외 예약은 인터넷으로. 전화는 구장 문의용",
+    "src": "https://www.djsiseol.or.kr/portal/sub020716_02.asp"
+   },
+   "tistory": "https://creativezone.tistory.com/79",
+   "tistory_title": "/79 대전 갑천 파크골프장 예약",
+   "checked": "2026-12-02",
+   "memo": "이용 시간 2부제: 오전 09:00~13:00, 오후 14:00~18:00. 오전 9~12시에 시간당 비 3mm 이상이면 하루 휴장(공단 안내).",
+   "province": "대전",
+   "closures": []
+  },
+  {
+   "id": "sejong-geumgang",
+   "name": "세종 금강 파크골프장",
+   "region": "대전·세종",
+   "sigun": "세종시",
+   "address": {
+    "v": "세종특별자치시 세종동 747-212",
+    "src": "https://www.sjfmc.or.kr/kor/sub04_02_04.do?menu=parkgolf"
+   },
+   "holes": {
+    "v": "36홀",
+    "src": "https://www.sjfmc.or.kr/kor/sub04_02_04.do?menu=parkgolf"
+   },
+   "fee_out": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_method": {
+    "v": "세종시 통합예약시스템 인터넷 예약: 로그인 → 체육시설 → 시설 선택 → 날짜·시간 → 예약신청 → 나의예약내역에서 결제",
+    "src": "https://www.sjfmc.or.kr/kor/sub04_02_04.do?menu=parkgolf"
+   },
+   "open_rule": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일",
+    "days": [
+     1
+    ],
+    "src": "https://www.sjfmc.or.kr/kor/sub04_02_04.do?menu=parkgolf"
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "https://onestop.sejong.go.kr",
+    "src": "https://www.sjfmc.or.kr/kor/sub04_02_04.do?menu=parkgolf"
+   },
+   "phone": {
+    "v": "044-850-4277",
+    "note": "예약 문의",
+    "src": "https://www.sjfmc.or.kr/kor/sub04_02_04.do?menu=parkgolf"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "예약은 인터넷으로만 안내. 전화는 예약 문의용",
+    "src": "https://www.sjfmc.or.kr/kor/sub04_02_04.do?menu=parkgolf"
+   },
+   "tistory": "https://creativezone.tistory.com/73",
+   "tistory_title": "/73 세종 금강 파크골프장 예약 방법·관외 이용료",
+   "checked": "2026-12-02",
+   "memo": "운영: 세종시설관리공단.",
+   "province": "세종",
+   "closures": []
+  },
+  {
+   "id": "cheonan-yugwansun",
+   "name": "천안 유관순 파크골프장",
+   "region": "충남",
+   "sigun": "천안시",
+   "address": {
+    "v": "충남 천안시 서북구 백석동 574번지",
+    "src": "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf"
+   },
+   "holes": {
+    "v": "36홀 (A·B·C·D 코스)",
+    "src": "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf"
+   },
+   "fee_out": {
+    "v": "성인 8,000원 / 청소년·어린이·65세 이상 4,000원",
+    "src": "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf"
+   },
+   "reserve_method": {
+    "v": "관외는 7일 전 온라인 예약('타지역 예약하기' 버튼). 관외 하루 오전 20명·오후 20명",
+    "src": "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf"
+   },
+   "open_rule": {
+    "v": "이용 7일 전 온라인 예약",
+    "src": "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf"
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 화요일, 신정·설날·추석 당일, 폭염·폭우·폭설 때",
+    "days": [
+     2
+    ],
+    "src": "https://www.cauc.or.kr/_parkgolf/main.asp?no=3"
+   },
+   "season_closed": {
+    "v": "매년 4월 잔디 생육 기간\n* 바뀌면 미리 공지",
+    "src": "https://www.cauc.or.kr/_parkgolf/main.asp?no=3"
+   },
+   "reserve_url": {
+    "v": "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf",
+    "src": "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf"
+   },
+   "phone": {
+    "v": "041-559-3645",
+    "src": "https://www.cauc.or.kr/_parkgolf/main.asp?no=3"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "문의 번호로만 안내",
+    "src": "https://www.cauc.or.kr/_parkgolf/main.asp?no=3"
+   },
+   "tistory": "https://creativezone.tistory.com/76",
+   "tistory_title": "/76 천안 유관순 파크골프장 예약 방법",
+   "checked": "2026-12-07",
+   "history": [
+    {
+     "date": "2026-12-07",
+     "category": "예약 방법",
+     "kind": "표기 수정",
+     "field": "예약 방법",
+     "before": "관외는 회원가입 없이 온라인 예약('타지역 예약하기', 오전 20명·오후 20명, 최대 4인). 현장 키오스크 결제 후 입장",
+     "after": "관외는 7일 전 온라인 예약('타지역 예약하기' 버튼). 관외 하루 오전 20명·오후 20명",
+     "text": "예약 방법 안내 수정",
+     "src": "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf"
+    }
+   ],
+   "memo": "운영 시간: 하절기(5~9월) 07:00~18:00, 동절기(10~3월) 08:00~17:00. 입장 마감은 끝나기 2시간 전. 하루 오전 또는 오후 한 번만 이용.",
+   "province": "충남",
+   "closures": []
+  },
+  {
+   "id": "gongju-gomnaru",
+   "name": "공주 곰나루 파크골프장",
+   "region": "충남",
+   "sigun": "공주시",
+   "address": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "holes": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "fee_out": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_method": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_rule": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "확인 중",
+    "days": [],
+    "src": ""
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "",
+    "src": ""
+   },
+   "phone": {
+    "v": "",
+    "src": ""
+   },
+   "phone_reserve": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "tistory": "https://creativezone.tistory.com/75",
+   "tistory_title": "/75 공주 곰나루 파크골프장 이용요금·주차",
+   "checked": "2026-12-02",
+   "memo": "",
+   "province": "충남",
+   "closures": []
+  },
+  {
+   "id": "buyeo-baekmagang",
+   "name": "부여 백마강 파크골프장",
+   "region": "충남",
+   "sigun": "부여군",
+   "address": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "holes": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "fee_out": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_method": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_rule": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "확인 중",
+    "days": [],
+    "src": ""
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "",
+    "src": ""
+   },
+   "phone": {
+    "v": "",
+    "src": ""
+   },
+   "phone_reserve": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "tistory": "https://creativezone.tistory.com/82",
+   "tistory_title": "/82 부여 백마강 파크골프장 예약 안내",
+   "checked": "2026-12-02",
+   "memo": "",
+   "province": "충남",
+   "closures": []
+  },
+  {
+   "id": "changwon-daesan",
+   "name": "창원 대산면 파크골프장",
+   "region": "경상",
+   "sigun": "창원시 의창구",
+   "address": {
+    "v": "경남 창원시 의창구 대산면 북부리 195-3",
+    "src": "https://www.cwsisul.or.kr/_daesanpark/_sub04/sub04_01.html"
+   },
+   "holes": {
+    "v": "90홀 (10코스) + 교육장 22홀",
+    "src": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html"
+   },
+   "fee_out": {
+    "v": "관외 5,000원 (1회, 발매기) / 관외 연회원 불가",
+    "note": "창원시민 2,000원",
+    "src": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html"
+   },
+   "reserve_method": {
+    "v": "관외는 창원시설공단 통합예약 온라인 예약 → 당일 현장 발매기에서 이용권 구매. 창원시민은 예약 없이 발매기 이용",
+    "src": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html"
+   },
+   "open_rule": {
+    "v": "전월 20일 오전 9시부터 이용 전날 오후 5시까지",
+    "src": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html"
+   },
+   "open_time": {
+    "v": "오전 9시 (매달 20일)",
+    "src": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html"
+   },
+   "open_schedule": [
+    {
+     "opens": "2026-12-20T09:00",
+     "for": "2027년 1월 이용분",
+     "src": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html"
+    },
+    {
+     "opens": "2027-01-20T09:00",
+     "for": "2027년 2월 이용분",
+     "src": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html"
+    }
+   ],
+   "closed_days": {
+    "v": "매주 수요일, 1월 1일, 설·추석 연휴\n* 수요일이 공휴일이면 다음 날",
+    "days": [
+     3
+    ],
+    "src": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html"
+   },
+   "season_closed": {
+    "v": "정해진 기간 없음. 잔디 보호·시설 점검·행사 때 임시 휴장\n* 공단 공지",
+    "src": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html"
+   },
+   "reserve_url": {
+    "v": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation/aae39ad8-3288-4dfa-87e5-4bcfd2affa98?itemUid=2cc52a85-bc00-4490-b27e-1fa72ec4428b",
+    "src": "https://www.cwsisul.or.kr/_daesanpark/index.php"
+   },
+   "phone": {
+    "v": "055-712-0231",
+    "note": "창원시설공단 고객센터",
+    "src": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "관외 예약은 온라인으로. 전화는 문의용",
+    "src": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html"
+   },
+   "tistory": "https://creativezone.tistory.com/83",
+   "tistory_title": "/83 창원 대산면 파크골프장 (90홀)",
+   "checked": "2026-12-02",
+   "memo": "운영 시간: 하절기(4~9월) 06:00~19:00, 동절기(10~3월) 07:00~17:00. 12:00~13:00은 이용 제한. 예약은 1인 1건, 인원별로 따로.",
+   "province": "경남",
+   "closures": []
+  },
+  {
+   "id": "busan-daejeo",
+   "name": "부산 대저생태공원 파크골프장",
+   "region": "부산",
+   "sigun": "부산 강서구",
+   "address": {
+    "v": "부산 강서구 대저1동 1-5 (대저생태공원 안)",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf03"
+   },
+   "holes": {
+    "v": "90홀",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf03"
+   },
+   "fee_out": {
+    "v": "무료",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf03"
+   },
+   "reserve_method": {
+    "v": "예약 없음. 9홀마다 먼저 온 순서대로. 화~금(공휴일 포함)은 부산시민 우선, 토·일은 누구나",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf03"
+   },
+   "open_rule": {
+    "v": "해당 없음 (예약 없음)",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf03"
+   },
+   "open_time": {
+    "v": "해당 없음",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf03"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일",
+    "days": [
+     1
+    ],
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf03"
+   },
+   "season_closed": {
+    "v": "7·8월 매일 오전 11시~오후 3시 휴장\n* 폭염",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf03"
+   },
+   "reserve_url": {
+    "v": "",
+    "src": ""
+   },
+   "phone": {
+    "v": "051-310-6052",
+    "note": "낙동강관리본부 공원관리",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf03"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "예약 없이 선착순. 전화는 문의용",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf03"
+   },
+   "tistory": "https://creativezone.tistory.com/84",
+   "tistory_title": "/84 부산 대저생태공원 파크골프장 90홀",
+   "checked": "2026-12-02",
+   "memo": "운영: 해 뜰 때부터 해 질 때까지. 주차 무료(부산시 생활체육포털).",
+   "province": "부산",
+   "closures": []
+  },
+  {
+   "id": "busan-samnak",
+   "name": "부산 삼락생태공원 파크골프장",
+   "region": "부산",
+   "sigun": "부산 사상구",
+   "address": {
+    "v": "부산 사상구 삼락동 29-18 (삼락생태공원 안)",
+    "src": "https://busan.go.kr/sports/main/8?action=view&no=1586"
+   },
+   "holes": {
+    "v": "72홀 (삼락 다이나믹 36 · 18파크 18 · 9&9파크 18)",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf01"
+   },
+   "fee_out": {
+    "v": "무료",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf01"
+   },
+   "reserve_method": {
+    "v": "예약 없음. 9홀마다 먼저 온 순서대로. 화~금(공휴일 포함)은 부산시민 우선, 토·일은 누구나",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf01"
+   },
+   "open_rule": {
+    "v": "해당 없음 (예약 없음)",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf01"
+   },
+   "open_time": {
+    "v": "해당 없음",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf01"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일",
+    "days": [
+     1
+    ],
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf01"
+   },
+   "season_closed": {
+    "v": "7·8월 매일 오전 11시~오후 3시 휴장. 명절 휴장은 낙동강관리본부 공지\n* 폭염",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf01"
+   },
+   "reserve_url": {
+    "v": "",
+    "src": ""
+   },
+   "phone": {
+    "v": "051-310-6052",
+    "note": "낙동강관리본부 공원관리",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf01"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "예약 없이 선착순. 전화는 문의용",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf01"
+   },
+   "tistory": "https://creativezone.tistory.com/85",
+   "tistory_title": "/85 부산 삼락생태공원 파크골프장 72홀",
+   "checked": "2026-12-02",
+   "memo": "운영: 해 뜰 때부터 해 질 때까지. 주차 무료(부산시 생활체육포털).",
+   "province": "부산",
+   "closures": []
+  },
+  {
+   "id": "gumi",
+   "name": "구미 파크골프장 (낙동강체육공원)",
+   "region": "경상",
+   "sigun": "구미시",
+   "address": {
+    "v": "경북 구미시 고아읍 괴평리 1123 (낙동강체육공원 제4주차장 안쪽)",
+    "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
+   },
+   "holes": {
+    "v": "63홀 (A~G코스)",
+    "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
+   },
+   "fee_out": {
+    "v": "무료 (평일·주말·공휴일 모두)",
+    "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
+   },
+   "reserve_method": {
+    "v": "관외자는 구미시 통합예약에서 사전 예약 필수(1회 최대 4명, 1일 1회, 주 1회). 구미시민은 예약 없이 신분증 확인. 구미시 음식·숙박 영수증(전날~당일, 1팀 5만 원 이상)과 결제 카드가 있으면 관외자도 예약 없이 입장",
+    "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
+   },
+   "open_rule": {
+    "v": "매주 월요일 9시에 다음 일요일까지 열림. 이용 하루 전까지 신청(휴일 전날은 18시 마감)",
+    "src": "https://www.gumi.go.kr/reservation"
+   },
+   "open_time": {
+    "v": "오전 9시 (매주 월요일)",
+    "src": "https://www.gumi.go.kr/reservation"
+   },
+   "open_schedule": [
+    {
+     "opens": "2026-12-07T09:00",
+     "for": "12월 13일(일)까지 이용분",
+     "src": "https://www.gumi.go.kr/reservation"
+    },
+    {
+     "opens": "2026-12-14T09:00",
+     "for": "12월 20일(일)까지 이용분",
+     "src": "https://www.gumi.go.kr/reservation"
+    }
+   ],
+   "closed_days": {
+    "v": "정기 휴관 없음\n* 대회 날 일부 코스 막힘",
+    "days": [],
+    "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "https://www.gumi.go.kr/reservation",
+    "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
+   },
+   "phone": {
+    "v": "054-480-4924",
+    "note": "구미시 체육시설 담당 (4924~4926)",
+    "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "관외 예약은 통합예약으로. 전화는 문의용",
+    "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
+   },
+   "tistory": "https://creativezone.tistory.com/77",
+   "tistory_title": "/77 구미 파크골프장 63홀 예약 방법",
+   "checked": "2026-12-02",
+   "memo": "운영 08:30~17:30. 대형버스 진입 불가. 구미시 파크골프장은 모두 9곳(동락·선산·도개 36홀 등).",
+   "province": "경북",
+   "closures": []
+  },
+  {
+   "id": "yeoju-ohak",
+   "name": "여주 오학 파크골프장 (점동·대신 포함)",
+   "region": "경기",
+   "sigun": "여주시",
+   "address": {
+    "v": "경기 여주시 강변북로 241 (현암동 637-81)",
+    "src": "https://www.yeojuuc.or.kr/sub1/golf/ohak.do"
+   },
+   "holes": {
+    "v": "63홀 (오곡구장 36 + 나루구장 27). 점동 18홀, 대신 36홀",
+    "src": "https://www.yeojuuc.or.kr/sub1/golf/ohak.do"
+   },
+   "fee_out": {
+    "v": "여주시 외 10,000원 / 65세 이상 8,000원",
+    "note": "여주시민 2,000원",
+    "src": "https://golf.yeojuuc.or.kr/"
+   },
+   "reserve_method": {
+    "v": "여주시 외 거주자는 홈페이지 온라인 예약 필수(단체 예약 없음, 예약자=이용자, 신분증 확인). 여주시민은 현장 접수",
+    "src": "https://www.yeojuuc.or.kr/sub1/golf/ohak.do"
+   },
+   "open_rule": {
+    "v": "이용 7일 전 온라인 예약",
+    "src": "https://www.yeojuuc.or.kr/sub1/golf/ohak.do"
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "오학 매주 화요일, 점동 매주 월요일, 대신 매주 수요일",
+    "days": [
+     2
+    ],
+    "src": "https://www.yeojuuc.or.kr/"
+   },
+   "season_closed": {
+    "v": "봄 잔디 휴지기 구장별 한 달씩 순환. 7~8월 13~15시 브레이크, 폭염특보 때 오후 제한\n* 2026년: 오학 3.25~4.23, 대신 4.1~4.30, 점동 4.24~5.23",
+    "src": "https://golf.yeojuuc.or.kr/"
+   },
+   "reserve_url": {
+    "v": "https://golf.yeojuuc.or.kr/",
+    "src": "https://golf.yeojuuc.or.kr/"
+   },
+   "phone": {
+    "v": "031-880-4027",
+    "note": "오학. 점동 031-880-9835, 대신 031-880-9838",
+    "src": "https://www.yeojuuc.or.kr/sub1/golf/ohak.do"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "관외는 온라인 예약. 전화는 문의용",
+    "src": "https://www.yeojuuc.or.kr/sub1/golf/ohak.do"
+   },
+   "tistory": "https://creativezone.tistory.com/88",
+   "tistory_title": "/88 여주 오학 파크골프장 63홀 예약 안내",
+   "checked": "2026-12-02",
+   "memo": "운영 시간은 달마다 다름: 1~2월 08:00~17:00, 7~8월 06:00~20:00, 11~12월 08:00~17:30. 관외 한 시간대 정원 오학 50~55명, 점동 25명, 대신 80~90명.",
+   "province": "경기",
+   "closures": []
+  },
+  {
+   "id": "hwacheon-sancheoneo",
+   "name": "화천 산천어 파크골프장 (1·2구장)",
+   "region": "강원",
+   "sigun": "화천군",
+   "address": {
+    "v": "강원 화천군 하남면 춘화로 3061-17",
+    "src": "https://tour.ihc.go.kr/hb/portal/sub01?articleSeq=11"
+   },
+   "holes": {
+    "v": "36홀 (1구장 18홀, 2구장 18홀)",
+    "src": "https://hspg.ihc.go.kr/parkgolf/reservation"
+   },
+   "fee_out": {
+    "v": "일반 15,000원 / 경로 14,000원 / 청소년 3,000원 / 장애인·유공자 12,500원 (2026년 9월 28일부터)",
+    "note": "화천사랑상품권(지류) 10,000원 돌려받음(1인 1일 1회). 화천 관내 허가 숙박시설 영수증 내면 사용료 감면. 전화로 확인한 내용(2026-12-04, 1구장): 관외 15,000원은 공식과 같고, 화천 군민은 무료라고 안내받음(공식 요금표에는 군민 요금 없음).",
+    "src": "https://hspg.ihc.go.kr/parkgolf/reservation"
+   },
+   "reserve_method": {
+    "v": "온라인 예약. 이용일 하루 전까지 예약·취소",
+    "src": "https://hspg.ihc.go.kr/parkgolf/reservation"
+   },
+   "open_rule": {
+    "v": "이용일 14일 전 자정(0시)에 열림",
+    "note": "전화로 확인한 내용. 공식 페이지에서는 아직 못 찾음",
+    "src": "전화 확인 2026-12-04(화천 산천어 파크골프장 1구장)"
+   },
+   "open_time": {
+    "v": "0시 (이용일 14일 전)",
+    "note": "전화로 확인한 내용",
+    "src": "전화 확인 2026-12-04(화천 산천어 파크골프장 1구장)"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "정기 휴장 없음",
+    "days": [],
+    "src": "https://hspg.ihc.go.kr/parkgolf/reservation"
+   },
+   "season_closed": {
+    "v": "4월경 잔디 휴장\n* 2026년은 3월 16일~4월 30일",
+    "note": "2027년 잔디 휴장 기간은 아직 정해지지 않음(전화 확인 2026-12-04)",
+    "src": "https://hspg.ihc.go.kr/parkgolf/reservation"
+   },
+   "reserve_url": {
+    "v": "https://hspg.ihc.go.kr/parkgolf/reservation",
+    "src": "https://hspg.ihc.go.kr/parkgolf/reservation"
+   },
+   "phone": {
+    "v": "033-441-0797",
+    "note": "1구장. 2구장 070-8672-0796",
+    "src": "https://tour.ihc.go.kr/hb/portal/sub01?articleSeq=11"
+   },
+   "phone_reserve": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "tistory": "https://creativezone.tistory.com/71",
+   "tistory_title": "/71 화천 산천어 파크골프장",
+   "checked": "2026-12-04",
+   "memo": "운영: 1구장 06:00~21:00(야간 가능), 2구장 06:00~일몰 전. 하루 최대 예약 500명(화천군 관광 누리집).",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "text": "관외 요금을 15,000원으로 정정, 예약 여는 날 추가",
+     "category": "이용 요금",
+     "kind": "정정(이전 표기 오류)",
+     "field": "외지인 요금",
+     "before": "일반 5,000원",
+     "after": "일반 15,000원 / 경로 14,000원 / 청소년 3,000원 / 장애인·유공자 12,500원 (2026년 9월 28일부터)",
+     "src": "https://hspg.ihc.go.kr/parkgolf/reservation"
+    }
+   ],
+   "province": "강원",
+   "closures": []
+  },
+  {
+   "id": "haman-gangnaru",
+   "name": "함안 강나루 파크골프장",
+   "region": "경상",
+   "sigun": "함안군",
+   "address": {
+    "v": "경남 함안군 칠서면 이룡리 265-6 일원",
+    "src": "https://www.haman.go.kr/02698/02714/06677.web?amode=view&idx=17201622&gcode=6161"
+   },
+   "holes": {
+    "v": "75홀",
+    "src": "https://www.haman.go.kr/02698/02714/02877.web"
+   },
+   "fee_out": {
+    "v": "5,000원 (감면 대상 50%)",
+    "src": "https://www.haman.go.kr/02698/02714/02877.web?amode=view&idx=101"
+   },
+   "reserve_method": {
+    "v": "함안군청 통합예약 인터넷접수. 군 밖 주민은 1부(08~12시)만 이용",
+    "src": "https://www.haman.go.kr/02698/02714/02877.web?amode=view&idx=101"
+   },
+   "open_rule": {
+    "v": "매월 10일 오전 10시(그달 16일~말일분), 25일 오전 10시(다음 달 1~15일분). 10일·25일이 토·일·공휴일이면 직전 평일 오전 10시",
+    "src": "https://www.haman.go.kr/02698/02714/02877.web?amode=view&idx=101"
+   },
+   "open_time": {
+    "v": "오전 10시 (매월 10일·25일)",
+    "src": "https://www.haman.go.kr/02698/02714/02877.web?amode=view&idx=101"
+   },
+   "open_schedule": [
+    {
+     "opens": "2026-12-10T10:00",
+     "for": "12월 16일~31일 이용분",
+     "src": "https://www.haman.go.kr/02698/02714/02877.web?amode=view&idx=101"
+    },
+    {
+     "opens": "2026-12-24T10:00",
+     "for": "2027년 1월 1일~15일 이용분 (25일 성탄절이라 전 평일)",
+     "src": "https://www.haman.go.kr/02698/02714/02877.web?amode=view&idx=101"
+    }
+   ],
+   "closed_days": {
+    "v": "매주 화요일, 신정, 설·추석 연휴",
+    "days": [
+     2
+    ],
+    "src": "https://www.haman.go.kr/02698/02714/02877.web?amode=view&idx=101"
+   },
+   "season_closed": {
+    "v": "봄 잔디 휴장은 해마다 군청 공지",
+    "src": "https://www.haman.go.kr/02698/02714/06677.web"
+   },
+   "reserve_url": {
+    "v": "https://www.haman.go.kr/02698/02714/02877.web",
+    "src": "https://www.haman.go.kr/02698/02714/02877.web"
+   },
+   "phone": {
+    "v": "010-9927-2309",
+    "note": "강나루 문의",
+    "src": "https://www.haman.go.kr/02698/02714/02877.web?amode=view&idx=101"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "예약은 인터넷접수. 전화는 문의용",
+    "src": "https://www.haman.go.kr/02698/02714/02877.web?amode=view&idx=101"
+   },
+   "tistory": "",
+   "tistory_title": "",
+   "checked": "2026-12-04",
+   "memo": "함안 다른 구장 휴장: 군북·여항산 월요일, 함안파크골프장(27홀) 수요일. 날씨: 호우·태풍 특보 때 운영 안 함, 7~8월 12~15시 쉼.",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "text": "예약 여는 날 예외와 휴장일 추가",
+     "category": "휴장",
+     "kind": "정보 추가",
+     "src": "https://www.haman.go.kr/02698/02714/02877.web?amode=view&idx=101"
+    }
+   ],
+   "province": "경남",
+   "closures": []
+  },
+  {
+   "id": "cheongju-mihogang",
+   "name": "청주 미호강 파크골프장 (오송구장 포함)",
+   "region": "충북",
+   "sigun": "청주시 흥덕구",
+   "address": {
+    "v": "충북 청주시 흥덕구 미호로 99 (원평동 262-1)",
+    "note": "오송구장: 오송읍 오송생명로 3",
+    "src": "https://www.cjparkgolf.co.kr/theme/home/page_html/sub2_1.html"
+   },
+   "holes": {
+    "v": "36홀 (오송구장도 36홀)",
+    "src": "https://www.cjparkgolf.co.kr/theme/home/page_html/sub2_1.html"
+   },
+   "fee_out": {
+    "v": "타지역 5,000원 (오전·오후 따로)",
+    "note": "청주시민 3,000원, 시민 65세 이상·국가유공자 2,000원. 현장 카드결제",
+    "src": "https://www.cjparkgolf.co.kr/bbs/board.php?bo_table=notice&wr_id=6"
+   },
+   "reserve_method": {
+    "v": "청주시파크골프협회 홈페이지 예약 달력에서 온라인 예약 → 현장 카드결제. 미호강은 개인만(회차당 20명), 오송은 단체 가능(60명)",
+    "src": "https://www.cjparkgolf.co.kr/bbs/board.php?bo_table=notice&wr_id=6"
+   },
+   "open_rule": {
+    "v": "이용일 19일 전부터. 토·일·법정공휴일은 예약 불가",
+    "src": "https://www.cjparkgolf.co.kr/bbs/board.php?bo_table=notice&wr_id=6"
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "토·일·법정공휴일 예약 불가\n* 평일만",
+    "days": [
+     0,
+     6
+    ],
+    "src": "https://www.cjparkgolf.co.kr/bbs/board.php?bo_table=notice&wr_id=6"
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": "",
+    "note": "우천 휴장은 협회 공지"
+   },
+   "reserve_url": {
+    "v": "https://www.cjparkgolf.co.kr/theme/home/page_html/sub5_1.html",
+    "src": "https://www.cjparkgolf.co.kr/theme/home/page_html/sub5_1.html"
+   },
+   "phone": {
+    "v": "043-268-9988",
+    "note": "청주시파크골프협회",
+    "src": "https://www.cjparkgolf.co.kr/theme/home/page_html/sub5_1.html"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "온라인 예약. 전화는 문의용",
+    "src": "https://www.cjparkgolf.co.kr/bbs/board.php?bo_table=notice&wr_id=6"
+   },
+   "tistory": "",
+   "tistory_title": "",
+   "checked": "2026-12-03",
+   "memo": "",
+   "province": "충북",
+   "closures": []
+  },
+  {
+   "id": "busan-hwamyeong",
+   "name": "부산 화명생태공원 파크골프장",
+   "region": "부산",
+   "sigun": "부산 북구",
+   "address": {
+    "v": "부산 북구 화명동 1718-11, 1718-14 (화명생태공원 안)",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf02"
+   },
+   "holes": {
+    "v": "45홀 (A~E 코스, 각 9홀)",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf02"
+   },
+   "fee_out": {
+    "v": "무료",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf02"
+   },
+   "reserve_method": {
+    "v": "예약 없음. 9홀마다 먼저 온 순서대로. 화~금은 부산시민 우선, 토·일은 누구나",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf02"
+   },
+   "open_rule": {
+    "v": "해당 없음 (예약 없음)",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf02"
+   },
+   "open_time": {
+    "v": "해당 없음",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf02"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일",
+    "days": [
+     1
+    ],
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf02"
+   },
+   "season_closed": {
+    "v": "7·8월 매일 오전 11시~오후 3시 휴장\n* 폭염",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf02"
+   },
+   "reserve_url": {
+    "v": "",
+    "src": ""
+   },
+   "phone": {
+    "v": "051-310-6052",
+    "note": "낙동강관리본부 공원관리",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf02"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "예약 없이 선착순. 전화는 문의용",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf02"
+   },
+   "tistory": "https://creativezone.tistory.com/86",
+   "tistory_title": "/86 부산 화명생태공원 파크골프장 45홀",
+   "checked": "2026-12-03",
+   "memo": "운영: 해 뜰 때부터 해 질 때까지. 주차 무료(부산시 생활체육포털).",
+   "province": "부산",
+   "closures": []
+  },
+  {
+   "id": "cheongyang-wangjinnaru",
+   "name": "청양 왕진나루 파크골프장",
+   "region": "충남",
+   "sigun": "청양군",
+   "address": {
+    "v": "충남 청양군 청남면 왕진리 367",
+    "src": "https://www.cheongyang.go.kr/kor/sub05_05_04.do"
+   },
+   "holes": {
+    "v": "36홀 (칠갑·금강·청양·왕진 각 9홀)",
+    "src": "https://www.cheongyang.go.kr/kor/sub05_05_04.do"
+   },
+   "fee_out": {
+    "v": "관외 회차당 10,000원 (2026-08-14부터, 현장 카드결제만, 지역사랑상품권 5천원 지급)",
+    "src": "https://www.cheongyang.go.kr/kor/sub05_05_04.do"
+   },
+   "reserve_method": {
+    "v": "관외는 온라인 예약만(1일 1회, 회차 전까지 취소 가능). 현장 접수는 관내 거주자만",
+    "src": "https://www.cheongyang.go.kr/kor/sub05_05_04.do"
+   },
+   "open_rule": {
+    "v": "확인 중",
+    "src": "",
+    "note": "마감: 회차 전날 오후 5시(군청 페이지)"
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일\n* 운영 화~일요일, 09:00~18:00",
+    "days": [
+     1
+    ],
+    "src": "https://www.cheongyang.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000179765&fileSn=0"
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "https://parkcall.kr/r/wangjinnaru",
+    "src": "https://www.cheongyang.go.kr/kor/sub05_05_04.do"
+   },
+   "phone": {
+    "v": "041-940-4880",
+    "note": "현장 010-4234-4861, 문화체육과 041-940-4862",
+    "src": "https://www.cheongyang.go.kr/kor/sub05_05_04.do"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "관외는 온라인 예약만. 전화는 문의용",
+    "src": "https://www.cheongyang.go.kr/kor/sub05_05_04.do"
+   },
+   "tistory": "https://creativezone.tistory.com/64",
+   "tistory_title": "/64 청양 왕진나루 파크골프장",
+   "checked": "2026-12-03",
+   "memo": "관외 이용자 월례대회 등 자체 대회 금지(군청 페이지).",
+   "province": "충남",
+   "closures": []
+  },
+  {
+   "id": "taean",
+   "name": "태안군 생활체육공원 파크골프장",
+   "region": "충남",
+   "sigun": "태안군",
+   "address": {
+    "v": "충남 태안군 태안읍 기업도시로 443",
+    "src": "https://www.taean.go.kr/tour/sub04_09_03.do"
+   },
+   "holes": {
+    "v": "36홀 (제1 18홀, 제2 18홀)",
+    "src": "https://www.taean.go.kr/tour/sub04_09_03.do"
+   },
+   "fee_out": {
+    "v": "무료",
+    "src": "https://www.taean.go.kr/tour/sub04_09_03.do"
+   },
+   "reserve_method": {
+    "v": "관외자는 전화로 사전 접수(평일 09~18시). 관외자는 제1파크골프장만, 오전 6시~오후 1시 사이 3시간",
+    "src": "https://www.taean.go.kr/tour/sub04_09_03.do"
+   },
+   "open_rule": {
+    "v": "사용 예정일 7일 전까지 전화 신청",
+    "src": "https://www.taean.go.kr/tour/sub04_09_03.do"
+   },
+   "open_time": {
+    "v": "전화 접수 평일 09~18시",
+    "src": "https://www.taean.go.kr/tour/sub04_09_03.do"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "관외자는 화요일 이용 불가\n* 장애인 전용일",
+    "days": [
+     2
+    ],
+    "src": "https://www.taean.go.kr/tour/sub04_09_03.do"
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "",
+    "src": ""
+   },
+   "phone": {
+    "v": "041-675-1235",
+    "note": "현장 문의",
+    "src": "https://www.taean.go.kr/tour/sub04_09_03.do"
+   },
+   "phone_reserve": {
+    "v": "예",
+    "note": "관외자 전화 사전 접수",
+    "src": "https://www.taean.go.kr/tour/sub04_09_03.do"
+   },
+   "tistory": "https://creativezone.tistory.com/69",
+   "tistory_title": "/69 태안 파크골프장",
+   "checked": "2026-12-07",
+   "memo": "제1구장 2017-12 준공, 제2구장 2024-10-09 개장. 이용료 무료.",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "text": "외지인 이용 조건 추가",
+     "category": "예약 방법",
+     "kind": "정보 추가",
+     "src": "https://www.taean.go.kr/tour/sub04_09_03.do"
+    }
+   ],
+   "province": "충남",
+   "closures": []
+  },
+  {
+   "id": "yangpyeong",
+   "name": "양평 파크골프장",
+   "region": "경기",
+   "sigun": "양평군",
+   "address": {
+    "v": "경기 양평군 강상면 교평리 419 일원",
+    "src": "https://www.yp21.go.kr/www/contents.do?key=3879"
+   },
+   "holes": {
+    "v": "81홀 (1구장 36홀, 2구장 27홀, 장애인 18홀)",
+    "src": "https://www.yp21.go.kr/www/contents.do?key=3879"
+   },
+   "fee_out": {
+    "v": "관외 평일 8,000원(65세 이상·유공자 4,000원) / 주말 10,000원(65세 이상·유공자 5,000원)",
+    "note": "예전 값(평일 6,000원·주말 8,000원, 경기공유서비스)은 군청 값과 달라 군청 값으로 바꿈",
+    "src": "https://www.yp21.go.kr/www/contents.do?key=3879"
+   },
+   "reserve_method": {
+    "v": "양평군민은 현장 매표. 관외는 카카오톡 채널로 사전 예약(추첨)",
+    "src": "https://www.yp21.go.kr/www/contents.do?key=3879"
+   },
+   "open_rule": {
+    "v": "이용일 7일 전 오전 10시~오후 1시 카카오톡 신청, 같은 날 오후 1시 5분 당첨 발표",
+    "note": "전화로 확인한 내용. 공식 페이지에서는 아직 못 찾음",
+    "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+   },
+   "open_time": {
+    "v": "오전 10시 (이용일 7일 전)",
+    "note": "전화로 확인한 내용",
+    "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매월 첫째·셋째 월요일, 설·추석 연휴",
+    "note": "전화로 확인한 내용. 매주 월요일이 아니라 첫째·셋째 월요일만",
+    "days": [],
+    "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+   },
+   "season_closed": {
+    "v": "겨울 휴장 1월 1일~2월 28일",
+    "note": "전화로 확인한 내용. 2027년 봄 잔디 휴장은 3~4월 계획이지만 아직 미정",
+    "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+   },
+   "reserve_url": {
+    "v": "https://pf.kakao.com/_KExntxd",
+    "src": "https://www.yp21.go.kr/www/contents.do?key=3879"
+   },
+   "phone": {
+    "v": "031-770-2947",
+    "note": "예약 문의(양평군청)",
+    "src": "https://www.yp21.go.kr/www/contents.do?key=3879"
+   },
+   "phone_reserve": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "tistory": "https://creativezone.tistory.com/72",
+   "tistory_title": "/72 양평 파크골프장",
+   "checked": "2026-12-04",
+   "memo": "운영 09:00~18:00(군청 페이지).",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "text": "관외 요금 정정, 추첨 시각과 휴장일 추가",
+     "category": "이용 요금",
+     "kind": "정정(이전 표기 오류)",
+     "field": "외지인 요금",
+     "before": "관외 6,000원·8,000원",
+     "after": "관외 평일 8,000원(65세 이상·유공자 4,000원) / 주말 10,000원(65세 이상·유공자 5,000원)",
+     "src": "https://www.yp21.go.kr/www/contents.do?key=3879"
+    }
+   ],
+   "province": "경기",
+   "closures": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-02-28",
+     "title": "겨울 휴장",
+     "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+    },
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-07",
+     "title": "정기 휴장(첫째·셋째 월요일)",
+     "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+    },
+    {
+     "from": "2026-12-21",
+     "to": "2026-12-21",
+     "title": "정기 휴장(첫째·셋째 월요일)",
+     "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+    },
+    {
+     "from": "2027-03-01",
+     "to": "2027-03-01",
+     "title": "정기 휴장(첫째·셋째 월요일)",
+     "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+    },
+    {
+     "from": "2027-03-15",
+     "to": "2027-03-15",
+     "title": "정기 휴장(첫째·셋째 월요일)",
+     "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+    },
+    {
+     "from": "2027-04-05",
+     "to": "2027-04-05",
+     "title": "정기 휴장(첫째·셋째 월요일)",
+     "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+    },
+    {
+     "from": "2027-04-19",
+     "to": "2027-04-19",
+     "title": "정기 휴장(첫째·셋째 월요일)",
+     "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+    },
+    {
+     "from": "2027-05-03",
+     "to": "2027-05-03",
+     "title": "정기 휴장(첫째·셋째 월요일)",
+     "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+    },
+    {
+     "from": "2027-05-17",
+     "to": "2027-05-17",
+     "title": "정기 휴장(첫째·셋째 월요일)",
+     "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+    },
+    {
+     "from": "2027-06-07",
+     "to": "2027-06-07",
+     "title": "정기 휴장(첫째·셋째 월요일)",
+     "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+    },
+    {
+     "from": "2027-06-21",
+     "to": "2027-06-21",
+     "title": "정기 휴장(첫째·셋째 월요일)",
+     "src": "전화 확인 2026-12-04(양평군 파크골프장 담당)"
+    }
+   ]
+  },
+  {
+   "id": "daegu-gangchang",
+   "name": "대구 다사 강창 파크골프장 (달성군)",
+   "region": "대구",
+   "sigun": "대구 달성군",
+   "address": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "holes": {
+    "v": "18홀",
+    "src": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007496"
+   },
+   "fee_out": {
+    "v": "무료",
+    "src": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007496"
+   },
+   "reserve_method": {
+    "v": "예약 없이 현장 선착순 입장. 달성군민이 아니면 출생연도 홀짝제로 이용",
+    "note": "선착순 입장은 전화로 확인한 내용(2026-12-04, 공단 관리팀). 홀짝제는 공단 페이지",
+    "src": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007496"
+   },
+   "open_rule": {
+    "v": "예약 제도 없음 (현장 선착순)",
+    "note": "전화로 확인한 내용",
+    "src": "전화 확인 2026-12-04(달성군시설관리공단 관리팀)"
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일",
+    "days": [
+     1
+    ],
+    "src": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007496"
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "",
+    "src": ""
+   },
+   "phone": {
+    "v": "053-659-4108",
+    "src": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007496"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "note": "예약 제도 없음, 현장 선착순(전화 확인 2026-12-04)",
+    "src": "전화 확인 2026-12-04(달성군시설관리공단 관리팀)"
+   },
+   "tistory": "https://creativezone.tistory.com/74",
+   "tistory_title": "/74 대구 강창",
+   "checked": "2026-12-04",
+   "memo": "",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "text": "달성군 구장으로 구분, 현장 선착순 안내 추가",
+     "category": "예약 방법",
+     "kind": "정보 추가",
+     "src": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007496"
+    }
+   ],
+   "province": "대구",
+   "closures": []
+  },
+  {
+   "id": "dalseo-gangchang",
+   "name": "대구 달서강창 파크골프장 (달서구)",
+   "region": "대구",
+   "sigun": "대구 달서구",
+   "address": {
+    "v": "대구 달서구 파호동 401-2 일원",
+    "src": "https://dalseo.daegu.kr/index.do?menu_id=20000339"
+   },
+   "holes": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "fee_out": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_method": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_rule": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "확인 중",
+    "days": [],
+    "src": ""
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "",
+    "src": ""
+   },
+   "phone": {
+    "v": "053-667-3704",
+    "src": "https://dalseo.daegu.kr/index.do?menu_id=20000339",
+    "note": "지훈 12/4 22번 전달 번호"
+   },
+   "phone_reserve": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "tistory": "",
+   "tistory_title": "",
+   "checked": "2026-12-04",
+   "memo": "",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "text": "구장 새로 추가",
+     "category": "기타",
+     "kind": "정보 추가",
+     "src": "https://dalseo.daegu.kr/index.do?menu_id=20000339"
+    }
+   ],
+   "province": "대구",
+   "closures": []
+  },
+  {
+   "id": "chuncheon-soyanggang",
+   "name": "춘천 소양강 파크골프장",
+   "region": "강원",
+   "sigun": "춘천시",
+   "address": {
+    "v": "강원 춘천시 동면 장학리 459-11",
+    "src": "https://www.chuncheon.go.kr/happiness/life-news/?bbsId=BBSMSTR_000000000294&nttId=459067&flag=view"
+   },
+   "holes": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "fee_out": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_method": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_rule": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "확인 중",
+    "days": [],
+    "src": ""
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": "",
+    "note": "2024년에는 3.18~5.31 휴장 공지(춘천시). 2027년 공지 전"
+   },
+   "reserve_url": {
+    "v": "",
+    "src": ""
+   },
+   "phone": {
+    "v": "033-240-7150",
+    "src": "https://www.chuncheon.go.kr/happiness/life-news/?bbsId=BBSMSTR_000000000294&nttId=459067&flag=view"
+   },
+   "phone_reserve": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "tistory": "https://creativezone.tistory.com/78",
+   "tistory_title": "/78 춘천 소양강",
+   "checked": "2026-12-03",
+   "memo": "",
+   "province": "강원",
+   "closures": []
+  },
+  {
+   "id": "iksan-mokcheon",
+   "name": "익산 목천지구 파크골프장",
+   "region": "전북",
+   "sigun": "익산시",
+   "address": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "holes": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "fee_out": {
+    "v": "관외 6,000원 (1인 1회 4시간, 법정 감면 대상 2,400원)",
+    "src": "https://www.iksan.go.kr/reserve/board/post/view.do?boardUid=ff8080819992ac14019993367fa3026e&menuUid=ff8080819973cd4701997482f1e103ca&postUid=afcbfa7d83d745d881bf59f9242e47c4"
+   },
+   "reserve_method": {
+    "v": "익산시 통합예약 체육시설예약에 목천지구 파크골프장 있음",
+    "src": "https://www.iksan.go.kr/reserve"
+   },
+   "open_rule": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "확인 중",
+    "days": [],
+    "src": ""
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "https://www.iksan.go.kr/reserve",
+    "src": "https://www.iksan.go.kr/reserve"
+   },
+   "phone": {
+    "v": "",
+    "src": ""
+   },
+   "phone_reserve": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "tistory": "https://creativezone.tistory.com/80",
+   "tistory_title": "/80 익산 목천지구 이리로",
+   "checked": "2026-12-03",
+   "memo": "",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "text": "요금 추가",
+     "category": "이용 요금",
+     "kind": "정보 추가",
+     "src": "https://www.iksan.go.kr/reserve"
+    }
+   ],
+   "province": "전북",
+   "closures": []
+  }
+ ],
+ "agencies": {
+  "busan.go.kr": "부산광역시",
+  "www.busan.go.kr": "부산광역시",
+  "dalseo.daegu.kr": "대구 달서구청",
+  "golf.yeojuuc.or.kr": "여주도시공사",
+  "www.yeojuuc.or.kr": "여주도시공사",
+  "hspg.ihc.go.kr": "화천군 파크골프장 누리집",
+  "tour.ihc.go.kr": "화천군 관광 누리집",
+  "parkgolf.cauc.or.kr": "천안도시공사",
+  "www.cauc.or.kr": "천안도시공사",
+  "parkgolf.dssiseol.or.kr": "달성군시설관리공단",
+  "www.asan.go.kr": "아산시청",
+  "www.cheongyang.go.kr": "청양군청",
+  "www.chuncheon.go.kr": "춘천시청",
+  "www.cjparkgolf.co.kr": "청주시파크골프협회",
+  "www.cwsisul.or.kr": "창원시설공단",
+  "www.daejeon.go.kr": "대전광역시청",
+  "www.dangjin.go.kr": "당진시청",
+  "www.djsiseol.or.kr": "대전시설관리공단",
+  "www.eshare.go.kr": "공유누리(행정안전부)",
+  "www.gumi.go.kr": "구미시청",
+  "www.haman.go.kr": "함안군청",
+  "www.iksan.go.kr": "익산시청",
+  "www.sjfmc.or.kr": "세종시설관리공단",
+  "www.taean.go.kr": "태안군청",
+  "www.yp21.go.kr": "양평군청"
+ },
+ "events": []
+};
