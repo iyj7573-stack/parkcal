@@ -9,10 +9,12 @@ button{font-weight:bold;cursor:pointer}label{display:block;font-weight:bold;marg
 </style></head><body><div class="wrap"><nav class="nav"><a href="index.html">구장 찾기</a><a href="calendar.html">월 달력</a><a href="changes.html">변경사항</a><a href="report.html">틀린 정보 알리기</a></nav><h1>틀린 정보 알리기</h1><p>보내 주신 내용은 바로 반영하지 않아요. 공식 출처를 확인한 뒤에 고칩니다.</p>
 <label for="c">구장 이름</label><select id="c"></select><label for="w">어떤 정보가 틀렸나요</label><input id="w" placeholder="예: 요금, 휴장일">
 <label for="s">맞는 내용</label><textarea id="s" rows="4"></textarea><label for="p">연락처 (안 써도 돼요)</label><input id="p">
-<p><button id="send">메일로 보내기</button></p><p><button id="copy">내용 복사하기</button></p><p id="msg"></p>
-<p><small>'메일로 보내기'를 누르면 휴대폰이나 컴퓨터의 메일 앱이 열려요. 거기서 보내기를 눌러야 전달됩니다. 메일 앱이 안 열리면 내용을 복사해서 parkcal@agent.yomates.ai 로 보내 주세요.</small></p></div><script src="data/courses.js"></script><script src="common.js"></script><script>(function(){var sel=document.getElementById("c");sel.innerHTML=window.COURSES.courses.map(function(c){return "<option>"+PG.esc(c.name)+"</option>";}).join("")+"<option>기타</option>";
+<p><button id="send" style="background:var(--green);color:#fff">보내기</button></p><p id="msg" role="status" style="font-weight:bold"></p>
+<p><small>'보내기'를 누르면 바로 접수돼요. 보낸 내용은 메일 전달 서비스(Web3Forms)를 거쳐 운영자에게 오고, 정보 확인에만 씁니다.</small></p></div><script src="data/courses.js"></script><script src="common.js"></script><script>(function(){var sel=document.getElementById("c");sel.innerHTML=window.COURSES.courses.map(function(c){return "<option>"+PG.esc(c.name)+"</option>";}).join("")+"<option>기타</option>";
 function v(i){return document.getElementById(i).value.trim();}
-function text(){return "구장: "+v("c")+"\n틀린 정보: "+v("w")+"\n맞는 내용: "+v("s")+"\n연락처(선택): "+v("p");}
-function ready(){if(v("w")&&v("s"))return true;document.getElementById("msg").textContent="틀린 정보와 맞는 내용을 써 주세요.";return false;}
-document.getElementById("send").onclick=function(){if(ready())location.href="mailto:parkcal@agent.yomates.ai?subject="+encodeURIComponent("[정보 제보] "+v("c"))+"&body="+encodeURIComponent(text());};
-document.getElementById("copy").onclick=function(){if(ready())navigator.clipboard.writeText(text()).then(function(){document.getElementById("msg").textContent="복사했어요.";});};})();</script></body></html>
+function say(t){document.getElementById("msg").textContent=t;}
+var btn=document.getElementById("send");
+btn.onclick=function(){if(!v("w")||!v("s")){say("틀린 정보와 맞는 내용을 써 주세요.");return;}
+btn.disabled=true;say("보내는 중이에요...");
+function fail(){btn.disabled=false;say("보내지 못했어요. 잠시 뒤 다시 눌러 주세요.");}
+fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:"b3c105ca-9bba-4e92-a035-846c1b188c29",subject:"[정보 제보] "+v("c"),from_name:"파크캘 제보","구장":v("c"),"틀린 정보":v("w"),"맞는 내용":v("s"),"연락처(선택)":v("p")})}).then(function(r){return r.json();}).then(function(j){if(!j.success){fail();return;}btn.disabled=false;["w","s","p"].forEach(function(i){document.getElementById(i).value="";});say("보냈어요. 고맙습니다. 공식 출처를 확인한 뒤 고칠게요.");}).catch(fail);};})();</script></body></html>
