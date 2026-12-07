@@ -1,0 +1,18 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>틀린 정보 알리기 | 파크골프 예약달력</title><meta name="description" content="틀린 정보 알리기"><style>
+:root{--green:#2e7d32;--dark:#1b5e20;--line:#d9d9d9}*{box-sizing:border-box}
+body{margin:0;background:#fafaf7;color:#1a1a1a;font:19px/1.65 "Malgun Gothic",sans-serif;word-break:keep-all}
+.wrap{max-width:880px;margin:0 auto;padding:0 14px 60px}h1{font-size:29px;margin:18px 0 10px}a{color:#1a4fa0}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.nav a{padding:10px 14px;border:2px solid var(--green);border-radius:12px;text-decoration:none;font-weight:bold;color:var(--dark);background:#fff}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+select,input,textarea,button{font:inherit;width:100%;padding:12px;border:2px solid var(--green);border-radius:12px;background:#fff}
+button{font-weight:bold;cursor:pointer}label{display:block;font-weight:bold;margin:14px 0 4px}small{color:#555}
+</style></head><body><div class="wrap"><nav class="nav"><a href="index.html">구장 찾기</a><a href="calendar.html">월 달력</a><a href="changes.html">변경사항</a><a href="report.html">틀린 정보 알리기</a></nav><h1>틀린 정보 알리기</h1><p>보내 주신 내용은 바로 반영하지 않아요. 공식 출처를 확인한 뒤에 고칩니다.</p>
+<label for="c">구장 이름</label><select id="c"></select><label for="w">어떤 정보가 틀렸나요</label><input id="w" placeholder="예: 요금, 휴장일">
+<label for="s">맞는 내용</label><textarea id="s" rows="4"></textarea><label for="p">연락처 (안 써도 돼요)</label><input id="p">
+<p><button id="send">메일로 보내기</button></p><p><button id="copy">내용 복사하기</button></p><p id="msg"></p>
+<p><small>'메일로 보내기'를 누르면 휴대폰이나 컴퓨터의 메일 앱이 열려요. 거기서 보내기를 눌러야 전달됩니다. 메일 앱이 안 열리면 내용을 복사해서 parkcal@agent.yomates.ai 로 보내 주세요.</small></p></div><script src="data/courses.js"></script><script src="common.js"></script><script>(function(){var sel=document.getElementById("c");sel.innerHTML=window.COURSES.courses.map(function(c){return "<option>"+PG.esc(c.name)+"</option>";}).join("")+"<option>기타</option>";
+function v(i){return document.getElementById(i).value.trim();}
+function text(){return "구장: "+v("c")+"\n틀린 정보: "+v("w")+"\n맞는 내용: "+v("s")+"\n연락처(선택): "+v("p");}
+function ready(){if(v("w")&&v("s"))return true;document.getElementById("msg").textContent="틀린 정보와 맞는 내용을 써 주세요.";return false;}
+document.getElementById("send").onclick=function(){if(ready())location.href="mailto:parkcal@agent.yomates.ai?subject="+encodeURIComponent("[정보 제보] "+v("c"))+"&body="+encodeURIComponent(text());};
+document.getElementById("copy").onclick=function(){if(ready())navigator.clipboard.writeText(text()).then(function(){document.getElementById("msg").textContent="복사했어요.";});};})();</script></body></html>
