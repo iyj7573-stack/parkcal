@@ -30,7 +30,7 @@ button{font-weight:bold;cursor:pointer}label{display:block;font-weight:bold;marg
 <div class="head"><button id="prev">이전 달</button><b id="m"></b><button id="next">다음 달</button></div>
 <p><span class="t o">열림</span> 예약 여는 날 <span class="t c">휴장</span> 정기 휴장·이용 불가 <span class="t s">기간</span> 임시·계절 휴장</p>
 <div class="grid" id="g"></div><div class="box" id="d">날짜를 누르면 구장이 보여요.</div>
-<p><small>날짜가 확인된 일정만 표시해요. 표시가 없다고 꼭 문을 연다는 뜻은 아니에요. 공휴일·명절 휴장, 날짜가 정해지지 않은 잔디 휴장, 날씨 휴장은 구장에 전화로 확인하세요.</small></p></main></div></div><script src="data/courses.js"></script><script src="common.js"></script><script>(function(){
+<p><small>날짜가 확인된 일정만 표시해요. 표시가 없다고 꼭 문을 연다는 뜻은 아니에요. 공휴일·명절 휴장, 날짜가 정해지지 않은 잔디 휴장, 날씨 휴장은 구장에 전화로 확인하세요.</small></p></main></div></div><script src="data/courses.js"></script><script src="common.js?v=2"></script><script>(function(){
 var L=window.COURSES.courses, now=new Date(), y=now.getFullYear(), m=now.getMonth(), picked=null;
 function $(i){return document.getElementById(i);}
 var ids=L.map(function(c){return c.id;}), one=(location.search.match(/[?&]c=([\w-]+)/)||[])[1], applied=null;
