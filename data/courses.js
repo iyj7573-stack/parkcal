@@ -608,8 +608,8 @@ window.COURSES = {
    "region": "충남",
    "sigun": "공주시",
    "address": {
-    "v": "확인 중",
-    "src": ""
+    "v": "충남 공주시 웅진동 714-1 일원",
+    "src": "https://www.gongju.go.kr/bbs/BBSMSTR_000000001651/view.do?nttId=B000000337774Do0eL4q"
    },
    "holes": {
     "v": "확인 중",
@@ -633,9 +633,11 @@ window.COURSES = {
    },
    "open_schedule": [],
    "closed_days": {
-    "v": "확인 중",
-    "days": [],
-    "src": ""
+    "v": "매주 월요일",
+    "days": [
+     1
+    ],
+    "src": "https://www.gongju.go.kr/bbs/BBSMSTR_000000001651/view.do?nttId=B000000337904Go9rI2i"
    },
    "season_closed": {
     "v": "확인 중",
@@ -646,8 +648,8 @@ window.COURSES = {
     "src": ""
    },
    "phone": {
-    "v": "",
-    "src": ""
+    "v": "041-840-8674",
+    "src": "https://www.gongju.go.kr/bbs/BBSMSTR_000000001651/view.do?nttId=B000000337774Do0eL4q"
    },
    "phone_reserve": {
     "v": "확인 중",
@@ -655,10 +657,33 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/75",
    "tistory_title": "/75 공주 곰나루 파크골프장 이용요금·주차",
-   "checked": "2026-12-02",
-   "memo": "",
+   "checked": "2026-12-08",
+   "memo": "요금과 타지역 이용 방법은 전화로 확인해 주세요.",
    "province": "충남",
-   "closures": []
+   "closures": [],
+   "history": [
+    {
+     "date": "2026-12-08",
+     "text": "주소 추가",
+     "category": "주소",
+     "kind": "정보 추가",
+     "src": "https://www.gongju.go.kr/bbs/BBSMSTR_000000001651/view.do?nttId=B000000337774Do0eL4q"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "휴장일 추가",
+     "category": "휴장일",
+     "kind": "정보 추가",
+     "src": "https://www.gongju.go.kr/bbs/BBSMSTR_000000001651/view.do?nttId=B000000337904Go9rI2i"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "전화번호 추가",
+     "category": "전화번호",
+     "kind": "정보 추가",
+     "src": "https://www.gongju.go.kr/bbs/BBSMSTR_000000001651/view.do?nttId=B000000337774Do0eL4q"
+    }
+   ]
   },
   {
    "id": "buyeo-baekmagang",
@@ -1951,15 +1976,16 @@ window.COURSES = {
    "sigun": "춘천시",
    "address": {
     "v": "강원 춘천시 동면 장학리 459-11",
-    "src": "https://www.chuncheon.go.kr/happiness/life-news/?bbsId=BBSMSTR_000000000294&nttId=459067&flag=view"
+    "src": "https://rev.cuc.or.kr/www/58"
    },
    "holes": {
-    "v": "확인 중",
-    "src": ""
+    "v": "36홀",
+    "src": "https://rev.cuc.or.kr/www/58"
    },
    "fee_out": {
-    "v": "확인 중",
-    "src": ""
+    "v": "관외 성인 8,000원 (1일 1회 4시간)",
+    "src": "https://rev.cuc.or.kr/www/58",
+    "note": "청소년·군인 6,000원, 어린이 4,000원. 만 65세 이상·장애인·국가유공자 50% 감면"
    },
    "reserve_method": {
     "v": "확인 중",
@@ -1975,9 +2001,11 @@ window.COURSES = {
    },
    "open_schedule": [],
    "closed_days": {
-    "v": "확인 중",
-    "days": [],
-    "src": ""
+    "v": "매주 월요일",
+    "days": [
+     1
+    ],
+    "src": "https://rev.cuc.or.kr/www/58"
    },
    "season_closed": {
     "v": "확인 중",
@@ -1990,7 +2018,7 @@ window.COURSES = {
    },
    "phone": {
     "v": "033-240-7150",
-    "src": "https://www.chuncheon.go.kr/happiness/life-news/?bbsId=BBSMSTR_000000000294&nttId=459067&flag=view"
+    "src": "https://rev.cuc.or.kr/www/58"
    },
    "phone_reserve": {
     "v": "확인 중",
@@ -1998,10 +2026,33 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/78",
    "tistory_title": "/78 춘천 소양강",
-   "checked": "2026-12-03",
-   "memo": "",
+   "checked": "2026-12-08",
+   "memo": "운영 시간 08:00~17:00. 겨울에는 휴장하며 날짜는 전화로 확인해 주세요.",
    "province": "강원",
-   "closures": []
+   "closures": [],
+   "history": [
+    {
+     "date": "2026-12-08",
+     "text": "홀 수 추가",
+     "category": "홀 수",
+     "kind": "정보 추가",
+     "src": "https://rev.cuc.or.kr/www/58"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "이용 요금 추가",
+     "category": "이용 요금",
+     "kind": "정보 추가",
+     "src": "https://rev.cuc.or.kr/www/58"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "휴장일 추가",
+     "category": "휴장일",
+     "kind": "정보 추가",
+     "src": "https://rev.cuc.or.kr/www/58"
+    }
+   ]
   },
   {
    "id": "iksan-mokcheon",
@@ -2009,24 +2060,24 @@ window.COURSES = {
    "region": "전북",
    "sigun": "익산시",
    "address": {
-    "v": "확인 중",
-    "src": ""
+    "v": "전북 익산시 오산면 목천리 655-13",
+    "src": "https://www.iksan.go.kr/reserve/index.do?menuUid=ff8080819a383753019a3923e1b501a2"
    },
    "holes": {
-    "v": "확인 중",
-    "src": ""
+    "v": "36홀",
+    "src": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2159891"
    },
    "fee_out": {
     "v": "관외 6,000원 (1인 1회 4시간, 법정 감면 대상 2,400원)",
     "src": "https://www.iksan.go.kr/reserve/board/post/view.do?boardUid=ff8080819992ac14019993367fa3026e&menuUid=ff8080819973cd4701997482f1e103ca&postUid=afcbfa7d83d745d881bf59f9242e47c4"
    },
    "reserve_method": {
-    "v": "익산시 통합예약 체육시설예약에 목천지구 파크골프장 있음",
-    "src": "https://www.iksan.go.kr/reserve"
+    "v": "온라인 선착순 예약 (타지역 주민: 하루 오전 20명, 오후 20명, 1인 1일 1회)",
+    "src": "https://www.iksan.go.kr/reserve/index.do?menuUid=ff8080819a383753019a3923e1b501a2"
    },
    "open_rule": {
-    "v": "확인 중",
-    "src": ""
+    "v": "이용일 하루 전부터 예약",
+    "src": "https://www.iksan.go.kr/reserve/index.do?menuUid=ff8080819a383753019a3923e1b501a2"
    },
    "open_time": {
     "v": "확인 중",
@@ -2034,21 +2085,23 @@ window.COURSES = {
    },
    "open_schedule": [],
    "closed_days": {
-    "v": "확인 중",
-    "days": [],
-    "src": ""
+    "v": "매주 월요일, 노동절",
+    "days": [
+     1
+    ],
+    "src": "https://www.iksan.go.kr/reserve/index.do?menuUid=ff8080819a383753019a3923e1b501a2"
    },
    "season_closed": {
     "v": "확인 중",
     "src": ""
    },
    "reserve_url": {
-    "v": "https://www.iksan.go.kr/reserve",
-    "src": "https://www.iksan.go.kr/reserve"
+    "v": "https://www.iksan.go.kr/reserve/index.do?menuUid=ff8080819a383753019a3923e1b501a2",
+    "src": "https://www.iksan.go.kr/reserve/index.do?menuUid=ff8080819a383753019a3923e1b501a2"
    },
    "phone": {
-    "v": "",
-    "src": ""
+    "v": "063-859-4615",
+    "src": "https://www.iksan.go.kr/reserve/index.do?menuUid=ff8080819a383753019a3923e1b501a2"
    },
    "phone_reserve": {
     "v": "확인 중",
@@ -2056,8 +2109,8 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/80",
    "tistory_title": "/80 익산 목천지구 이리로",
-   "checked": "2026-12-03",
-   "memo": "",
+   "checked": "2026-12-08",
+   "memo": "운영 시간 여름 07:00~18:00, 겨울 08:00~17:00. 겨울 휴장 날짜는 전화로 확인해 주세요.",
    "history": [
     {
      "date": "2026-12-04",
@@ -2065,6 +2118,27 @@ window.COURSES = {
      "category": "이용 요금",
      "kind": "정보 추가",
      "src": "https://www.iksan.go.kr/reserve"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "홀 수 추가",
+     "category": "홀 수",
+     "kind": "정보 추가",
+     "src": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2159891"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "예약 방법 추가",
+     "category": "예약 방법",
+     "kind": "정보 추가",
+     "src": "https://www.iksan.go.kr/reserve/index.do?menuUid=ff8080819a383753019a3923e1b501a2"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "휴장일 추가",
+     "category": "휴장일",
+     "kind": "정보 추가",
+     "src": "https://www.iksan.go.kr/reserve/index.do?menuUid=ff8080819a383753019a3923e1b501a2"
     }
    ],
    "province": "전북",
