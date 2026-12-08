@@ -8,6 +8,14 @@
 <title>부여 백마강 파크골프장 예약 방법·요금·휴장일</title>
 <meta name="description" content="예약 여는 날: 확인 중 | 부여 백마강 파크골프장 요금·휴장일·전화번호">
 <style>
+.calhead{display:flex;gap:8px;align-items:center;margin:10px 0}.calhead button{font:inherit;font-weight:bold;padding:10px 14px;border:2px solid var(--green);border-radius:12px;background:#fff;color:var(--green-dark);cursor:pointer}
+.calhead button:disabled{opacity:.35;cursor:default}.calhead b{flex:1;text-align:center;font-size:24px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.cal .w{text-align:center;font-weight:bold}
+.cal .d{min-height:78px;border:1px solid var(--line);border-radius:8px;background:#fff;display:flex;flex-direction:column;align-items:center;gap:2px;padding:3px 1px;font-size:20px}
+.cal .d.now{border:3px solid #1a1a1a}.cal .k{font-size:15px;font-weight:bold;border-radius:6px;padding:0 4px;white-space:nowrap}
+.k.o{background:#2e7d32;color:#fff}.k.c{background:#dcdcdc;color:#222}.k.s{background:#ffd8a8;color:#5c3200}
+.calnote{font-size:18px;color:var(--sub)}@media(max-width:520px){.cal .k{font-size:12px;padding:0 1px}.cal .d{font-size:17px}}
+
 :root{--green:#2e7d32;--green-dark:#1b5e20;--ink:#1a1a1a;--sub:#555;--line:#d9d9d9;--bg:#fafaf7;--warn:#fff4e5;--warn-ink:#8a4b00}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.7 "Malgun Gothic","Apple SD Gothic Neo",sans-serif}
 .wrap{max-width:880px;margin:0 auto;padding:0 16px 60px}h1{font-size:32px;line-height:1.3;margin:28px 0 6px}
@@ -28,30 +36,32 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
   <p><a href="../index.html">← 파크골프장 예약 달력</a></p>
   <h1>부여 백마강 파크골프장</h1>
   <p class="where">부여군 · 확인 중</p>
-  <p class="stamp">정보 상태 <b>미확인</b><br>정보 확인일 <b>2026년 12월 2일</b><br>출처: </p>
+  <p class="stamp">정보 상태 <b>확인 중</b><br>정보 확인일 <b>2026년 12월 7일</b><br>출처: 공유누리(행정안전부)</p>
   <p class="today" id="today"></p>
-  <div class="btns"><a class="btn post" href="https://creativezone.tistory.com/82" target="_blank" rel="noopener">부여 백마강 파크골프장 자세히 알아보기</a></div>
+  <div class="btns"><a class="btn tel" href="tel:07041343975">전화 걸기 070-4134-3975</a><a class="btn post" href="https://creativezone.tistory.com/82" target="_blank" rel="noopener">부여 백마강 파크골프장 자세히 알아보기</a></div>
 
   <h2>한눈에 보기</h2>
   <dl>
-    <dt>요금 (관외)</dt><dd><span class="pending">확인 중, 전화로 문의</span></dd>
-    <dt>예약 방법</dt><dd><span class="pending">확인 중, 전화로 문의</span></dd>
+    <dt>요금 (관외)</dt><dd>1일 6,000원 (기본요금)<br><span class="note">2027년 1월 1일부터 부여군민 무료화 예정(군청 보도자료). 관외 요금이 바뀌는지는 확인 중</span><br><a class="src" href="https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398" target="_blank" rel="noopener">출처: https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398</a></dd>
+    <dt>예약 방법</dt><dd>개인은 예약 없이 현장 접수. 단체(20인 이상)는 방문 전 전화 접수<br><a class="src" href="https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398" target="_blank" rel="noopener">출처: https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398</a></dd>
     <dt>예약 여는 규칙</dt><dd><span class="pending">확인 중, 전화로 문의</span></dd>
     <dt>예약 여는 시각</dt><dd><span class="pending">확인 중, 전화로 문의</span></dd>
     <dt>정기 휴장일</dt><dd><span class="pending">확인 중, 전화로 문의</span></dd>
     <dt>기간 휴장</dt><dd><span class="pending">확인 중, 전화로 문의</span></dd>
-    <dt>운영 시간·참고</dt><dd><span class="pending">확인 중, 전화로 문의</span></dd>
+    <dt>운영 시간·참고</dt><dd>2026-12-31까지 잔디 보식·시설 정비로 출입 전면 통제, 2027-01-01 재개장 예정(부여군청 보도자료 12/3).</dd>
     <dt>홀 수</dt><dd><span class="pending">확인 중, 전화로 문의</span></dd>
-    <dt>주소</dt><dd><span class="pending">확인 중, 전화로 문의</span></dd>
-    <dt>전화</dt><dd><span class="pending">확인 중, 전화로 문의</span></dd>
-    <dt>임시 휴장일</dt><dd>정보 확인 중</dd><dt>예약 여는 날·이용 일정</dt><dd>정보 확인 중</dd><dt>공식 홈페이지</dt><dd>정보 확인 중</dd>
+    <dt>주소</dt><dd>충남 부여군 부여읍 계백로180번길 10-33 (군수리 273-3)<br><span class="note">부여군청 보도자료에는 &#x27;군수리 268-1 일원&#x27;으로 적혀 있음</span><br><a class="src" href="https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398" target="_blank" rel="noopener">출처: https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398</a></dd>
+    <dt>전화</dt><dd>070-4134-3975<br><span class="note">단체 문의(공유누리). 군청 교육체육과 체육시설팀 041-830-3975</span><br><a class="src" href="https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398" target="_blank" rel="noopener">출처: https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398</a></dd>
+    <dt>임시 휴장일</dt><dd>2026-12-03 ~ 2026-12-31 시설 개선 휴장 (잔디 보식·시설 정비, 출입 전면 통제)<br></dd><dt>예약 여는 날·이용 일정</dt><dd>정보 확인 중</dd><dt>공식 홈페이지</dt><dd>정보 확인 중</dd>
   </dl>
+
+  <h2>이 구장 달력</h2><p class="pending">예약 여는 날과 휴장 규칙이 아직 공식 안내로 다 확인되지 않았어요. 전화로 확인해 주세요. <a href="tel:07041343975">070-4134-3975</a></p>
 
   <div class="btns"><a class="btn post" href="../calendar.html?c=buyeo-baekmagang">이 구장 월 달력 보기</a><a class="btn post" href="../report.html">틀린 정보 알리기</a></div>
 
   <h2>정보 출처</h2>
-  <ul class="near"></ul>
-  
+  <ul class="near"><li><a href="https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398" target="_blank" rel="noopener">공유누리(행정안전부)</a></li></ul>
+  <h2>업데이트 기록</h2><ul class="near"><li>2026년 12월 7일: 요금 새로 확인<br>이전: 확인 중<br>지금: 1일 6,000원 (기본요금)</li><li>2026년 12월 7일: 예약 방법 새로 확인<br>이전: 확인 중<br>지금: 개인 현장 접수, 단체(20인 이상) 전화 접수</li><li>2026년 12월 7일: 12월 말까지 휴장<br>이전: 없음<br>지금: 2026-12-31까지 시설 개선 전면 휴장, 2027-01-01 재개장 예정</li></ul>
 
   <h2>같은 지역 다른 구장</h2>
   <ul class="near"><li><a href="yesan-muhancheon.html">예산 무한천 파크골프장</a></li><li><a href="hongseong.html">홍성군 파크골프장</a></li><li><a href="asan-yisunsin.html">아산 이순신 파크골프장</a></li><li><a href="seosan.html">서산 파크골프장</a></li><li><a href="dangjin-haenaru.html">당진 해나루 파크골프장 (2구장)</a></li><li><a href="cheonan-yugwansun.html">천안 유관순 파크골프장</a></li><li><a href="gongju-gomnaru.html">공주 곰나루 파크골프장</a></li><li><a href="cheongyang-wangjinnaru.html">청양 왕진나루 파크골프장</a></li><li><a href="taean.html">태안군 생활체육공원 파크골프장</a></li></ul>
@@ -66,7 +76,7 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
   var days = [], known = false, names = "일월화수목금토";
   var sched = [];
   var now = new Date(), d = now.getDay(), t = "오늘(" + names[d] + "요일) ";
-  var closures = [];
+  var closures = [["2026-12-03", "2026-12-31", "\uc2dc\uc124 \uac1c\uc120 \ud734\uc7a5 (\uc794\ub514 \ubcf4\uc2dd\u00b7\uc2dc\uc124 \uc815\ube44, \ucd9c\uc785 \uc804\uba74 \ud1b5\uc81c)"]];
   var k = now.getFullYear() + "-" + ("0" + (now.getMonth()+1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
   var hit = closures.filter(function(x){ return k >= x[0] && k <= x[1]; })[0];
   if (hit) t += "휴장일이에요: " + hit[2] + ".";
