@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//parkcal.kr//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:changwon-daesan-202612200900@parkcal.kr
+DTSTAMP:20261208T051948Z
+DTSTART:20261220T000000Z
+DTEND:20261220T003000Z
+SUMMARY:창원 대산면 파크골프장 예약 여는 날
+DESCRIPTION:2027년 1월 이용분\n공식 예약: https://sisulreserve.c
+ wsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility
+ /reservation/aae39ad8-3288-4dfa-87e5-4bcfd2affa98?itemUid=2cc52a85-bc00-
+ 4490-b27e-1fa72ec4428b\n전화: 055-712-0231\n일정은 바뀔 수 있
+ 어요. https://parkcal.kr/courses/changwon-daesan.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:창원 대산면 파크골프장 예약 여는 날
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:창원 대산면 파크골프장 예약 여는 날
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:changwon-daesan-202701200900@parkcal.kr
+DTSTAMP:20261208T051948Z
+DTSTART:20270120T000000Z
+DTEND:20270120T003000Z
+SUMMARY:창원 대산면 파크골프장 예약 여는 날
+DESCRIPTION:2027년 2월 이용분\n공식 예약: https://sisulreserve.c
+ wsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility
+ /reservation/aae39ad8-3288-4dfa-87e5-4bcfd2affa98?itemUid=2cc52a85-bc00-
+ 4490-b27e-1fa72ec4428b\n전화: 055-712-0231\n일정은 바뀔 수 있
+ 어요. https://parkcal.kr/courses/changwon-daesan.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:창원 대산면 파크골프장 예약 여는 날
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:창원 대산면 파크골프장 예약 여는 날
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

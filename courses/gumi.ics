@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//parkcal.kr//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gumi-202612140900@parkcal.kr
+DTSTAMP:20261208T051948Z
+DTSTART:20261214T000000Z
+DTEND:20261214T003000Z
+SUMMARY:구미 파크골프장 (낙동강체육공원) 예약 여는 날
+DESCRIPTION:12월 20일(일)까지 이용분\n공식 예약: https://www.
+ gumi.go.kr/reservation\n전화: 054-480-4924\n일정은 바뀔 수 있
+ 어요. https://parkcal.kr/courses/gumi.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:구미 파크골프장 (낙동강체육공원) 예약 여는 
+ 날
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:구미 파크골프장 (낙동강체육공원) 예약 여는 
+ 날
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

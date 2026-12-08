@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//parkcal.kr//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dangjin-haenaru-202612140900@parkcal.kr
+DTSTAMP:20261208T051948Z
+DTSTART:20261214T000000Z
+DTEND:20261214T003000Z
+SUMMARY:당진 해나루 파크골프장 (2구장) 예약 여는 날
+DESCRIPTION:12월 19일~31일 이용분\n공식 예약: https://www.dangj
+ in.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490\n전화: 070-
+ 4403-3531\n일정은 바뀔 수 있어요. https://parkcal.kr/courses/da
+ ngjin-haenaru.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:당진 해나루 파크골프장 (2구장) 예약 여는 날
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:당진 해나루 파크골프장 (2구장) 예약 여는 날
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dangjin-haenaru-202612240900@parkcal.kr
+DTSTAMP:20261208T051948Z
+DTSTART:20261224T000000Z
+DTEND:20261224T003000Z
+SUMMARY:당진 해나루 파크골프장 (2구장) 예약 여는 날
+DESCRIPTION:1월 이용분\n공식 예약: https://www.dangjin.go.kr/fmre
+ s/rent/info/?centerId=DJ0226&facilityId=F0490\n전화: 070-4403-3531\n
+ 일정은 바뀔 수 있어요. https://parkcal.kr/courses/dangjin-haena
+ ru.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:당진 해나루 파크골프장 (2구장) 예약 여는 날
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:당진 해나루 파크골프장 (2구장) 예약 여는 날
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
