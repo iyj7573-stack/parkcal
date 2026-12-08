@@ -1,5 +1,5 @@
 window.COURSES = {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "rules": "칸마다 v(값)와 src(공식 출처 주소)를 둔다. 공식 페이지에서 확인 못 한 칸은 v를 '확인 중', src를 빈칸으로 둔다. closed_days는 0=일 1=월 … 6=토.",
  "courses": [
   {
@@ -433,7 +433,7 @@ window.COURSES = {
    },
    "phone": {
     "v": "042-724-3236",
-    "note": "1구장",
+    "note": "1구장. 공단 체육시설관리팀 문의 042-724-3232",
     "src": "https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=7970"
    },
    "phone_reserve": {
@@ -443,7 +443,19 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/79",
    "tistory_title": "/79 대전 갑천 파크골프장 예약",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
+   "history": [
+    {
+     "date": "2026-12-07",
+     "category": "문의 전화",
+     "kind": "표기 추가",
+     "field": "문의 전화",
+     "before": "042-724-3236 (1구장)",
+     "after": "042-724-3236 (1구장), 공단 체육시설관리팀 042-724-3232",
+     "text": "공단 문의 번호 추가",
+     "src": "https://www.djsiseol.or.kr/portal/sub020716_02.asp"
+    }
+   ],
    "memo": "이용 시간 2부제: 오전 09:00~13:00, 오후 14:00~18:00. 오전 9~12시에 시간당 비 3mm 이상이면 하루 휴장(공단 안내).",
    "province": "대전",
    "closures": [
@@ -512,7 +524,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/73",
    "tistory_title": "/73 세종 금강 파크골프장 예약 방법·관외 이용료",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "memo": "운영: 세종시설관리공단.",
    "province": "세종",
    "closures": []
@@ -654,20 +666,22 @@ window.COURSES = {
    "region": "충남",
    "sigun": "부여군",
    "address": {
-    "v": "확인 중",
-    "src": ""
+    "v": "충남 부여군 부여읍 계백로180번길 10-33 (군수리 273-3)",
+    "note": "부여군청 보도자료에는 '군수리 268-1 일원'으로 적혀 있음",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
    },
    "holes": {
     "v": "확인 중",
     "src": ""
    },
    "fee_out": {
-    "v": "확인 중",
-    "src": ""
+    "v": "1일 6,000원 (기본요금)",
+    "note": "2027년 1월 1일부터 부여군민 무료화 예정(군청 보도자료). 관외 요금이 바뀌는지는 확인 중",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
    },
    "reserve_method": {
-    "v": "확인 중",
-    "src": ""
+    "v": "개인은 예약 없이 현장 접수. 단체(20인 이상)는 방문 전 전화 접수",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
    },
    "open_rule": {
     "v": "확인 중",
@@ -692,19 +706,60 @@ window.COURSES = {
     "src": ""
    },
    "phone": {
-    "v": "",
-    "src": ""
+    "v": "070-4134-3975",
+    "note": "단체 문의(공유누리). 군청 교육체육과 체육시설팀 041-830-3975",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
    },
    "phone_reserve": {
-    "v": "확인 중",
-    "src": ""
+    "v": "단체만",
+    "note": "20인 이상 단체는 전화 접수. 개인은 현장 접수",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
    },
    "tistory": "https://creativezone.tistory.com/82",
    "tistory_title": "/82 부여 백마강 파크골프장 예약 안내",
-   "checked": "2026-12-02",
-   "memo": "",
+   "checked": "2026-12-07",
+   "history": [
+    {
+     "date": "2026-12-07",
+     "category": "요금",
+     "kind": "새로 확인",
+     "field": "외지인 요금",
+     "before": "확인 중",
+     "after": "1일 6,000원 (기본요금)",
+     "text": "요금 새로 확인",
+     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "예약 방법",
+     "kind": "새로 확인",
+     "field": "예약 방법",
+     "before": "확인 중",
+     "after": "개인 현장 접수, 단체(20인 이상) 전화 접수",
+     "text": "예약 방법 새로 확인",
+     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
+    },
+    {
+     "date": "2026-12-07",
+     "category": "휴장",
+     "kind": "임시 휴장",
+     "field": "임시 휴장",
+     "before": "없음",
+     "after": "2026-12-31까지 시설 개선 전면 휴장, 2027-01-01 재개장 예정",
+     "text": "12월 말까지 휴장",
+     "src": "https://www.buyeo.go.kr/_prog/_board/?code=news_07&site_dvs_cd=kr&menu_dvs_cd=0408&mode=V&no=sIwd1b7WyoqHXYqEqwYGUQ"
+    }
+   ],
+   "memo": "2026-12-31까지 잔디 보식·시설 정비로 출입 전면 통제, 2027-01-01 재개장 예정(부여군청 보도자료 12/3).",
    "province": "충남",
-   "closures": []
+   "closures": [
+    {
+     "from": "2026-12-03",
+     "to": "2026-12-31",
+     "title": "시설 개선 휴장 (잔디 보식·시설 정비, 출입 전면 통제)",
+     "src": "https://www.buyeo.go.kr/_prog/_board/?code=news_07&site_dvs_cd=kr&menu_dvs_cd=0408&mode=V&no=sIwd1b7WyoqHXYqEqwYGUQ"
+    }
+   ]
   },
   {
    "id": "changwon-daesan",
@@ -775,10 +830,30 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/83",
    "tistory_title": "/83 창원 대산면 파크골프장 (90홀)",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "memo": "운영 시간: 하절기(4~9월) 06:00~19:00, 동절기(10~3월) 07:00~17:00. 12:00~13:00은 이용 제한. 예약은 1인 1건, 인원별로 따로.",
    "province": "경남",
-   "closures": []
+   "closures": [],
+   "cal": {
+    "closed_weekdays": [
+     3
+    ],
+    "weekday_holiday_shift": true,
+    "closed_dates": [
+     "2027-01-01"
+    ],
+    "closed_ranges": [],
+    "open_rule": {
+     "type": "monthly",
+     "days": [
+      20
+     ],
+     "time": "09:00",
+     "for": "다음 달 이용분"
+    },
+    "src": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html",
+    "memo": "수요일이 공휴일이면 다음 날 휴장. 설·추석 연휴 휴장."
+   }
   },
   {
    "id": "busan-daejeo",
@@ -1036,7 +1111,20 @@ window.COURSES = {
    "checked": "2026-12-02",
    "memo": "운영 시간은 달마다 다름: 1~2월 08:00~17:00, 7~8월 06:00~20:00, 11~12월 08:00~17:30. 관외 한 시간대 정원 오학 50~55명, 점동 25명, 대신 80~90명.",
    "province": "경기",
-   "closures": []
+   "closures": [],
+   "cal": {
+    "closed_weekdays": [
+     2
+    ],
+    "closed_dates": [],
+    "closed_ranges": [],
+    "open_rule": {
+     "type": "days_before",
+     "n": 7
+    },
+    "src": "https://www.yeojuuc.or.kr/sub1/golf/ohak.do",
+    "memo": "오학 구장 기준(점동 월요일, 대신 수요일 휴장). 예약 여는 시각은 확인 중."
+   }
   },
   {
    "id": "hwacheon-sancheoneo",
@@ -1111,7 +1199,15 @@ window.COURSES = {
     }
    ],
    "province": "강원",
-   "closures": []
+   "closures": [],
+   "cal": {
+    "closed_weekdays": [],
+    "closed_dates": [],
+    "closed_ranges": [],
+    "open_rule": null,
+    "src": "https://hspg.ihc.go.kr/parkgolf/reservation",
+    "memo": "정기 휴장 없음. 예약 여는 날(14일 전 0시)은 전화로만 확인돼 달력에 표시하지 않음. 2027년 잔디 휴장 기간 미정."
+   }
   },
   {
    "id": "haman-gangnaru",
@@ -1193,7 +1289,28 @@ window.COURSES = {
     }
    ],
    "province": "경남",
-   "closures": []
+   "closures": [],
+   "cal": {
+    "closed_weekdays": [
+     2
+    ],
+    "closed_dates": [
+     "2027-01-01"
+    ],
+    "closed_ranges": [],
+    "open_rule": {
+     "type": "monthly",
+     "days": [
+      10,
+      25
+     ],
+     "time": "10:00",
+     "shift": "prev_weekday",
+     "for": "10일은 그달 16일~말일분, 25일은 다음 달 1~15일분"
+    },
+    "src": "https://www.haman.go.kr/02698/02714/02877.web?amode=view&idx=101",
+    "memo": "10일·25일이 토·일·공휴일이면 직전 평일 10시에 열림. 설·추석 연휴 휴장."
+   }
   },
   {
    "id": "cheongju-mihogang",
@@ -1259,7 +1376,22 @@ window.COURSES = {
    "checked": "2026-12-03",
    "memo": "",
    "province": "충북",
-   "closures": []
+   "closures": [],
+   "cal": {
+    "closed_weekdays": [
+     0,
+     6
+    ],
+    "closed_holidays": true,
+    "closed_dates": [],
+    "closed_ranges": [],
+    "open_rule": {
+     "type": "days_before",
+     "n": 19
+    },
+    "src": "https://www.cjparkgolf.co.kr/bbs/board.php?bo_table=notice&wr_id=6",
+    "memo": "토·일·법정공휴일은 예약 불가(평일만). 예약 여는 시각은 확인 중."
+   }
   },
   {
    "id": "busan-hwamyeong",
@@ -1937,6 +2069,68 @@ window.COURSES = {
    ],
    "province": "전북",
    "closures": []
+  },
+  {
+   "id": "pyeongtaek-jinwi",
+   "name": "평택 진위 파크골프장",
+   "region": "경기",
+   "province": "경기",
+   "sigun": "평택시",
+   "address": {
+    "v": "경기 평택시 진위면 신리 142-1",
+    "src": "https://www.pyeongtaek.go.kr/depart/contents.do?mid=0602060000"
+   },
+   "holes": {
+    "v": "18홀",
+    "src": "https://www.pyeongtaek.go.kr/depart/contents.do?mid=0602060000"
+   },
+   "fee_out": {
+    "v": "성인 평일 3,300원 / 토요일·공휴일 4,400원 / 65세 이상 50% 감면",
+    "src": "https://www.pyeongtaek.go.kr/depart/contents.do?mid=0602060000",
+    "note": "청소년 평일 2,200원, 토요일·공휴일 3,300원"
+   },
+   "reserve_method": {
+    "v": "관외자는 네이버 예약 또는 전화(031-611-1103) 확인. 오전 10명, 오후 10명, 주 단위 예약",
+    "src": "https://m.booking.naver.com/booking/12/bizes/1622652",
+    "note": "네이버 예약 안내: 관외자 네이버 예약 필수, 아이디당 주 1회(수~월), 현장결제, 장비 대여 없음. 평택시청 안내: 주 단위 예약 전화 031-611-1103"
+   },
+   "open_rule": {
+    "v": "매주 수요일 네이버 예약 열림",
+    "src": "전화 확인 2026-12-07(진위파크골프장)"
+   },
+   "open_time": {
+    "v": "오전 9시",
+    "src": "전화 확인 2026-12-07(진위파크골프장)"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 화요일, 국경일",
+    "src": "https://www.pyeongtaek.go.kr/depart/contents.do?mid=0602060000",
+    "note": "전화 안내(12/7)는 법정공휴일 휴장",
+    "days": [
+     2
+    ]
+   },
+   "season_closed": {
+    "v": "겨울 휴장 없음",
+    "src": "전화 확인 2026-12-07(진위파크골프장)",
+    "note": "2027년 봄 잔디 휴장은 3월 말~4월 초 예정이나 미정"
+   },
+   "reserve_url": {
+    "v": "https://m.booking.naver.com/booking/12/bizes/1622652",
+    "src": "https://m.booking.naver.com/booking/12/bizes/1622652"
+   },
+   "phone": {
+    "v": "031-611-1103",
+    "src": "https://www.pyeongtaek.go.kr/depart/contents.do?mid=0602060000"
+   },
+   "phone_reserve": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "checked": "2026-12-08",
+   "memo": "운영 09:00~18:00, 점심 12:00~13:00.",
+   "closures": []
   }
  ],
  "agencies": {
@@ -1964,7 +2158,9 @@ window.COURSES = {
   "www.iksan.go.kr": "익산시청",
   "www.sjfmc.or.kr": "세종시설관리공단",
   "www.taean.go.kr": "태안군청",
-  "www.yp21.go.kr": "양평군청"
+  "www.yp21.go.kr": "양평군청",
+  "www.pyeongtaek.go.kr": "평택시청",
+  "m.booking.naver.com": "네이버 예약(평택시 운영)"
  },
  "events": []
 };
