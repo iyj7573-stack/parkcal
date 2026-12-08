@@ -206,7 +206,8 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
         var k = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
         if (days.indexOf(d.getDay()) >= 0 || (c.closures || []).some(function (x) { return k >= x.from && k <= x.to; })) hits.push(md(d));
       }
-      if (hits.length) weekRows.push('<span class="when">' + hits.join(", ") + "</span><br>" + tag(c) + esc(nm(c)) + " (" + esc(regularOnly(c.closed_days.v)) + ")");
+      // 26번 6항: 이름은 개별 페이지 링크, 옆에 '휴장' 글자
+      if (hits.length) weekRows.push('<span class="when">' + hits.join(", ") + "</span><br>" + tag(c) + '<a href="courses/' + esc(c.id) + '.html">' + esc(nm(c)) + "</a> <b>휴장</b> (" + esc(regularOnly(c.closed_days.v)) + ")");
     });
     var unknown = list.filter(function (c) { return !c.closed_days || c.closed_days.v === "확인 중"; }).map(function (c) { return c.name; });
     if (unknown.length) weekRows.push('<small class="ask">' + esc(unknown.join(", ")) + " — 쉬는 요일은 전화로 확인하세요.</small>");
