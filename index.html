@@ -77,6 +77,12 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
 @media (max-width:520px){.regions{grid-template-columns:repeat(4,1fr)}.regions button{font-size:21px;min-height:52px}}
 .menu a.cal{background:var(--green);color:#fff;font-size:30px;padding:22px 12px}
 .sublinks a{display:inline-block;margin-right:18px;padding:8px 0;font-size:18px;color:var(--green-dark);text-decoration:underline}
+
+.row-go{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0;text-decoration:none;color:var(--ink)}
+.row-go .n{flex:1;font-weight:bold}.row-go small{display:block;font-weight:normal;font-size:19px;color:var(--sub)}.row-go .arr{font-size:30px;color:var(--green);font-weight:bold}
+.mine{border:4px solid var(--green);border-radius:18px;background:#fff;padding:16px;margin:18px 0}.mine h2{border:0;margin:0 0 4px;padding:0}.mine p{margin:0}
+.btn.save{background:#14306b;color:#fff}.linkbtn{font:inherit;font-size:19px;background:none;border:0;color:#555;text-decoration:underline;padding:6px 0;cursor:pointer}
+.menu{margin-top:24px}
 </style>
 <style>@import url(https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css);body{font-family:"Pretendard Variable",Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;letter-spacing:-0.012em;-webkit-font-smoothing:antialiased;text-wrap:pretty}h1,h2,h3{letter-spacing:-0.03em;text-wrap:balance}.btn{letter-spacing:-0.02em}dt{letter-spacing:-0.02em}body{word-break:keep-all;overflow-wrap:break-word}.btn{word-break:keep-all}a.src{display:none}</style></head>
 <body>
@@ -84,27 +90,27 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
   <header>
     <h1>파크골프장 예약 달력</h1>
     <p class="today" id="today"></p>
-    <nav class="menu"><a class="cal" href="calendar.html">&#128197; 월 달력 보기</a></nav>
     <input type="search" id="q" class="search" placeholder="구장 이름이나 지역을 써 보세요 (예: 창원, 오학)" aria-label="구장 찾기" autocomplete="off">
     <nav class="regions" id="regions" aria-label="지역 선택"></nav>
   </header>
 
-  <h2>오늘 예약 열리는 곳</h2>
-  <div class="list plain" id="openToday"></div>
+  <div id="mine"></div>
 
-  <h2>2주 안에 예약 열리는 곳</h2>
-  <div class="list plain" id="openSoon"></div>
+  <div id="soonBox">
+    <h2>곧 예약 열려요</h2>
+    <div id="openSoon"></div>
+  </div>
 
-  <h2>이번 주 쉬는 곳 <small style="font-size:19px;font-weight:normal">(오늘부터 7일)</small></h2>
-  <div class="list" id="closedWeek"></div>
+  <nav class="menu"><a class="cal" href="calendar.html">&#128197; 월 달력 보기</a></nav>
 
-  <h2 id="courseTitle">구장 안내</h2>
+  <h2 id="courseTitle">전체 구장</h2>
   <div id="courses"></div>
+
+  <details id="closedBox"><summary>이번 주 쉬는 곳 보기</summary><div id="closedWeek"></div></details>
 
   <footer>
     <p class="sublinks"><a href="changes.html">변경사항</a> <a href="report.html">틀린 정보 알리기</a></p>
-    <p>'확인 완료'는 홀 수·외지인 요금·예약 방법·정기 휴장·전화번호 5가지를 확인했다는 뜻입니다. 나머지 칸은 '확인 중'일 수 있어요.</p>
-    <p>지자체·시설공단·협회 안내에서 확인했고, 전화로 확인한 값은 따로 표시했습니다. 구장마다 '정보 확인일'을 적었고, 출처는 상세정보 화면에서 볼 수 있습니다. '확인 중'은 아직 공식 안내를 찾지 못한 칸입니다.</p>
+    <p>지자체·시설공단·협회 안내에서 확인했고, 전화로 확인한 값은 따로 표시했습니다. 구장마다 '정보 확인일'을 적었고, 출처는 구장 화면에서 볼 수 있습니다. '확인 중'은 아직 공식 안내를 찾지 못한 칸입니다.</p>
     <p>요금과 휴장일은 바뀔 수 있으니 가시기 전에 전화로 한 번 더 확인하세요. <span id="updated"></span></p>
   <p style="margin-top:24px;font-size:18px"><a href="about.html">사이트 소개</a> · <a href="privacy.html">개인정보 처리방침</a> · <a href="contact.html">문의</a></p></footer>
 </div>
@@ -162,19 +168,33 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
     });
   }
 
-  function listHtml(rows, empty) {
-    return rows.length ? rows.map(function (r) { return r.indexOf('<a class="go') === 0 ? r : '<div class="row">' + r + "</div>"; }).join("") : '<div class="empty">' + empty + "</div>";
-  }
-
   function tag(c) { return '<span class="tag">' + esc(c.province) + "</span>"; }
-  // 이름 앞에 지역 표시가 붙으므로 이름이 같은 지역명으로 시작하면 한 번만 보여 준다
   function nm(c) { return c.name.indexOf(c.province + " ") === 0 ? c.name.slice(c.province.length + 1) : c.name; }
-  // 예약 주소가 있으면 예약 사이트, 전화 예약 구장은 전화, 그 밖은 상세 화면
-  function goButton(c, when) {
-    var kind = "info", href = "courses/" + c.id + ".html", act = "눌러서 예약 방법 보기", ext = "";
-    if (c.reserve_url && c.reserve_url.v) { kind = ""; href = c.reserve_url.v; act = "눌러서 예약하기 ›"; ext = ' target="_blank" rel="noopener"'; }
-    else if (c.phone_reserve && c.phone_reserve.v === "예" && c.phone && c.phone.v) { kind = "call"; href = telHref(c.phone.v); act = "눌러서 전화 예약<br>" + esc(c.phone.v); }
-    return '<a class="go ' + kind + '" href="' + esc(href) + '"' + ext + ">" + tag(c) + "<b>" + esc(nm(c)) + '</b><span class="t">' + when + '</span><span class="a">' + act + "</span></a>";
+  function hm(d) { return d.getHours() + "시" + (d.getMinutes() ? " " + d.getMinutes() + "분" : ""); }
+  function nextOpen(c) {
+    return (c.open_schedule || []).filter(function (o) { return new Date(o.opens) >= today; })
+      .sort(function (a, b) { return a.opens < b.opens ? -1 : 1; })[0];
+  }
+  function row(c, sub) {
+    return '<a class="row-go" href="courses/' + esc(c.id) + '.html"><span class="n">' + tag(c) + esc(nm(c)) +
+      (sub ? "<small>" + sub + "</small>" : "") + '</span><span class="arr">›</span></a>';
+  }
+  function mineId() { try { return localStorage.getItem("pg-mine"); } catch (e) { return null; } }
+
+  function drawMine() {
+    var box = document.getElementById("mine"), id = mineId();
+    var c = DATA.courses.filter(function (x) { return x.id === id; })[0];
+    if (!c) { box.innerHTML = ""; return; }
+    var o = nextOpen(c), h = '<div class="mine"><h2>★ ' + esc(c.name) + "</h2>";
+    if (o) h += "<p>예약 여는 날 <b>" + md(new Date(o.opens)) + " " + hm(new Date(o.opens)) + "</b></p>";
+    h += '<div class="btns">';
+    if (c.reserve_url && c.reserve_url.v) h += '<a class="btn reserve" href="' + esc(c.reserve_url.v) + '" target="_blank" rel="noopener">예약하러 가기</a>';
+    if (c.phone && c.phone.v) h += '<a class="btn tel" href="' + telHref(c.phone.v) + '">전화 걸기<br>' + esc(c.phone.v) + "</a>";
+    if ((c.open_schedule || []).some(function (x) { return new Date(x.opens) > now; })) h += '<a class="btn save" href="courses/' + esc(c.id) + '.ics">📲 예약 여는 날 저장</a>';
+    h += '<a class="btn post" href="courses/' + esc(c.id) + '.html">내 구장 자세히 보기</a></div>';
+    h += '<button type="button" class="linkbtn" id="unmine">내 구장 해제</button></div>';
+    box.innerHTML = h;
+    document.getElementById("unmine").onclick = function () { try { localStorage.removeItem("pg-mine"); } catch (e) {} drawMine(); };
   }
 
   function draw() {
@@ -182,103 +202,44 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
     var qe = document.getElementById("q");
     if (qe && !qe.__on) { qe.__on = true; qe.addEventListener("input", function () { query = qe.value; draw(); }); }
     var list = DATA.courses.filter(inRegion);
+    var searching = !!query;
     var t0 = today.getTime(), day = 86400000;
+    drawMine();
+    document.getElementById("mine").style.display = searching ? "none" : "";
 
-    var openToday = [], openSoon = [];
+    var soon = [];
     list.forEach(function (c) {
-      (c.open_schedule || []).forEach(function (o) {
-        var d = new Date(o.opens), dd = new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
-        var hm = ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2);
-        var line = goButton(c, md(d) + " " + hm + " · " + esc(o.for));
-        if (dd === t0) openToday.push(line);
-        else if (dd > t0 && dd <= t0 + 14 * day) openSoon.push({ t: dd, h: line });
-      });
+      var o = nextOpen(c);
+      if (!o) return;
+      var d = new Date(o.opens), dd = new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+      if (dd <= t0 + 14 * day) soon.push({ t: d.getTime(), h: row(c, (dd === t0 ? "<b>오늘</b> " : md(d) + " ") + hm(d)) });
     });
-    openSoon.sort(function (a, b) { return a.t - b.t; });
-    document.getElementById("openToday").innerHTML = listHtml(openToday, "오늘 예약이 열리는 구장은 없습니다.");
-    document.getElementById("openSoon").innerHTML = listHtml(openSoon.map(function (x) { return x.h; }), "2주 안에 예약 여는 날이 공지된 구장이 없습니다.");
+    soon.sort(function (a, b) { return a.t - b.t; });
+    document.getElementById("openSoon").innerHTML = soon.map(function (x) { return x.h; }).join("");
+    document.getElementById("soonBox").style.display = !searching && soon.length ? "" : "none";
 
-    // 쉬는 곳: 오늘부터 7일 (확정된 휴장을 먼저 보여 줌)
-    var weekRows = [];
-    var left = 6;
+    document.getElementById("courseTitle").textContent = (query ? "찾은 구장" : (region === "전체" ? "전체" : region) + " 구장") + " (" + list.length + "곳)";
+    document.getElementById("courses").innerHTML = list.length ? list.map(function (c) { return row(c, esc(c.sigun)); }).join("") : '<p class="empty">해당하는 구장이 없습니다.</p>';
+
+    var week = [], unknown = [];
     list.forEach(function (c) {
-      var days = (c.closed_days && c.closed_days.days) || [];
-      var hits = [];
-      for (var i = 0; i <= left; i++) {
-        var d = new Date(t0 + i * day);
-        var k = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+      if (!c.closed_days || c.closed_days.v === "확인 중") { unknown.push(c.name); return; }
+      var days = c.closed_days.days || [], hits = [];
+      for (var i = 0; i <= 6; i++) {
+        var d = new Date(t0 + i * day), k = ymd(d);
         if (days.indexOf(d.getDay()) >= 0 || (c.closures || []).some(function (x) { return k >= x.from && k <= x.to; })) hits.push(md(d));
       }
-      // 26번 6항: 이름은 개별 페이지 링크, 옆에 '휴장' 글자
-      if (hits.length) weekRows.push('<span class="when">' + hits.join(", ") + "</span><br>" + tag(c) + '<a href="courses/' + esc(c.id) + '.html">' + esc(nm(c)) + "</a> <b>휴장</b> (" + esc(regularOnly(c.closed_days.v)) + ")");
+      if (hits.length) week.push(row(c, hits.join(", ") + " 휴장"));
     });
-    var unknown = list.filter(function (c) { return !c.closed_days || c.closed_days.v === "확인 중"; }).map(function (c) { return c.name; });
-    if (unknown.length) weekRows.push('<small class="ask">' + esc(unknown.join(", ")) + " — 쉬는 요일은 전화로 확인하세요.</small>");
-    document.getElementById("closedWeek").innerHTML = listHtml(weekRows, "앞으로 7일 동안 정기 휴장인 구장이 없습니다.") + '<p class="weathernote">비·눈·폭염 등 기상 상황과 구장 운영 정책에 따라 임시로 쉴 수 있어요. 가시기 전에 전화로 한 번 확인해 주세요.</p>';
-
-    document.getElementById("courseTitle").textContent = (region === "전체" ? "전체" : region) + (query ? " \u201c" + query + "\u201d 찾은 결과" : " 구장 안내") + " (" + list.length + "곳)";
-    var box = document.getElementById("courses");
-    if (!list.length) { box.innerHTML = '<div class="card"><p>해당 지역에 등록된 구장이 없습니다</p></div>'; return; }
-    box.innerHTML = list.map(card).join("");
+    document.getElementById("closedWeek").innerHTML = (week.join("") || '<p class="empty">앞으로 7일 동안 정기 휴장인 구장이 없습니다.</p>') +
+      (unknown.length ? '<p class="ask">' + esc(unknown.join(", ")) + " 은 쉬는 요일을 전화로 확인하세요.</p>" : "") +
+      '<p class="weathernote">비·눈·폭염 등 기상 상황과 구장 운영 정책에 따라 임시로 쉴 수 있어요. 가시기 전에 전화로 한 번 확인해 주세요.</p>';
+    document.getElementById("closedBox").style.display = searching ? "none" : "";
   }
 
-  function isPending(f) { return !f || !f.v || f.v === "확인 중"; }
-
-  // 확인된 칸만 한 줄씩 보여 주고, 못 찾은 칸은 '전화로 확인하세요' 한 줄로 묶는다.
-  function rows(c, openSched) {
-    var F = [["홀 수", c.holes], ["외지인 요금", c.fee_out], ["예약 방법", c.reserve_method],
-             ["예약 여는 규칙", c.open_rule], ["예약 여는 시각", c.open_time],
-             ["정기 휴장", c.closed_days], ["계절 휴장", c.season_closed], ["전화 예약", c.phone_reserve]];
-    var out = "", ask = [];
-    F.forEach(function (x, i) {
-      if (isPending(x[1])) ask.push(x[0]);
-      else out += "<dt>" + x[0] + "</dt><dd>" + val(x[1]) + "</dd>";
-      if (i === 4 && openSched) out += "<dt>예약 여는 날</dt><dd>" + openSched + src(c.open_schedule[0]) + "</dd>";
-    });
-    if (ask.length) out += '<dt>전화로 확인</dt><dd class="ask">' + esc(ask.join(", ")) + (c.phone && c.phone.v ? " — 위 전화 버튼으로 물어보세요." : " — 공식 안내를 찾는 중이에요.") + "</dd>";
-    out += "<dt>정보 확인일</dt><dd>" + esc(c.checked) + "</dd>";
-    if (c.history && c.history.length) { var h = c.history[c.history.length - 1]; out += "<dt>최근 업데이트</dt><dd>" + esc(h.date) + " " + esc(h.text) + "</dd>"; }
-    return out;
-  }
-
-  function card(c) {
-    var b = [];
-    if (c.reserve_url && c.reserve_url.v) b.push('<a class="btn reserve" href="' + esc(c.reserve_url.v) + '" target="_blank" rel="noopener">예약 바로가기</a>');
-    else if (!c.reserve_method || c.reserve_method.v === "확인 중") b.push('<span class="btn none">예약 방법 확인 중</span>');
-    else if (/^예약 (없|필요 없)/.test(c.reserve_method.v)) b.push('<span class="btn none">예약 없이 이용</span>');
-    else b.push('<span class="btn none">온라인 예약 없음</span>');
-    if (c.phone && c.phone.v) {
-      var pr = c.phone_reserve && c.phone_reserve.v;
-      var label = pr === "예" ? "전화 예약 " : "전화 문의 ";
-      b.push('<a class="btn tel" href="' + telHref(c.phone.v) + '">' + label.trim() + "<br>" + esc(c.phone.v) + "</a>");
-    }
-    var more = '<a class="btn post" href="courses/' + esc(c.id) + '.html">상세정보 보기</a>';
-    if (c.tistory) more += '<a class="btn post" href="' + esc(c.tistory) + '" target="_blank" rel="noopener">' + esc(c.name) + " 자세히 알아보기</a>";
-    var brief = "";
-    [["외지인 요금", c.fee_out], ["정기 휴장", c.closed_days]].forEach(function (x) { brief += "<dt>" + x[0] + "</dt><dd>" + (isPending(x[1]) ? '<span class="pending">전화로 확인</span>' : esc(x[1].v).replace(/\n/g, "<br>")) + "</dd>"; });
-    var g = "";
-    if (c.guide) {
-      g = "<details><summary>그림으로 보는 예약 순서</summary><ol>" +
-        c.guide.steps.map(function (s, i) {
-          var img = c.guide.images[i] ? '<a href="' + esc(c.guide.images[i]) + '" target="_blank" title="크게 보기"><img src="' + esc(c.guide.images[i]) + '" alt="' + (i + 1) + "단계 화면: " + esc(s) + '" loading="lazy"></a><small>그림을 누르면 크게 보여요.</small>' : "";
-          return "<li>" + esc(s) + img + "</li>";
-        }).join("") + "</ol><p><small>" + esc(c.guide.note) + "</small></p></details>";
-    }
-
-    var openSched = (c.open_schedule || []).map(function (o) {
-      var d = new Date(o.opens);
-      return md(d) + " " + ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2) + " → " + esc(o.for);
-    }).join("<br>");
-
-    return '<article class="card" id="' + esc(c.id) + '">' +
-      "<h3>" + tag(c) + esc(nm(c)) + "</h3>" + '<span class="st ' + PG.status(c)[0] + '">' + PG.status(c)[1] + "</span>" +
-      '<p class="where">' + esc(c.address ? c.address.v : c.region + " " + c.sigun) + "</p>" +
-      '<div class="btns">' + b.join("") + "</div>" +
-      "<dl>" + brief + "</dl>" +
-      "<details><summary>자세한 정보 펼치기</summary><dl>" + rows(c, openSched) + "</dl>" +
-      (c.memo ? '<p class="memo">' + esc(c.memo) + "</p>" : "") + '<div class="btns">' + more + "</div></details>" +
-      g + '<p class="src-line">정보 확인일 ' + esc(c.checked) + "</p></article>";
-  }
+  var hash = location.hash.slice(1);
+  if (DATA.courses.some(function (c) { return c.id === hash; })) location.replace("courses/" + hash + ".html");
+  window.addEventListener("pageshow", function (e) { if (e.persisted) drawMine(); });
 
   draw();
 })();
