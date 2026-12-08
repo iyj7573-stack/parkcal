@@ -23,7 +23,7 @@ button{font-weight:bold;cursor:pointer}label{display:block;font-weight:bold;marg
 @media(min-width:900px){.wrap{max-width:1180px}.cols{display:grid;grid-template-columns:340px minmax(0,1fr);gap:20px;align-items:start}
 .picker,.picker.open{display:flex;position:sticky;top:10px;height:calc(100vh - 20px);min-height:620px;inset:auto;border:1px solid var(--line);border-radius:14px;z-index:auto}
 #closePick,#openPick{display:none}#q{order:2}.picker .regions{order:3;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible}.picker .regions button{width:100%;padding:4px 0;min-height:38px;font-size:16px}}
-</style></head><body><div class="wrap"><nav class="nav"><a href="index.html">구장 찾기</a><a href="calendar.html">월 달력</a><a href="changes.html">변경사항</a><a href="report.html">틀린 정보 알리기</a></nav><h1>예약·휴장 월 달력</h1><div class="cols">
+</style></head><body><div class="wrap"><nav class="nav"><a href="index.html">구장 찾기</a><a href="calendar.html">월 달력</a></nav><h1>예약·휴장 월 달력</h1><div class="cols">
 <aside class="picker" id="picker" aria-label="구장 고르기"><div class="phead"><b>구장 고르기</b><button id="closePick" type="button">닫기</button></div>
 <input type="search" id="q" placeholder="구장 이름 검색" aria-label="구장 이름 검색" autocomplete="off"><nav class="regions" id="r" aria-label="지역 선택"></nav>
 <div class="clist" id="list"></div><div class="pbar"><b id="count"></b><button id="all" type="button">전체 선택/해제</button><button id="apply" type="button">적용</button></div></aside>
@@ -31,7 +31,7 @@ button{font-weight:bold;cursor:pointer}label{display:block;font-weight:bold;marg
 <div class="head"><button id="prev">이전 달</button><b id="m"></b><button id="next">다음 달</button></div>
 <p><span class="t o">열림</span> 예약 여는 날 <span class="t c">휴장</span> 정기 휴장·이용 불가 <span class="t s">기간</span> 임시·계절 휴장</p>
 <div class="grid" id="g"></div><div class="box" id="d">날짜를 누르면 구장이 보여요.</div>
-<p><small>날짜가 확인된 일정만 표시해요. 표시가 없다고 꼭 문을 연다는 뜻은 아니에요. 공휴일·명절 휴장, 날짜가 정해지지 않은 잔디 휴장, 날씨 휴장은 구장에 전화로 확인하세요.</small></p></main></div></div><script src="data/courses.js"></script><script src="common.js?v=2"></script><script>(function(){
+<p><small>날짜가 확인된 일정만 표시해요. 표시가 없다고 꼭 문을 연다는 뜻은 아니에요. 공휴일·명절 휴장, 날짜가 정해지지 않은 잔디 휴장, 날씨 휴장은 구장에 전화로 확인하세요.</small></p></main></div></div><p style="margin:28px 12px;font-size:18px;text-align:center"><a href="changes.html">변경사항</a> &nbsp;&nbsp; <a href="report.html">틀린 정보 알리기</a></p><script src="data/courses.js"></script><script src="common.js?v=2"></script><script>(function(){
 var L=window.COURSES.courses, now=new Date(), y=now.getFullYear(), m=now.getMonth(), picked=null;
 function $(i){return document.getElementById(i);}
 var ids=L.map(function(c){return c.id;}), one=(location.search.match(/[?&]c=([\w-]+)/)||[])[1], applied=null;

@@ -75,6 +75,8 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
 .src-line{font-size:18px;color:#555;margin:14px 0 0}
 @media (max-width:560px){body{font-size:22px} h1{font-size:31px} h2{font-size:27px}}
 @media (max-width:520px){.regions{grid-template-columns:repeat(4,1fr)}.regions button{font-size:21px;min-height:52px}}
+.menu a.cal{background:var(--green);color:#fff;font-size:30px;padding:22px 12px}
+.sublinks a{display:inline-block;margin-right:18px;padding:8px 0;font-size:18px;color:var(--green-dark);text-decoration:underline}
 </style>
 <style>@import url(https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css);body{font-family:"Pretendard Variable",Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;letter-spacing:-0.012em;-webkit-font-smoothing:antialiased;text-wrap:pretty}h1,h2,h3{letter-spacing:-0.03em;text-wrap:balance}.btn{letter-spacing:-0.02em}dt{letter-spacing:-0.02em}body{word-break:keep-all;overflow-wrap:break-word}.btn{word-break:keep-all}a.src{display:none}</style></head>
 <body>
@@ -82,7 +84,7 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
   <header>
     <h1>파크골프장 예약 달력</h1>
     <p class="today" id="today"></p>
-    <nav class="menu"><a href="calendar.html">월 달력 보기</a><a href="changes.html">변경사항</a><a href="report.html">틀린 정보 알리기</a></nav>
+    <nav class="menu"><a class="cal" href="calendar.html">&#128197; 월 달력 보기</a></nav>
     <input type="search" id="q" class="search" placeholder="구장 이름이나 지역을 써 보세요 (예: 창원, 오학)" aria-label="구장 찾기" autocomplete="off">
     <nav class="regions" id="regions" aria-label="지역 선택"></nav>
   </header>
@@ -100,6 +102,7 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
   <div id="courses"></div>
 
   <footer>
+    <p class="sublinks"><a href="changes.html">변경사항</a> <a href="report.html">틀린 정보 알리기</a></p>
     <p>'확인 완료'는 홀 수·외지인 요금·예약 방법·정기 휴장·전화번호 5가지를 확인했다는 뜻입니다. 나머지 칸은 '확인 중'일 수 있어요.</p>
     <p>지자체·시설공단·협회 안내에서 확인했고, 전화로 확인한 값은 따로 표시했습니다. 구장마다 '정보 확인일'을 적었고, 출처는 상세정보 화면에서 볼 수 있습니다. '확인 중'은 아직 공식 안내를 찾지 못한 칸입니다.</p>
     <p>요금과 휴장일은 바뀔 수 있으니 가시기 전에 전화로 한 번 더 확인하세요. <span id="updated"></span></p>
