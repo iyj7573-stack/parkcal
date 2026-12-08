@@ -16,6 +16,9 @@
 .k.o{background:#2e7d32;color:#fff}.k.c{background:#dcdcdc;color:#222}.k.s{background:#ffd8a8;color:#5c3200}
 .calnote{font-size:18px;color:var(--sub)}@media(max-width:520px){.cal .k{font-size:12px;padding:0 1px}.cal .d{font-size:17px}}
 
+.btn.mine{background:#fff;color:#8a4b00;border:3px solid #c77700;font:inherit;font-weight:bold;font-size:22px;width:100%;cursor:pointer}.btn.mine[aria-pressed=true]{background:#ffe9b8}
+.btn.none{background:#eee;color:#333;font-size:21px}
+.guide{border:3px solid #2e7d32;border-radius:12px;padding:4px 14px;margin:10px 0;background:#fff}.guide summary{font-weight:bold;font-size:23px;padding:12px 0;cursor:pointer;color:#1b5e20}.guide img{width:100%;border:1px solid #d9d9d9;border-radius:8px;margin:6px 0}
 .save{background:#fff;border:3px solid #14306b;border-radius:14px;padding:12px 16px;margin:14px 0}.save ul{margin:0 0 10px;padding-left:1.1em}
 .btn.savebtn{background:#14306b;color:#fff}.save p{margin:8px 0 0;font-size:18px;color:#555}
 :root{--green:#2e7d32;--green-dark:#1b5e20;--ink:#1a1a1a;--sub:#555;--line:#d9d9d9;--bg:#fafaf7;--warn:#fff4e5;--warn-ink:#8a4b00}
@@ -35,13 +38,21 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
 <style>@import url(https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css);body{font-family:"Pretendard Variable",Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;letter-spacing:-0.012em;-webkit-font-smoothing:antialiased;text-wrap:pretty}h1,h2,h3{letter-spacing:-0.03em;text-wrap:balance}.btn{letter-spacing:-0.02em}dt{letter-spacing:-0.02em}body{word-break:keep-all;overflow-wrap:break-word}.btn{word-break:keep-all}a.src{display:none}</style></head>
 <body>
 <div class="wrap">
-  <p><a href="../index.html">← 파크골프장 예약 달력</a></p>
+  <p><a href="../index.html">← 처음으로 (구장 찾기)</a></p>
   <h1>청양 왕진나루 파크골프장</h1>
-  <p class="where">청양군 · 36홀 (칠갑·금강·청양·왕진 각 9홀)</p>
-  <p class="stamp">정보 상태 <b>확인 완료</b><br>정보 확인일 <b>2026년 12월 3일</b><br>출처: 청양군청</p>
+  <p class="where">청양군</p>
   <p class="today" id="today"></p>
-  <div class="btns"><a class="btn reserve" href="https://parkcall.kr/r/wangjinnaru" target="_blank" rel="noopener">청양 왕진나루 파크골프장 공식 예약 바로가기</a><a class="btn tel" href="tel:0419404880">전화 걸기 041-940-4880</a><a class="btn post" href="https://creativezone.tistory.com/64" target="_blank" rel="noopener">청양 왕진나루 파크골프장 자세히 알아보기</a></div>
+  <div class="btns"><a class="btn reserve" href="https://parkcall.kr/r/wangjinnaru" target="_blank" rel="noopener">청양 왕진나루 파크골프장 예약하러 가기</a><a class="btn tel" href="tel:0419404880">전화 걸기 041-940-4880</a></div>
   
+  
+  <div class="btns"><button type="button" class="btn mine" id="mine">☆ 내 구장으로 정하기</button></div>
+  <p class="note" id="minemsg"></p>
+  <dl><dt>외지인 요금</dt><dd>관외 회차당 10,000원 (2026-08-14부터, 현장 카드결제만, 지역사랑상품권 5천원 지급)</dd><dt>쉬는 날</dt><dd>매주 월요일<br>* 운영 화~일요일, 09:00~18:00</dd><dt>홀 수</dt><dd>36홀 (칠갑·금강·청양·왕진 각 9홀)</dd></dl><p class="note">정보 확인일 2026년 12월 3일</p>
+  <div class="btns"><a class="btn post" href="../calendar.html?c=cheongyang-wangjinnaru">이 구장 월 달력 보기</a><a class="btn post" href="https://creativezone.tistory.com/64" target="_blank" rel="noopener">청양 왕진나루 파크골프장 자세히 알아보기</a></div>
+  <script>(function(){var b=document.getElementById("mine"),m=document.getElementById("minemsg"),id="cheongyang-wangjinnaru";
+  function get(){try{return localStorage.getItem("pg-mine");}catch(e){return null;}}
+  function show(){var on=get()===id;b.setAttribute("aria-pressed",on);b.textContent=on?"★ 내 구장이에요 (누르면 해제)":"☆ 내 구장으로 정하기";m.textContent=on?"다음에 parkcal.kr을 열면 이 구장이 맨 위에 나와요.":"";}
+  b.onclick=function(){try{if(get()===id)localStorage.removeItem("pg-mine");else localStorage.setItem("pg-mine",id);}catch(e){}show();};show();})();</script>
 
   <h2>청양 왕진나루 파크골프장 예약 방법·요금</h2>
   <dl>
@@ -60,7 +71,8 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
 
   <h2>청양 왕진나루 파크골프장 예약 달력</h2><p class="pending">예약 여는 날과 휴장 규칙이 아직 공식 안내로 다 확인되지 않았어요. 전화로 확인해 주세요. <a href="tel:0419404880">041-940-4880</a></p>
 
-  <div class="btns"><a class="btn post" href="../calendar.html?c=cheongyang-wangjinnaru">이 구장 월 달력 보기</a><a class="btn post" href="../report.html">틀린 정보 알리기</a></div>
+  <p class="stamp">정보 상태 <b>확인 완료</b><br>정보 확인일 <b>2026년 12월 3일</b><br>출처: 청양군청</p>
+  <p><a href="../report.html">틀린 정보 알리기</a></p>
 
   <h2>정보 출처</h2>
   <ul class="near"><li><a href="https://www.cheongyang.go.kr/kor/sub05_05_04.do" target="_blank" rel="noopener">청양군청</a></li></ul>
