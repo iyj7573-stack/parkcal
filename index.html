@@ -82,7 +82,7 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
 .row-go .n{flex:1;font-weight:bold}.row-go small{display:block;font-weight:normal;font-size:19px;color:var(--sub)}.row-go .arr{font-size:30px;color:var(--green);font-weight:bold}
 .mine{border:4px solid var(--green);border-radius:18px;background:#fff;padding:16px;margin:18px 0}.mine h2{border:0;margin:0 0 4px;padding:0}.mine p{margin:0}
 .btn.save{background:#14306b;color:#fff}.linkbtn{font:inherit;font-size:19px;background:none;border:0;color:#555;text-decoration:underline;padding:6px 0;cursor:pointer}
-.menu{margin-top:24px}
+.menu{margin-top:14px}
 </style>
 <style>@import url(https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css);body{font-family:"Pretendard Variable",Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;letter-spacing:-0.012em;-webkit-font-smoothing:antialiased;text-wrap:pretty}h1,h2,h3{letter-spacing:-0.03em;text-wrap:balance}.btn{letter-spacing:-0.02em}dt{letter-spacing:-0.02em}body{word-break:keep-all;overflow-wrap:break-word}.btn{word-break:keep-all}a.src{display:none}</style></head>
 <body>
@@ -90,6 +90,7 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
   <header>
     <h1>파크골프장 예약 달력</h1>
     <p class="today" id="today"></p>
+    <nav class="menu"><a class="cal" href="calendar.html">&#128197; 월 달력 보기</a></nav>
     <input type="search" id="q" class="search" placeholder="구장 이름이나 지역을 써 보세요 (예: 창원, 오학)" aria-label="구장 찾기" autocomplete="off">
     <nav class="regions" id="regions" aria-label="지역 선택"></nav>
   </header>
@@ -100,8 +101,6 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
     <h2>곧 예약 열려요</h2>
     <div id="openSoon"></div>
   </div>
-
-  <nav class="menu"><a class="cal" href="calendar.html">&#128197; 월 달력 보기</a></nav>
 
   <h2 id="courseTitle">전체 구장</h2>
   <div id="courses"></div>
