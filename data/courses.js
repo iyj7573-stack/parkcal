@@ -211,8 +211,8 @@ window.COURSES = {
     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
    },
    "holes": {
-    "v": "확인 중",
-    "src": ""
+    "v": "54홀",
+    "src": "https://www.facebook.com/100067996853263/posts/1464127832530431/"
    },
    "fee_out": {
     "v": "무료",
@@ -255,7 +255,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/68",
    "tistory_title": "/68 서산 파크골프장",
-   "checked": "2026-12-07",
+   "checked": "2026-12-09",
    "history": [
     {
      "date": "2026-12-07",
@@ -276,6 +276,16 @@ window.COURSES = {
      "after": "확인 중",
      "text": "전화 예약 여부 안내 수정",
      "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
+    },
+    {
+     "date": "2026-12-09",
+     "category": "홀 수",
+     "kind": "정보 추가",
+     "field": "홀 수",
+     "before": "확인 중",
+     "after": "54홀",
+     "text": "36홀에서 54홀로 확장 개장(11월)",
+     "src": "https://www.facebook.com/100067996853263/posts/1464127832530431/"
     }
    ],
    "memo": "수용 인원 250명(공유누리). 체육진흥과 대표 041-660-2078(서산시청 체육시설 현황 페이지).",
