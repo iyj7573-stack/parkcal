@@ -83,6 +83,8 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
 .mine{border:4px solid var(--green);border-radius:18px;background:#fff;padding:16px;margin:18px 0}.mine h2{border:0;margin:0 0 4px;padding:0}.mine p{margin:0}
 .btn.save{background:#14306b;color:#fff}.linkbtn{font:inherit;font-size:19px;background:none;border:0;color:#555;text-decoration:underline;padding:6px 0;cursor:pointer}
 .menu{margin-top:14px}
+.dday{display:inline-block;background:#c62828;color:#fff;border-radius:8px;padding:0 10px;margin-right:8px;font-weight:bold;font-size:20px}
+.regions button small{display:block;font-size:16px;font-weight:normal;line-height:1.2}.regions button.zero{opacity:.35}
 </style>
 <style>@import url(https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css);body{font-family:"Pretendard Variable",Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;letter-spacing:-0.012em;-webkit-font-smoothing:antialiased;text-wrap:pretty}h1,h2,h3{letter-spacing:-0.03em;text-wrap:balance}.btn{letter-spacing:-0.02em}dt{letter-spacing:-0.02em}body{word-break:keep-all;overflow-wrap:break-word}.btn{word-break:keep-all}a.src{display:none}</style></head>
 <body>
@@ -160,7 +162,9 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
     nav.innerHTML = "";
     REGIONS.forEach(function (r) {
       var b = document.createElement("button");
-      b.type = "button"; b.textContent = r;
+      b.type = "button";
+      var cnt = DATA.courses.filter(function (c) { return r === "전체" || c.province === r; }).length;
+      b.innerHTML = r + "<small>" + cnt + "곳</small>"; if (!cnt) b.className = "zero";
       b.setAttribute("aria-pressed", r === region ? "true" : "false");
       b.onclick = function () { region = r; try { localStorage.setItem("pg-region", r); } catch (e) {} draw(); };
       nav.appendChild(b);
@@ -178,6 +182,10 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
     return '<a class="row-go" href="courses/' + esc(c.id) + '.html"><span class="n">' + tag(c) + esc(nm(c)) +
       (sub ? "<small>" + sub + "</small>" : "") + '</span><span class="arr">›</span></a>';
   }
+  function dday(d) {
+    var n = Math.round((new Date(d.getFullYear(), d.getMonth(), d.getDate()) - today) / 86400000);
+    return '<span class="dday">' + (n === 0 ? "오늘" : n === 1 ? "내일" : n + "일 뒤") + "</span>";
+  }
   function mineId() { try { return localStorage.getItem("pg-mine"); } catch (e) { return null; } }
 
   function drawMine() {
@@ -185,7 +193,7 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
     var c = DATA.courses.filter(function (x) { return x.id === id; })[0];
     if (!c) { box.innerHTML = ""; return; }
     var o = nextOpen(c), h = '<div class="mine"><h2>★ ' + esc(c.name) + "</h2>";
-    if (o) h += "<p>예약 여는 날 <b>" + md(new Date(o.opens)) + " " + hm(new Date(o.opens)) + "</b></p>";
+    if (o) h += "<p>" + dday(new Date(o.opens)) + "예약 여는 날 <b>" + md(new Date(o.opens)) + " " + hm(new Date(o.opens)) + "</b></p>";
     h += '<div class="btns">';
     if (c.reserve_url && c.reserve_url.v) h += '<a class="btn reserve" href="' + esc(c.reserve_url.v) + '" target="_blank" rel="noopener">예약하러 가기</a>';
     if (c.phone && c.phone.v) h += '<a class="btn tel" href="' + telHref(c.phone.v) + '">전화 걸기<br>' + esc(c.phone.v) + "</a>";
@@ -211,7 +219,7 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
       var o = nextOpen(c);
       if (!o) return;
       var d = new Date(o.opens), dd = new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
-      if (dd <= t0 + 14 * day) soon.push({ t: d.getTime(), h: row(c, (dd === t0 ? "<b>오늘</b> " : md(d) + " ") + hm(d)) });
+      if (dd <= t0 + 14 * day) soon.push({ t: d.getTime(), h: row(c, dday(d) + md(d) + " " + hm(d)) });
     });
     soon.sort(function (a, b) { return a.t - b.t; });
     document.getElementById("openSoon").innerHTML = soon.map(function (x) { return x.h; }).join("");
