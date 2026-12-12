@@ -1,5 +1,5 @@
 window.COURSES = {
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "rules": "칸마다 v(값)와 src(공식 출처 주소)를 둔다. 공식 페이지에서 확인 못 한 칸은 v를 '확인 중', src를 빈칸으로 둔다. closed_days는 0=일 1=월 … 6=토.",
  "courses": [
   {
@@ -270,7 +270,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/68",
    "tistory_title": "/68 서산 파크골프장",
-   "checked": "2026-12-09",
+   "checked": "2026-12-12",
    "history": [
     {
      "date": "2026-12-07",
@@ -2347,7 +2347,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/80",
    "tistory_title": "/80 익산 목천지구 이리로",
-   "checked": "2026-12-09",
+   "checked": "2026-12-12",
    "memo": "운영 시간 여름 07:00~18:00, 겨울 08:00~17:00. 겨울 휴장 날짜는 전화로 확인해 주세요.",
    "history": [
     {
@@ -2467,6 +2467,85 @@ window.COURSES = {
     ],
     "note": "로그인·본인인증 뒤 화면은 확인하지 않았어요. 화면은 2026년 12월 9일에 찍었고, 바뀔 수 있어요."
    }
+  },
+  {
+   "id": "ulsan-grandpark",
+   "name": "울산 남구 울산대공원 파크골프장",
+   "region": "울산",
+   "sigun": "남구",
+   "address": {
+    "v": "울산 남구 대공원로 94 (울산대공원 남문 쪽)",
+    "src": "https://www.uic.or.kr/ulsanpark/institution/institution07.do"
+   },
+   "holes": {
+    "v": "18홀 (2개 코스)",
+    "src": "https://www.uic.or.kr/ulsanpark/institution/institution07.do"
+   },
+   "fee_out": {
+    "v": "성인·청소년 4,000원, 어린이 3,000원, 카드 결제만",
+    "src": "https://www.uic.or.kr/ulsanpark/institution/institution07.do",
+    "note": "65세 이상·장애인·국가유공자는 50% 감면(증빙 필요). 1인 요금인지 팀 요금인지, 타지역 요금이 다른지는 안내에 없어 전화로 확인하세요"
+   },
+   "reserve_method": {
+    "v": "온라인 사전예약 후 결제. 1인당 회차별 1팀(최대 4명), 단체 예약 불가",
+    "src": "https://www.uic.or.kr/ulsanpark/institution/institution07.do"
+   },
+   "open_rule": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_time": {
+    "v": "오전 8시",
+    "src": "https://www.uic.or.kr/ulsanpark/institution/institution07.do"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "확인 중",
+    "days": [],
+    "src": ""
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "https://irs.uic.or.kr/portal/main.do",
+    "src": "https://www.uic.or.kr/ulsanpark/institution/institution07.do"
+   },
+   "phone": {
+    "v": "052-226-0390",
+    "src": "https://www.uic.or.kr/ulsanpark/institution/institution07.do"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "src": "https://www.uic.or.kr/ulsanpark/institution/institution07.do",
+    "note": "온라인 사전예약"
+   },
+   "checked": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "category": "구장 추가",
+     "kind": "정보 추가",
+     "text": "울산대공원 파크골프장 추가",
+     "src": "https://www.uic.or.kr/ulsanpark/institution/institution07.do"
+    }
+   ],
+   "memo": "1~6월·9~12월은 09:30, 13:00, 15:30 시작(3회). 7~8월은 07:10, 09:30, 13:00, 15:30 시작(4회).",
+   "guide": {
+    "images": [
+     "img/ulsan-1.png",
+     "img/ulsan-2.png"
+    ],
+    "steps": [
+     "울산시설공단 통합예약 화면을 조금 내려 '파크골프장' 칸을 누릅니다.",
+     "로그인합니다. 처음이면 아래 '회원가입'을 먼저 합니다.",
+     "날짜와 회차를 고르고 결제합니다. 오전 8시부터 예약이 열립니다."
+    ],
+    "note": "3번은 로그인 뒤 화면이라 그림이 없고 공식 안내를 글로 옮겼습니다."
+   },
+   "province": "울산",
+   "closures": []
   }
  ],
  "agencies": {
