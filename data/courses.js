@@ -1,5 +1,5 @@
 window.COURSES = {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "rules": "칸마다 v(값)와 src(공식 출처 주소)를 둔다. 공식 페이지에서 확인 못 한 칸은 v를 '확인 중', src를 빈칸으로 둔다. closed_days는 0=일 1=월 … 6=토.",
  "courses": [
   {
@@ -104,7 +104,7 @@ window.COURSES = {
     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BF18Q0958702"
    },
    "open_rule": {
-    "v": "따로 없음 (상시 운영, 전화 문의)",
+    "v": "따로 없음 (전화 문의)",
     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BF18Q0958702"
    },
    "open_time": {
@@ -113,9 +113,11 @@ window.COURSES = {
    },
    "open_schedule": [],
    "closed_days": {
-    "v": "확인 중",
-    "days": [],
-    "src": ""
+    "v": "매주 월요일, 법정공휴일",
+    "days": [
+     1
+    ],
+    "src": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2020073"
    },
    "season_closed": {
     "v": "확인 중",
@@ -135,10 +137,23 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/66",
    "tistory_title": "/66 홍성 내포 파크골프장",
-   "checked": "2026-12-07",
+   "checked": "2026-12-12",
    "memo": "기상 상황과 군 운영 정책에 따라 바뀜(공유누리).",
    "province": "충남",
-   "closures": []
+   "closures": [],
+   "closed_holidays": true,
+   "history": [
+    {
+     "date": "2026-12-12",
+     "category": "쉬는 날",
+     "kind": "정보 추가",
+     "field": "쉬는 날",
+     "before": "확인 중",
+     "after": "매주 월요일, 법정공휴일",
+     "text": "홍성군 체육시설 조례에서 확인",
+     "src": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2020073"
+    }
+   ]
   },
   {
    "id": "asan-yisunsin",
@@ -364,8 +379,21 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/70",
    "tistory_title": "/70 당진 해나루 파크골프장",
-   "checked": "2026-12-07",
+   "checked": "2026-12-10",
+   "course_guide": {
+    "v": "2구장은 36홀이에요. 오전은 9시부터 12시까지, 오후는 2시부터 6시까지로 나뉘어 있고 예약도 따로 해요. 화장실과 주차장이 있어요. 길가에 세우지 말고 주차장에 세워 주세요.",
+    "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0227&facilityId=F0491",
+    "checked": "2026-12-10",
+    "note": "코스 이름·배치, 파 수, 홀 거리, 주차 대수는 공식 페이지에 없어 넣지 않음. 오전 시간은 오전 예약 페이지(centerId=DJ0226)에서 확인."
+   },
    "history": [
+    {
+     "date": "2026-12-10",
+     "category": "코스 안내",
+     "kind": "정보 추가",
+     "text": "코스 안내와 오전·오후 이용 시간 추가",
+     "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0227&facilityId=F0491"
+    },
     {
      "date": "2026-12-07",
      "category": "예약 일정",
@@ -406,8 +434,8 @@ window.COURSES = {
     "src": "https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=7970"
    },
    "holes": {
-    "v": "확인 중",
-    "src": ""
+    "v": "36홀 (1·2구장 각 18홀)",
+    "src": "https://www.djsiseol.or.kr/res/www/245"
    },
    "fee_out": {
     "v": "무료",
@@ -453,7 +481,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/79",
    "tistory_title": "/79 대전 갑천 파크골프장 예약",
-   "checked": "2026-12-07",
+   "checked": "2026-12-12",
    "history": [
     {
      "date": "2026-12-07",
@@ -464,6 +492,16 @@ window.COURSES = {
      "after": "042-724-3236 (1구장), 공단 체육시설관리팀 042-724-3232",
      "text": "공단 문의 번호 추가",
      "src": "https://www.djsiseol.or.kr/portal/sub020716_02.asp"
+    },
+    {
+     "date": "2026-12-12",
+     "category": "홀 수",
+     "kind": "정보 추가",
+     "field": "홀 수",
+     "before": "확인 중",
+     "after": "36홀 (1·2구장 각 18홀)",
+     "text": "대전시설관리공단 안내에서 확인",
+     "src": "https://www.djsiseol.or.kr/res/www/245"
     }
    ],
    "memo": "이용 시간 2부제: 오전 09:00~13:00, 오후 14:00~18:00. 오전 9~12시에 시간당 비 3mm 이상이면 하루 휴장(공단 안내).",
@@ -587,8 +625,8 @@ window.COURSES = {
     "src": "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf"
    },
    "open_time": {
-    "v": "확인 중",
-    "src": ""
+    "v": "오전 10시",
+    "src": "https://www.cauc.or.kr/_kor/main.asp?tb_nm=tbl_notice&m_mode=view&pds_no=20250708100142527902613&PageNo=76&no=34"
    },
    "open_schedule": [],
    "closed_days": {
@@ -617,7 +655,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/76",
    "tistory_title": "/76 천안 유관순 파크골프장 예약 방법",
-   "checked": "2026-12-07",
+   "checked": "2026-12-12",
    "history": [
     {
      "date": "2026-12-07",
@@ -628,6 +666,16 @@ window.COURSES = {
      "after": "관외는 7일 전 온라인 예약('타지역 예약하기' 버튼). 관외 하루 오전 20명·오후 20명",
      "text": "예약 방법 안내 수정",
      "src": "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf"
+    },
+    {
+     "date": "2026-12-12",
+     "category": "예약 여는 시각",
+     "kind": "정보 추가",
+     "field": "예약 여는 시각",
+     "before": "확인 중",
+     "after": "오전 10시 (이용 7일 전)",
+     "text": "천안도시공사 안내에서 확인",
+     "src": "https://www.cauc.or.kr/_kor/main.asp?tb_nm=tbl_notice&m_mode=view&pds_no=20250708100142527902613&PageNo=76&no=34"
     }
    ],
    "memo": "운영 시간: 하절기(5~9월) 07:00~18:00, 동절기(10~3월) 08:00~17:00. 입장 마감은 끝나기 2시간 전. 하루 오전 또는 오후 한 번만 이용.",
@@ -899,6 +947,12 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/83",
    "tistory_title": "/83 창원 대산면 파크골프장 (90홀)",
+   "course_guide": {
+    "v": "1구장 a·b·c·d, 2구장 A·B·C·D, 3구장 A·B 코스를 합쳐 10코스 90홀이고, 따로 교육장 22홀이 있어요. 출입구로 들어가 왼쪽이 1구장 a·b, 오른쪽이 1구장 c·d 코스예요. 3구장 A·B 코스와 교육장은 출입구 밖 오른쪽 길, 주차장 쪽에 있어요.",
+    "src": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html",
+    "checked": "2026-12-09",
+    "note": "파 수·홀 거리·주차 대수·화장실 등 편의시설은 공식 페이지에 없어 넣지 않음."
+   },
    "checked": "2026-12-07",
    "memo": "운영 시간: 하절기(4~9월) 06:00~19:00, 동절기(10~3월) 07:00~17:00. 12:00~13:00은 이용 제한. 예약은 1인 1건, 인원별로 따로.",
    "province": "경남",
@@ -993,10 +1047,16 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/84",
    "tistory_title": "/84 부산 대저생태공원 파크골프장 90홀",
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "memo": "운영: 해 뜰 때부터 해 질 때까지. 주차 무료(부산시 생활체육포털).",
    "province": "부산",
-   "closures": []
+   "closures": [],
+   "course_guide": {
+    "v": "모두 90홀이에요. 2020년에 45홀, 2024년에 45홀을 더 만들었어요. 예약 없이 9홀마다 먼저 온 순서대로 기다렸다 들어가요. 공원 안에 주차장이 있고, 코스 곳곳에 화장실과 쉼터·그늘막, 관리사무소가 있어요.",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf03",
+    "checked": "2026-12-09",
+    "note": "코스 이름·배치, 파 수, 홀 거리, 주차 대수는 공식 페이지에 없어 넣지 않음."
+   }
   },
   {
    "id": "busan-samnak",
@@ -1055,10 +1115,16 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/85",
    "tistory_title": "/85 부산 삼락생태공원 파크골프장 72홀",
-   "checked": "2026-12-02",
+   "checked": "2026-12-09",
    "memo": "운영: 해 뜰 때부터 해 질 때까지. 주차 무료(부산시 생활체육포털).",
    "province": "부산",
-   "closures": []
+   "closures": [],
+   "course_guide": {
+    "v": "모두 72홀이고 코스가 세 곳이에요. 삼락다이나믹 36홀(2024년), 삼락 18파크 18홀(2010년·2020년), 삼락9&9파크 18홀이에요. 예약 없이 9홀마다 먼저 온 순서대로 기다렸다 들어가요. 공원 안에 주차장이 있고, 코스 곳곳에 화장실과 쉼터·그늘막, 관리사무소가 있어요.",
+    "src": "https://www.busan.go.kr/parkgolf/parkgolf01",
+    "checked": "2026-12-09",
+    "note": "코스 배치, 파 수, 홀 거리, 주차 대수는 공식 페이지에 없어 넣지 않음."
+   }
   },
   {
    "id": "gumi",
@@ -1071,40 +1137,40 @@ window.COURSES = {
    },
    "holes": {
     "v": "63홀 (A~G코스)",
-    "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
+    "src": "https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&alsfcKey=2022&sc1=GOLF&rcpp=6&key=62"
    },
    "fee_out": {
     "v": "무료 (평일·주말·공휴일 모두)",
-    "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
+    "src": "https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&alsfcKey=2022&sc1=GOLF&rcpp=6&key=62"
    },
    "reserve_method": {
     "v": "관외자는 구미시 통합예약에서 사전 예약 필수(1회 최대 4명, 1일 1회, 주 1회). 구미시민은 예약 없이 신분증 확인. 구미시 음식·숙박 영수증(전날~당일, 1팀 5만 원 이상)과 결제 카드가 있으면 관외자도 예약 없이 입장",
-    "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
+    "src": "https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&alsfcKey=2022&sc1=GOLF&rcpp=6&key=62"
    },
    "open_rule": {
-    "v": "매주 월요일 9시에 다음 일요일까지 열림. 이용 하루 전까지 신청(휴일 전날은 18시 마감)",
-    "src": "https://www.gumi.go.kr/reservation"
+    "v": "매주 월요일 9시에 다음 주 일요일까지 열림. 이용 하루 전까지 신청. 주말·공휴일은 예약을 받지 않음(휴일 전날 18시 마감)",
+    "src": "https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&alsfcKey=2022&sc1=GOLF&rcpp=6&key=62"
    },
    "open_time": {
     "v": "오전 9시 (매주 월요일)",
-    "src": "https://www.gumi.go.kr/reservation"
+    "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
    },
    "open_schedule": [
     {
      "opens": "2026-12-07T09:00",
-     "for": "12월 13일(일)까지 이용분",
-     "src": "https://www.gumi.go.kr/reservation"
+     "for": "12월 20일(일)까지 이용분",
+     "src": "https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&alsfcKey=2022&sc1=GOLF&rcpp=6&key=62"
     },
     {
      "opens": "2026-12-14T09:00",
-     "for": "12월 20일(일)까지 이용분",
-     "src": "https://www.gumi.go.kr/reservation"
+     "for": "12월 27일(일)까지 이용분",
+     "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
     }
    ],
    "closed_days": {
     "v": "정기 휴관 없음\n* 대회 날 일부 코스 막힘",
     "days": [],
-    "src": "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
+    "src": "https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&alsfcKey=2022&sc1=GOLF&rcpp=6&key=62"
    },
    "season_closed": {
     "v": "확인 중",
@@ -1126,10 +1192,28 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/77",
    "tistory_title": "/77 구미 파크골프장 63홀 예약 방법",
-   "checked": "2026-12-02",
+   "checked": "2026-12-10",
    "memo": "운영 08:30~17:30. 대형버스 진입 불가. 구미시 파크골프장은 모두 9곳(동락·선산·도개 36홀 등).",
+   "history": [
+    {
+     "date": "2026-12-10",
+     "category": "예약 일정",
+     "kind": "정정(이전 표기 오류)",
+     "field": "예약 여는 규칙",
+     "before": "12월 7일 열림: 12월 13일(일)까지 / 12월 14일 열림: 12월 20일(일)까지",
+     "after": "12월 7일 열림: 12월 20일(일)까지 / 12월 14일 열림: 12월 27일(일)까지",
+     "text": "예약 범위를 다음 주 일요일까지로 정정",
+     "src": "https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&alsfcKey=2022&sc1=GOLF&rcpp=6&key=62"
+    }
+   ],
    "province": "경북",
    "closures": [],
+   "course_guide": {
+    "v": "A코스부터 G코스까지 모두 63홀이에요. 낙동강체육공원 제4주차장 안쪽에 있고, 주차장에 대형버스는 들어갈 수 없어요. 운영 시간은 오전 8시 30분부터 오후 5시 30분까지예요. 대회가 있는 날은 일부 코스를 쓸 수 없어요.",
+    "src": "https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&alsfcKey=2022&sc1=GOLF&rcpp=6&key=62",
+    "checked": "2026-12-10",
+    "note": "코스별 홀 수·배치, 파 수, 홀 거리, 주차 대수, 화장실은 공식 페이지에 없어 넣지 않음."
+   },
    "guide": {
     "images": [
      "img/gumi-1.png",
@@ -1177,10 +1261,11 @@ window.COURSES = {
    "open_schedule": [],
    "closed_days": {
     "v": "오학 매주 화요일, 점동 매주 월요일, 대신 매주 수요일",
+    "note": "공식 안내: \"명절연휴기간 마지막날 제외 휴장\"",
     "days": [
      2
     ],
-    "src": "https://www.yeojuuc.or.kr/"
+    "src": "https://yeojuuc.or.kr/reservation/yjpg"
    },
    "season_closed": {
     "v": "봄 잔디 휴지기 구장별 한 달씩 순환. 7~8월 13~15시 브레이크, 폭염특보 때 오후 제한\n* 2026년: 오학 3.25~4.23, 대신 4.1~4.30, 점동 4.24~5.23",
@@ -1202,7 +1287,13 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/88",
    "tistory_title": "/88 여주 오학 파크골프장 63홀 예약 안내",
-   "checked": "2026-12-02",
+   "course_guide": {
+    "v": "오곡구장 A~D코스 36홀과 나루구장 A~C코스 27홀, 모두 63홀이에요. 코스마다 9홀이고 길이는 578m(나루 B)부터 716m(나루 C)까지예요. 공중화장실 3곳, 야외 음수대 3개, 클럽하우스, 3타석 연습장, 먼지털이대가 있어요.",
+    "src": "https://www.yeojuuc.or.kr/sub1/golf/ohak.do",
+    "checked": "2026-12-10",
+    "note": "코스 길이는 9홀을 합친 거리예요."
+   },
+   "checked": "2026-12-10",
    "memo": "운영 시간은 달마다 다름: 1~2월 08:00~17:00, 7~8월 06:00~20:00, 11~12월 08:00~17:30. 관외 한 시간대 정원 오학 50~55명, 점동 25명, 대신 80~90명.",
    "province": "경기",
    "closures": [],
@@ -2173,7 +2264,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/78",
    "tistory_title": "/78 춘천 소양강",
-   "checked": "2026-12-08",
+   "checked": "2026-12-12",
    "memo": "운영 시간 08:00~17:00. 겨울에는 휴장하며 날짜는 전화로 확인해 주세요.",
    "province": "강원",
    "closures": [],
@@ -2256,7 +2347,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/80",
    "tistory_title": "/80 익산 목천지구 이리로",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "memo": "운영 시간 여름 07:00~18:00, 겨울 08:00~17:00. 겨울 휴장 날짜는 전화로 확인해 주세요.",
    "history": [
     {
