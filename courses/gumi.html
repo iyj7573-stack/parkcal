@@ -46,7 +46,7 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
   <p class="today" id="today"></p>
   <div class="btns"><a class="btn reserve" href="https://www.gumi.go.kr/reservation" target="_blank" rel="noopener">구미 파크골프장 (낙동강체육공원) 예약하러 가기</a><a class="btn tel" href="tel:0544804924">전화 걸기 054-480-4924</a></div>
   <div class="save" id="save">
-  <ul><li data-at="2026-12-14T09:00:00"><b>12월 14일(월) 9시</b> 12월 20일(일)까지 이용분</li></ul>
+  <ul><li data-at="2026-12-14T09:00:00"><b>12월 14일(월) 9시</b> 12월 27일(일)까지 이용분</li></ul>
   <a class="btn savebtn" href="gumi.ics">📲 예약 여는 날 휴대폰에 저장</a>
   <p>누른 뒤 '추가'를 누르면 하루 전과 10분 전에 알려 드려요. 안 되면 사파리나 크롬으로 이 화면을 열어 주세요.</p>
   </div>
@@ -61,7 +61,7 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
   document.getElementById("share").onclick=function(){if(navigator.share)navigator.share({title:document.title,url:url}).catch(function(e){if(e.name!=="AbortError")copy();});else copy();};
   document.querySelectorAll("#save li").forEach(function(li){var d=new Date(li.dataset.at),t=new Date();var n=Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/86400000);
   if(n>=0){var s=document.createElement("span");s.className="dday";s.textContent=n===0?"오늘":n===1?"내일":n+"일 뒤";li.insertBefore(s,li.firstChild);}});})();</script>
-  <dl><dt>외지인 요금</dt><dd>무료 (평일·주말·공휴일 모두)</dd><dt>쉬는 날</dt><dd>정기 휴관 없음<br>* 대회 날 일부 코스 막힘</dd><dt>홀 수</dt><dd>63홀 (A~G코스)</dd></dl><p class="note">정보 확인일 2026년 12월 2일</p>
+  <dl><dt>외지인 요금</dt><dd>무료 (평일·주말·공휴일 모두)</dd><dt>쉬는 날</dt><dd>정기 휴관 없음<br>* 대회 날 일부 코스 막힘</dd><dt>홀 수</dt><dd>63홀 (A~G코스)</dd></dl><p class="note">정보 확인일 2026년 12월 10일</p>
   <div class="btns"><a class="btn post" href="../calendar.html?c=gumi">이 구장 월 달력 보기</a><a class="btn post" href="https://creativezone.tistory.com/77" target="_blank" rel="noopener">구미 파크골프장 (낙동강체육공원) 자세히 알아보기</a></div>
   <script>(function(){var b=document.getElementById("mine"),m=document.getElementById("minemsg"),id="gumi";
   function get(){try{return localStorage.getItem("pg-mine");}catch(e){return null;}}
@@ -70,27 +70,28 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
 
   <h2>구미 파크골프장 (낙동강체육공원) 예약 방법·요금</h2>
   <dl>
-    <dt>요금 (관외)</dt><dd>무료 (평일·주말·공휴일 모두)<br><a class="src" href="https://www.gumi.go.kr/life/contents.do?mid=0306000000" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/life/contents.do?mid=0306000000</a></dd>
-    <dt>예약 방법</dt><dd>관외자는 구미시 통합예약에서 사전 예약 필수(1회 최대 4명, 1일 1회, 주 1회). 구미시민은 예약 없이 신분증 확인. 구미시 음식·숙박 영수증(전날~당일, 1팀 5만 원 이상)과 결제 카드가 있으면 관외자도 예약 없이 입장<br><a class="src" href="https://www.gumi.go.kr/life/contents.do?mid=0306000000" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/life/contents.do?mid=0306000000</a></dd>
-    <dt>예약 여는 규칙</dt><dd>매주 월요일 9시에 다음 일요일까지 열림. 이용 하루 전까지 신청(휴일 전날은 18시 마감)<br><a class="src" href="https://www.gumi.go.kr/reservation" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/reservation</a></dd>
-    <dt>예약 여는 시각</dt><dd>오전 9시 (매주 월요일)<br><a class="src" href="https://www.gumi.go.kr/reservation" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/reservation</a></dd>
-    <dt>정기 휴장일</dt><dd>정기 휴관 없음<br>* 대회 날 일부 코스 막힘<br><a class="src" href="https://www.gumi.go.kr/life/contents.do?mid=0306000000" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/life/contents.do?mid=0306000000</a></dd>
+    <dt>요금 (관외)</dt><dd>무료 (평일·주말·공휴일 모두)<br><a class="src" href="https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&amp;alsfcKey=2022&amp;sc1=GOLF&amp;rcpp=6&amp;key=62" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&amp;alsfcKey=2022&amp;sc1=GOLF&amp;rcpp=6&amp;key=62</a></dd>
+    <dt>예약 방법</dt><dd>관외자는 구미시 통합예약에서 사전 예약 필수(1회 최대 4명, 1일 1회, 주 1회). 구미시민은 예약 없이 신분증 확인. 구미시 음식·숙박 영수증(전날~당일, 1팀 5만 원 이상)과 결제 카드가 있으면 관외자도 예약 없이 입장<br><a class="src" href="https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&amp;alsfcKey=2022&amp;sc1=GOLF&amp;rcpp=6&amp;key=62" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&amp;alsfcKey=2022&amp;sc1=GOLF&amp;rcpp=6&amp;key=62</a></dd>
+    <dt>예약 여는 규칙</dt><dd>매주 월요일 9시에 다음 주 일요일까지 열림. 이용 하루 전까지 신청. 주말·공휴일은 예약을 받지 않음(휴일 전날 18시 마감)<br><a class="src" href="https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&amp;alsfcKey=2022&amp;sc1=GOLF&amp;rcpp=6&amp;key=62" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&amp;alsfcKey=2022&amp;sc1=GOLF&amp;rcpp=6&amp;key=62</a></dd>
+    <dt>예약 여는 시각</dt><dd>오전 9시 (매주 월요일)<br><a class="src" href="https://www.gumi.go.kr/life/contents.do?mid=0306000000" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/life/contents.do?mid=0306000000</a></dd>
+    <dt>정기 휴장일</dt><dd>정기 휴관 없음<br>* 대회 날 일부 코스 막힘<br><a class="src" href="https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&amp;alsfcKey=2022&amp;sc1=GOLF&amp;rcpp=6&amp;key=62" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&amp;alsfcKey=2022&amp;sc1=GOLF&amp;rcpp=6&amp;key=62</a></dd>
     <dt>기간 휴장</dt><dd><span class="pending">확인 중, 전화로 문의</span></dd>
     <dt>운영 시간·참고</dt><dd>운영 08:30~17:30. 대형버스 진입 불가. 구미시 파크골프장은 모두 9곳(동락·선산·도개 36홀 등).</dd>
-    <dt>홀 수</dt><dd>63홀 (A~G코스)<br><a class="src" href="https://www.gumi.go.kr/life/contents.do?mid=0306000000" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/life/contents.do?mid=0306000000</a></dd>
+    <dt>홀 수</dt><dd>63홀 (A~G코스)<br><a class="src" href="https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&amp;alsfcKey=2022&amp;sc1=GOLF&amp;rcpp=6&amp;key=62" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&amp;alsfcKey=2022&amp;sc1=GOLF&amp;rcpp=6&amp;key=62</a></dd>
+    <dt>코스 안내</dt><dd>A코스부터 G코스까지 모두 63홀이에요. 낙동강체육공원 제4주차장 안쪽에 있고, 주차장에 대형버스는 들어갈 수 없어요. 운영 시간은 오전 8시 30분부터 오후 5시 30분까지예요. 대회가 있는 날은 일부 코스를 쓸 수 없어요.<br><a class="src" href="https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&amp;alsfcKey=2022&amp;sc1=GOLF&amp;rcpp=6&amp;key=62" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?guid=6241dac8-cd34-4e5d-87bd-52b1ed487428&amp;alsfcKey=2022&amp;sc1=GOLF&amp;rcpp=6&amp;key=62</a></dd>
     <dt>주소</dt><dd>경북 구미시 고아읍 괴평리 1123 (낙동강체육공원 제4주차장 안쪽)<br><a class="src" href="https://www.gumi.go.kr/life/contents.do?mid=0306000000" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/life/contents.do?mid=0306000000</a></dd>
     <dt>전화</dt><dd>054-480-4924<br><span class="note">구미시 체육시설 담당 (4924~4926)</span><br><a class="src" href="https://www.gumi.go.kr/life/contents.do?mid=0306000000" target="_blank" rel="noopener">출처: https://www.gumi.go.kr/life/contents.do?mid=0306000000</a></dd>
-    <dt>임시 휴장일</dt><dd>정보 확인 중</dd><dt>예약 여는 날·이용 일정</dt><dd>2026-12-07 09:00 열림: 12월 13일(일)까지 이용분<br>2026-12-14 09:00 열림: 12월 20일(일)까지 이용분<br></dd><dt>공식 홈페이지</dt><dd><a href="https://www.gumi.go.kr/reservation" target="_blank" rel="noopener">공식 예약 홈페이지</a></dd>
+    <dt>임시 휴장일</dt><dd>정보 확인 중</dd><dt>예약 여는 날·이용 일정</dt><dd>2026-12-07 09:00 열림: 12월 20일(일)까지 이용분<br>2026-12-14 09:00 열림: 12월 27일(일)까지 이용분<br></dd><dt>공식 홈페이지</dt><dd><a href="https://www.gumi.go.kr/reservation" target="_blank" rel="noopener">공식 예약 홈페이지</a></dd>
   </dl>
 
   <h2>구미 파크골프장 (낙동강체육공원) 예약 달력</h2><p class="pending">예약 여는 날과 휴장 규칙이 아직 공식 안내로 다 확인되지 않았어요. 전화로 확인해 주세요. <a href="tel:0544804924">054-480-4924</a></p>
 
-  <p class="stamp">정보 상태 <b>확인 완료</b><br>정보 확인일 <b>2026년 12월 2일</b><br>출처: 구미시청</p>
+  <p class="stamp">정보 상태 <b>확인 완료</b><br>정보 확인일 <b>2026년 12월 10일</b><br>출처: 구미시청</p>
   <p><a href="../report.html">틀린 정보 알리기</a></p>
 
   <h2>정보 출처</h2>
   <ul class="near"><li><a href="https://www.gumi.go.kr/life/contents.do?mid=0306000000" target="_blank" rel="noopener">구미시청</a></li></ul>
-  
+  <h2>업데이트 기록</h2><ul class="near"><li>2026년 12월 10일: 예약 범위를 다음 주 일요일까지로 정정<br>이전: 12월 7일 열림: 12월 13일(일)까지 / 12월 14일 열림: 12월 20일(일)까지<br>지금: 12월 7일 열림: 12월 20일(일)까지 / 12월 14일 열림: 12월 27일(일)까지</li></ul>
 
   <h2>같은 지역 다른 구장</h2>
   <ul class="near"><li><a href="changwon-daesan.html">창원 대산면 파크골프장</a></li><li><a href="haman-gangnaru.html">함안 강나루 파크골프장</a></li></ul>
