@@ -2795,6 +2795,338 @@ window.COURSES = {
     ],
     "note": "로그인 뒤 화면은 그림이 없고 공식 안내를 글로 옮겼습니다."
    }
+  },
+  {
+   "id": "seungchon",
+   "name": "광주 남구 승촌파크골프장",
+   "region": "광주",
+   "sigun": "남구",
+   "address": {
+    "v": "광주 남구 승촌동 588-47 일원 (승촌공원 안)",
+    "src": "https://www.namgu.gwangju.kr/sports/reserveView.es?mid=a10202000000&eap_seq=11&eas_code=EACD005&search_yn=Y&eap_code=C02"
+   },
+   "holes": {
+    "v": "36홀 (A·B·C·D코스)",
+    "src": "https://www.namgu.gwangju.kr/sports/reserveView.es?mid=a10202000000&eap_seq=11&eas_code=EACD005&search_yn=Y&eap_code=C02"
+   },
+   "fee_out": {
+    "v": "어른 2,000원 (4시간)",
+    "src": "https://www.namgu.gwangju.kr/sports/reserveView.es?mid=a10202000000&eap_seq=11&eas_code=EACD005&search_yn=Y&eap_code=C02",
+    "note": "청소년 이하 1,000원. 남구 주민 할인은 전화로 확인하세요"
+   },
+   "reserve_method": {
+    "v": "남구 체육시설 예약 누리집에서 인터넷 예약. 예약하고 1시간 안에 입금해야 확정",
+    "src": "https://www.namgu.gwangju.kr/sports/reserveView.es?mid=a10202000000&eap_seq=11&eas_code=EACD005&search_yn=Y&eap_code=C02"
+   },
+   "open_rule": {
+    "v": "당일 예약은 안 됨 (며칠 전에 열리는지는 확인 중)",
+    "src": "https://www.namgu.gwangju.kr/sports/reserveView.es?mid=a10202000000&eap_seq=11&eas_code=EACD005&search_yn=Y&eap_code=C02"
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일\n* 날씨에 따라 임시 휴장",
+    "days": [
+     1
+    ],
+    "src": "https://www.namgu.gwangju.kr/sports/reserveView.es?mid=a10202000000&eap_seq=11&eas_code=EACD005&search_yn=Y&eap_code=C02"
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "https://www.namgu.gwangju.kr/sports/reserveView.es?mid=a10202000000&eap_seq=11&eas_code=EACD005&search_yn=Y&eap_code=C02",
+    "src": "https://www.namgu.gwangju.kr/sports/reserveView.es?mid=a10202000000&eap_seq=11&eas_code=EACD005&search_yn=Y&eap_code=C02"
+   },
+   "phone": {
+    "v": "062-655-0283",
+    "src": "https://www.namgu.gwangju.kr/sports/reserveView.es?mid=a10202000000&eap_seq=11&eas_code=EACD005&search_yn=Y&eap_code=C02"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "src": "https://www.namgu.gwangju.kr/sports/reserveView.es?mid=a10202000000&eap_seq=11&eas_code=EACD005&search_yn=Y&eap_code=C02",
+    "note": "인터넷 예약, 로그인 필요"
+   },
+   "checked": "2026-12-13",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "category": "구장 추가",
+     "kind": "정보 추가",
+     "text": "광주 남구 승촌파크골프장 추가",
+     "src": "https://www.namgu.gwangju.kr/sports/reserveView.es?mid=a10202000000&eap_seq=11&eas_code=EACD005&search_yn=Y&eap_code=C02"
+    }
+   ],
+   "memo": "예약 문의 070-4454-2352.",
+   "province": "광주",
+   "closures": [],
+   "guide": {
+    "images": [
+     "img/seungchon/1.png"
+    ],
+    "steps": [
+     "남구 체육시설 예약의 승촌파크골프장 화면에서 '예약하기'를 누릅니다.",
+     "로그인합니다.",
+     "날짜를 고르고 예약한 뒤, 1시간 안에 예약자 이름으로 입금합니다."
+    ],
+    "note": "로그인 뒤 화면은 그림이 없고 공식 안내를 글로 옮겼습니다."
+   }
+  },
+  {
+   "id": "seoul-seonam",
+   "name": "서울 강서구 서남센터 파크골프장",
+   "region": "서울",
+   "sigun": "강서구",
+   "address": {
+    "v": "서울 강서구 양천로 201 (서남물재생센터)",
+    "src": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142"
+   },
+   "holes": {
+    "v": "18홀",
+    "src": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142"
+   },
+   "fee_out": {
+    "v": "3,000원 (18홀)",
+    "src": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142",
+    "note": "65세 이상·장애인·국가유공자 50% 할인. 증명서를 챙기세요"
+   },
+   "reserve_method": {
+    "v": "서울시 공공서비스예약에서 인터넷 예약 (당일 예약 안 됨)",
+    "src": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142"
+   },
+   "open_rule": {
+    "v": "이용일 10일 전부터 1일 전까지",
+    "src": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142"
+   },
+   "open_time": {
+    "v": "오전 6시",
+    "src": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일\n* 날씨에 따라 임시 휴장",
+    "days": [
+     1
+    ],
+    "src": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142"
+   },
+   "season_closed": {
+    "v": "겨울 휴장 1~3월\n* 해마다 4월 1일~12월 31일 운영",
+    "src": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142"
+   },
+   "reserve_url": {
+    "v": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142",
+    "src": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142"
+   },
+   "phone": {
+    "v": "02-3660-2257",
+    "src": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "src": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142",
+    "note": "인터넷 예약"
+   },
+   "checked": "2026-12-13",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "category": "구장 추가",
+     "kind": "정보 추가",
+     "text": "서울 강서구 서남센터 파크골프장 추가",
+     "src": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142"
+    }
+   ],
+   "memo": "2027년 예약 화면은 새로 올라오면 다시 확인.",
+   "province": "서울",
+   "closures": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-03-31",
+     "title": "겨울 휴장",
+     "src": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142"
+    }
+   ],
+   "guide": {
+    "images": [],
+    "steps": [
+     "서울시 공공서비스예약의 서남센터 화면에서 '예약하기'를 누릅니다.",
+     "서울시 통합회원으로 로그인합니다. 처음이면 휴대폰 본인인증으로 가입합니다.",
+     "날짜와 시간을 고릅니다. 이용일 10일 전 오전 6시부터 됩니다."
+    ],
+    "note": "화면 그림은 없고 공식 안내를 글로 옮겼습니다."
+   }
+  },
+  {
+   "id": "ulsan-ulju",
+   "name": "울산 울주 울주파크골프장",
+   "region": "울산",
+   "sigun": "울주군",
+   "address": {
+    "v": "울산 울주군 온양읍 고산리 511",
+    "src": "https://crs.uljusiseol.or.kr/etc/introduce_detail?mem_id=B0000204&seek=&selKeyword="
+   },
+   "holes": {
+    "v": "36홀 (A·B·C·D코스)",
+    "src": "https://crs.uljusiseol.or.kr/etc/introduce_detail?mem_id=B0000204&seek=&selKeyword="
+   },
+   "fee_out": {
+    "v": "4,000원 (1회 3시간, 울주군민 아닌 성인)",
+    "src": "https://crs.uljusiseol.or.kr/etc/introduce_detail?mem_id=B0000204&seek=&selKeyword=",
+    "note": "울주군민 2,000원"
+   },
+   "reserve_method": {
+    "v": "울주군 공공시설예약 누리집에서 인터넷 예약 (휴대폰 본인인증 가입)",
+    "src": "https://crs.uljusiseol.or.kr/etc/introduce_detail?mem_id=B0000204&seek=&selKeyword="
+   },
+   "open_rule": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_time": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일, 1월 1일, 설·추석 연휴\n* 비 오는 날 휴장",
+    "days": [
+     1
+    ],
+    "src": "https://crs.uljusiseol.or.kr/etc/introduce_detail?mem_id=B0000204&seek=&selKeyword="
+   },
+   "season_closed": {
+    "v": "3~4월 잔디 자라는 기간",
+    "src": "https://crs.uljusiseol.or.kr/etc/introduce_detail?mem_id=B0000204&seek=&selKeyword="
+   },
+   "reserve_url": {
+    "v": "https://crs.uljusiseol.or.kr/etc/introduce_detail?mem_id=B0000204&seek=&selKeyword=",
+    "src": "https://crs.uljusiseol.or.kr/etc/introduce_detail?mem_id=B0000204&seek=&selKeyword="
+   },
+   "phone": {
+    "v": "052-229-9875",
+    "src": "https://crs.uljusiseol.or.kr/etc/introduce_detail?mem_id=B0000204&seek=&selKeyword="
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "src": "https://crs.uljusiseol.or.kr/etc/introduce_detail?mem_id=B0000204&seek=&selKeyword=",
+    "note": "인터넷 예약"
+   },
+   "checked": "2026-12-13",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "category": "구장 추가",
+     "kind": "정보 추가",
+     "text": "울산 울주 울주파크골프장 추가",
+     "src": "https://crs.uljusiseol.or.kr/etc/introduce_detail?mem_id=B0000204&seek=&selKeyword="
+    }
+   ],
+   "memo": "1~2명 경기는 안 되고 3~4명이 1조.",
+   "province": "울산",
+   "closures": [
+    {
+     "from": "2027-03-01",
+     "to": "2027-04-30",
+     "title": "잔디 자라는 기간 휴장",
+     "src": "https://crs.uljusiseol.or.kr/etc/introduce_detail?mem_id=B0000204&seek=&selKeyword="
+    }
+   ],
+   "guide": {
+    "images": [
+     "img/ulsan-ulju/1.png"
+    ],
+    "steps": [
+     "울주파크골프장 화면에서 '시설예약하기'를 누릅니다.",
+     "로그인합니다. 처음이면 휴대폰 본인인증으로 가입합니다.",
+     "날짜, 인원, 시간을 고르고 예약합니다."
+    ],
+    "note": "로그인 뒤 화면은 그림이 없고 공식 안내를 글로 옮겼습니다."
+   }
+  },
+  {
+   "id": "ulsan-donggu",
+   "name": "울산 동구 동구파크골프장",
+   "region": "울산",
+   "sigun": "동구",
+   "address": {
+    "v": "울산 동구 동부동 99-15",
+    "src": "https://crs.donggu.ulsan.kr/park_golf/park_golf_facility_view.jsp?selItemKind=&mem_id=B0000025&item_id=G0000001"
+   },
+   "holes": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "fee_out": {
+    "v": "무료 (2027년 2월까지 시범운영)",
+    "src": "https://crs.donggu.ulsan.kr/park_golf/park_golf_facility_view.jsp?selItemKind=&mem_id=B0000025&item_id=G0000001",
+    "note": "2027년 3월부터 동구민 3,000원, 다른 지역 5,000원"
+   },
+   "reserve_method": {
+    "v": "동구 공공시설예약 누리집에서 인터넷 선착순 예약. 본인 것만 1인 1일 1회",
+    "src": "https://crs.donggu.ulsan.kr/park_golf/park_golf_facility_view.jsp?selItemKind=&mem_id=B0000025&item_id=G0000001"
+   },
+   "open_rule": {
+    "v": "매주 월요일에 다음 주 화~일요일분",
+    "src": "https://crs.donggu.ulsan.kr/park_golf/park_golf_facility_view.jsp?selItemKind=&mem_id=B0000025&item_id=G0000001"
+   },
+   "open_time": {
+    "v": "오전 9시",
+    "src": "https://crs.donggu.ulsan.kr/park_golf/park_golf_facility_view.jsp?selItemKind=&mem_id=B0000025&item_id=G0000001"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일, 설·추석 연휴, 신정, 노동절\n* 날씨에 따라 임시 휴장",
+    "days": [
+     1
+    ],
+    "src": "https://crs.donggu.ulsan.kr/park_golf/park_golf_facility_view.jsp?selItemKind=&mem_id=B0000025&item_id=G0000001"
+   },
+   "season_closed": {
+    "v": "확인 중",
+    "src": ""
+   },
+   "reserve_url": {
+    "v": "https://crs.donggu.ulsan.kr/park_golf/park_golf_facility_view.jsp?selItemKind=&mem_id=B0000025&item_id=G0000001",
+    "src": "https://crs.donggu.ulsan.kr/park_golf/park_golf_facility_view.jsp?selItemKind=&mem_id=B0000025&item_id=G0000001"
+   },
+   "phone": {
+    "v": "052-209-3317",
+    "src": "https://crs.donggu.ulsan.kr/park_golf/park_golf_facility_view.jsp?selItemKind=&mem_id=B0000025&item_id=G0000001"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "src": "https://crs.donggu.ulsan.kr/park_golf/park_golf_facility_view.jsp?selItemKind=&mem_id=B0000025&item_id=G0000001",
+    "note": "인터넷 예약, 이용 전날·당일은 안 됨"
+   },
+   "checked": "2026-12-13",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "category": "구장 추가",
+     "kind": "정보 추가",
+     "text": "울산 동구 동구파크골프장 추가",
+     "src": "https://crs.donggu.ulsan.kr/park_golf/park_golf_facility_view.jsp?selItemKind=&mem_id=B0000025&item_id=G0000001"
+    }
+   ],
+   "memo": "4명이 1팀. 운영 5~10월 09:00, 14:00 / 11~2월 08:30, 13:30 시작.",
+   "province": "울산",
+   "closures": [],
+   "guide": {
+    "images": [
+     "img/ulsan-donggu/1.png"
+    ],
+    "steps": [
+     "동구 공공시설예약의 파크골프장 화면에서 날짜를 고릅니다.",
+     "로그인합니다. 반드시 본인 계정이어야 합니다.",
+     "팀(시간)을 고르고 '예약신청'을 누릅니다. 매주 월요일 오전 9시에 열립니다."
+    ],
+    "note": "로그인 뒤 화면은 그림이 없고 공식 안내를 글로 옮겼습니다."
+   }
   }
  ],
  "agencies": {
