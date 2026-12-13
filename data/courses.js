@@ -1,5 +1,5 @@
 window.COURSES = {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "rules": "칸마다 v(값)와 src(공식 출처 주소)를 둔다. 공식 페이지에서 확인 못 한 칸은 v를 '확인 중', src를 빈칸으로 둔다. closed_days는 0=일 1=월 … 6=토.",
  "courses": [
   {
@@ -1890,7 +1890,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/72",
    "tistory_title": "/72 양평 파크골프장",
-   "checked": "2026-12-09",
+   "checked": "2026-12-13",
    "memo": "운영 09:00~18:00(군청 페이지).",
    "history": [
     {
@@ -2546,6 +2546,255 @@ window.COURSES = {
    },
    "province": "울산",
    "closures": []
+  },
+  {
+   "id": "hwasun",
+   "name": "화순 화순파크골프장",
+   "region": "전남",
+   "sigun": "화순군",
+   "address": {
+    "v": "전남 화순군 청풍면 풍암리 93-9 일원",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S02&M=0101000000"
+   },
+   "holes": {
+    "v": "87홀",
+    "src": "https://www.hwasun.go.kr/hanium/index.do?S=S02"
+   },
+   "fee_out": {
+    "v": "8,000원 (1회)",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S02&M=0101000000",
+    "note": "50%는 화순사랑상품권으로 돌려줘요. 신분증을 꼭 챙기세요. 현장에서는 카드만 돼요"
+   },
+   "reserve_method": {
+    "v": "화순파크골프 누리집에서 인터넷 예약 (현장 접수도 선착순으로 받음)",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S02&M=0101000000"
+   },
+   "open_rule": {
+    "v": "이용일 7일 전 오전 10시부터 1일 전까지",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S02&M=0101000000"
+   },
+   "open_time": {
+    "v": "오전 10시",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S02&M=0101000000"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 화요일\n* 날씨에 따라 임시 휴장",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S02&M=0101000000",
+    "days": [
+     2
+    ]
+   },
+   "season_closed": {
+    "v": "3~4월 잔디 생육기\n* 정확한 날짜는 누리집 알림창 공지",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S02&M=0101000000"
+   },
+   "reserve_url": {
+    "v": "https://www.hwasun.go.kr/hanium/hpgSport.do?S=S02&M=0200000000",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S02&M=0101000000"
+   },
+   "phone": {
+    "v": "061-375-8947",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S02&M=0101000000"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S02&M=0101000000",
+    "note": "인터넷 예약 또는 현장 접수. 20명 이상 단체만 전화 예약"
+   },
+   "checked": "2026-12-13",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "category": "구장 추가",
+     "kind": "정보 추가",
+     "text": "화순 화순파크골프장 추가",
+     "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S02&M=0101000000"
+    }
+   ],
+   "memo": "운영 시간: 11~3월 08:00~12:00, 13:00~18:00 / 4~10월 07:00~12:00, 13:00~19:00.",
+   "province": "전남",
+   "closures": [],
+   "guide": {
+    "images": [
+     "img/hwasun/1.png",
+     "img/hwasun/2.png"
+    ],
+    "steps": [
+     "화순파크골프장 누리집에서 '이용예약'을 누릅니다.",
+     "로그인합니다. 본인확인 서비스, 네이버, 카카오 중 하나를 고르세요.",
+     "달력에서 날짜와 시간을 고릅니다. 이용일 7일 전 오전 10시부터 예약할 수 있습니다."
+    ],
+    "note": "로그인 뒤 화면은 그림이 없고 공식 안내를 글로 옮겼습니다."
+   }
+  },
+  {
+   "id": "hwasun-neungju",
+   "name": "화순 능주파크골프장",
+   "region": "전남",
+   "sigun": "화순군",
+   "address": {
+    "v": "전남 화순군 능주면 관영리 148 일원",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S03&M=0101000000"
+   },
+   "holes": {
+    "v": "18홀",
+    "src": "https://www.hwasun.go.kr/hanium/index.do?S=S03"
+   },
+   "fee_out": {
+    "v": "6,000원 (1회)",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S03&M=0101000000",
+    "note": "50%는 화순사랑상품권으로 돌려줘요. 신분증을 꼭 챙기세요. 현장에서는 카드만 돼요"
+   },
+   "reserve_method": {
+    "v": "화순파크골프 누리집에서 인터넷 예약 (현장 접수도 선착순으로 받음)",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S03&M=0101000000"
+   },
+   "open_rule": {
+    "v": "이용일 7일 전 오전 10시부터 1일 전까지",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S03&M=0101000000"
+   },
+   "open_time": {
+    "v": "오전 10시",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S03&M=0101000000"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일\n* 날씨에 따라 임시 휴장",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S03&M=0101000000",
+    "days": [
+     1
+    ]
+   },
+   "season_closed": {
+    "v": "3~4월 잔디 생육기\n* 정확한 날짜는 누리집 알림창 공지",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S03&M=0101000000"
+   },
+   "reserve_url": {
+    "v": "https://www.hwasun.go.kr/hanium/npgSport.do?S=S03&M=0200000000",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S03&M=0101000000"
+   },
+   "phone": {
+    "v": "061-375-8703",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S03&M=0101000000"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S03&M=0101000000",
+    "note": "인터넷 예약 또는 현장 접수. 20명 이상 단체만 전화 예약"
+   },
+   "checked": "2026-12-13",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "category": "구장 추가",
+     "kind": "정보 추가",
+     "text": "화순 능주파크골프장 추가",
+     "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S03&M=0101000000"
+    }
+   ],
+   "memo": "운영 시간: 11~3월 08:00~12:00, 13:00~18:00 / 4~10월 07:00~12:00, 13:00~19:00.",
+   "province": "전남",
+   "closures": [],
+   "guide": {
+    "images": [
+     "img/neungju/1.png",
+     "img/neungju/2.png"
+    ],
+    "steps": [
+     "능주파크골프장 누리집에서 '이용예약'을 누릅니다.",
+     "로그인합니다. 본인확인 서비스, 네이버, 카카오 중 하나를 고르세요.",
+     "달력에서 날짜와 시간을 고릅니다. 이용일 7일 전 오전 10시부터 예약할 수 있습니다."
+    ],
+    "note": "로그인 뒤 화면은 그림이 없고 공식 안내를 글로 옮겼습니다."
+   }
+  },
+  {
+   "id": "incheon-songdo",
+   "name": "인천 연수구 송도 파크골프장",
+   "region": "인천",
+   "sigun": "연수구",
+   "address": {
+    "v": "인천 연수구 송도동 1 (송도 달빛공원 안)",
+    "src": "https://www.insiseol.or.kr/park/songdo/rental/golf.jsp"
+   },
+   "holes": {
+    "v": "18홀 (A·B코스 각 9홀)",
+    "src": "https://www.insiseol.or.kr/park/songdo/rental/golf.jsp"
+   },
+   "fee_out": {
+    "v": "일반 2,200원 (2시간)",
+    "src": "https://reserve.insiseol.or.kr/see/info_songdo.jsp",
+    "note": "65세 이상 인천시민, 장애인, 국가유공자 등은 1,100원"
+   },
+   "reserve_method": {
+    "v": "당일 예약만. 인천시설공단 통합예약(인터넷) 또는 현장 발권",
+    "src": "https://www.insiseol.or.kr/park/songdo/rental/golf.jsp"
+   },
+   "open_rule": {
+    "v": "이용하는 날 당일 오전 7시에 열림",
+    "src": "https://reserve.insiseol.or.kr/see/info_songdo.jsp"
+   },
+   "open_time": {
+    "v": "오전 7시",
+    "src": "https://reserve.insiseol.or.kr/see/info_songdo.jsp"
+   },
+   "open_schedule": [],
+   "closed_days": {
+    "v": "매주 월요일, 설날, 추석\n* 날씨에 따라 임시 휴장",
+    "src": "https://www.insiseol.or.kr/park/songdo/rental/golf.jsp",
+    "days": [
+     1
+    ]
+   },
+   "season_closed": {
+    "v": "겨울 휴장 1~3월\n* 날씨에 따라 바뀔 수 있음",
+    "src": "https://www.insiseol.or.kr/park/songdo/rental/golf.jsp"
+   },
+   "reserve_url": {
+    "v": "https://reserve.insiseol.or.kr/see/info_songdo.jsp",
+    "src": "https://reserve.insiseol.or.kr/see/info_songdo.jsp"
+   },
+   "phone": {
+    "v": "032-456-5501",
+    "src": "https://www.insiseol.or.kr/park/songdo/rental/golf.jsp"
+   },
+   "phone_reserve": {
+    "v": "아니요",
+    "src": "https://www.insiseol.or.kr/park/songdo/rental/golf.jsp",
+    "note": "당일 현장 또는 인터넷 접수"
+   },
+   "checked": "2026-12-13",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "category": "구장 추가",
+     "kind": "정보 추가",
+     "text": "인천 연수구 송도 파크골프장 추가",
+     "src": "https://www.insiseol.or.kr/park/songdo/rental/golf.jsp"
+    }
+   ],
+   "memo": "1일 1명 2부까지, 이어서는 안 됨. 4명이 1팀.",
+   "province": "인천",
+   "closures": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-03-31",
+     "title": "겨울 휴장",
+     "src": "https://www.insiseol.or.kr/park/songdo/rental/golf.jsp"
+    }
+   ],
+   "guide": {
+    "images": [
+     "img/songdo/1.png"
+    ],
+    "steps": [
+     "인천시설공단 통합예약에서 '관람신청 바로가기'를 누릅니다.",
+     "로그인하거나 휴대폰 인증(비회원)을 합니다.",
+     "부(시간)를 고르고 예약을 마칩니다. 당일 오전 7시부터, 당일 것만 됩니다."
+    ],
+    "note": "로그인 뒤 화면은 그림이 없고 공식 안내를 글로 옮겼습니다."
+   }
   }
  ],
  "agencies": {
