@@ -53,7 +53,7 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
   <script>(function(){var url="https://parkcal.kr/courses/yeoju-ohak.html?utm_source=share&utm_medium=kakao",msg=document.getElementById("sharemsg");
   function copy(){if(navigator.clipboard)navigator.clipboard.writeText(url).then(function(){msg.textContent="주소를 복사했어요. 카톡 대화창을 길게 눌러 '붙여넣기' 하세요.";},show);else show();}
   function show(){msg.textContent="이 주소를 카톡에 보내 주세요: "+url;}
-  document.getElementById("share").onclick=function(){if(navigator.share)navigator.share({title:document.title,url:url}).catch(function(e){if(e.name!=="AbortError")copy();});else copy();};
+  document.getElementById("share").onclick=function(){if(navigator.share)navigator.share({title:document.title,text:document.querySelector("h1").textContent+" 예약 정보예요. 같이 치러 가요!",url:url}).catch(function(e){if(e.name!=="AbortError")copy();});else copy();};
   document.querySelectorAll("#save li").forEach(function(li){var d=new Date(li.dataset.at),t=new Date();var n=Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/86400000);
   if(n>=0){var s=document.createElement("span");s.className="dday";s.textContent=n===0?"오늘":n===1?"내일":n+"일 뒤";li.insertBefore(s,li.firstChild);}});})();</script>
   <dl><dt>외지인 요금</dt><dd>여주시 외 10,000원 / 65세 이상 8,000원</dd><dt>쉬는 날</dt><dd>오학 매주 화요일, 점동 매주 월요일, 대신 매주 수요일</dd><dt>홀 수</dt><dd>63홀 (오곡구장 36 + 나루구장 27). 점동 18홀, 대신 36홀</dd></dl><p class="note">정보 확인일 2026년 12월 10일</p>
@@ -142,7 +142,7 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
 </script>
 
   <p class="stamp">정보 상태 <b>확인 완료</b><br>정보 확인일 <b>2026년 12월 10일</b><br>출처: 여주도시공사, yeojuuc.or.kr</p>
-  <p><a href="../report.html">틀린 정보 알리기</a></p>
+  <p><a href="../report.html?c=yeoju-ohak">틀리거나 빠진 정보 알려주기</a></p>
 
   <h2>정보 출처</h2>
   <ul class="near"><li><a href="https://www.yeojuuc.or.kr/sub1/golf/ohak.do" target="_blank" rel="noopener">여주도시공사</a></li><li><a href="https://yeojuuc.or.kr/reservation/yjpg" target="_blank" rel="noopener">yeojuuc.or.kr</a></li></ul>

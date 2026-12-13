@@ -53,7 +53,7 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
   <script>(function(){var url="https://parkcal.kr/courses/busan-hwamyeong.html?utm_source=share&utm_medium=kakao",msg=document.getElementById("sharemsg");
   function copy(){if(navigator.clipboard)navigator.clipboard.writeText(url).then(function(){msg.textContent="주소를 복사했어요. 카톡 대화창을 길게 눌러 '붙여넣기' 하세요.";},show);else show();}
   function show(){msg.textContent="이 주소를 카톡에 보내 주세요: "+url;}
-  document.getElementById("share").onclick=function(){if(navigator.share)navigator.share({title:document.title,url:url}).catch(function(e){if(e.name!=="AbortError")copy();});else copy();};
+  document.getElementById("share").onclick=function(){if(navigator.share)navigator.share({title:document.title,text:document.querySelector("h1").textContent+" 예약 정보예요. 같이 치러 가요!",url:url}).catch(function(e){if(e.name!=="AbortError")copy();});else copy();};
   document.querySelectorAll("#save li").forEach(function(li){var d=new Date(li.dataset.at),t=new Date();var n=Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/86400000);
   if(n>=0){var s=document.createElement("span");s.className="dday";s.textContent=n===0?"오늘":n===1?"내일":n+"일 뒤";li.insertBefore(s,li.firstChild);}});})();</script>
   <dl><dt>외지인 요금</dt><dd>무료</dd><dt>쉬는 날</dt><dd>매주 월요일</dd><dt>홀 수</dt><dd>45홀 (A~E 코스, 각 9홀)</dd></dl><p class="note">정보 확인일 2026년 12월 3일</p>
@@ -82,7 +82,7 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
   <h2>부산 화명생태공원 파크골프장 예약 달력</h2><p class="pending">예약 여는 날과 휴장 규칙이 아직 공식 안내로 다 확인되지 않았어요. 전화로 확인해 주세요. <a href="tel:0513106052">051-310-6052</a></p>
 
   <p class="stamp">정보 상태 <b>확인 완료</b><br>정보 확인일 <b>2026년 12월 3일</b><br>출처: 부산광역시</p>
-  <p><a href="../report.html">틀린 정보 알리기</a></p>
+  <p><a href="../report.html?c=busan-hwamyeong">틀리거나 빠진 정보 알려주기</a></p>
 
   <h2>정보 출처</h2>
   <ul class="near"><li><a href="https://www.busan.go.kr/parkgolf/parkgolf02" target="_blank" rel="noopener">부산광역시</a></li></ul>

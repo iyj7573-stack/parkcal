@@ -53,7 +53,7 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
   <script>(function(){var url="https://parkcal.kr/courses/pyeongtaek-jinwi.html?utm_source=share&utm_medium=kakao",msg=document.getElementById("sharemsg");
   function copy(){if(navigator.clipboard)navigator.clipboard.writeText(url).then(function(){msg.textContent="주소를 복사했어요. 카톡 대화창을 길게 눌러 '붙여넣기' 하세요.";},show);else show();}
   function show(){msg.textContent="이 주소를 카톡에 보내 주세요: "+url;}
-  document.getElementById("share").onclick=function(){if(navigator.share)navigator.share({title:document.title,url:url}).catch(function(e){if(e.name!=="AbortError")copy();});else copy();};
+  document.getElementById("share").onclick=function(){if(navigator.share)navigator.share({title:document.title,text:document.querySelector("h1").textContent+" 예약 정보예요. 같이 치러 가요!",url:url}).catch(function(e){if(e.name!=="AbortError")copy();});else copy();};
   document.querySelectorAll("#save li").forEach(function(li){var d=new Date(li.dataset.at),t=new Date();var n=Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/86400000);
   if(n>=0){var s=document.createElement("span");s.className="dday";s.textContent=n===0?"오늘":n===1?"내일":n+"일 뒤";li.insertBefore(s,li.firstChild);}});})();</script>
   <dl><dt>외지인 요금</dt><dd>성인 평일 3,300원 / 토요일·공휴일 4,400원 / 65세 이상 50% 감면</dd><dt>쉬는 날</dt><dd>매주 화요일, 국경일</dd><dt>홀 수</dt><dd>18홀</dd></dl><p class="note">정보 확인일 2026년 12월 8일</p>
@@ -82,7 +82,7 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
   <h2>평택 진위 파크골프장 예약 달력</h2><p class="pending">예약 여는 날과 휴장 규칙이 아직 공식 안내로 다 확인되지 않았어요. 전화로 확인해 주세요. <a href="tel:0316111103">031-611-1103</a></p>
 
   <p class="stamp">정보 상태 <b>확인 완료</b><br>정보 확인일 <b>2026년 12월 8일</b><br>출처: 평택시청, 네이버 예약(평택시 운영)</p>
-  <p><a href="../report.html">틀린 정보 알리기</a></p>
+  <p><a href="../report.html?c=pyeongtaek-jinwi">틀리거나 빠진 정보 알려주기</a></p>
 
   <h2>정보 출처</h2>
   <ul class="near"><li><a href="https://www.pyeongtaek.go.kr/depart/contents.do?mid=0602060000" target="_blank" rel="noopener">평택시청</a></li><li><a href="https://m.booking.naver.com/booking/12/bizes/1622652" target="_blank" rel="noopener">네이버 예약(평택시 운영)</a></li><li>전화 확인 2026-12-07(진위파크골프장)</li></ul>
