@@ -834,7 +834,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/82",
    "tistory_title": "/82 부여 백마강 파크골프장 예약 안내",
-   "checked": "2026-12-09",
+   "checked": "2026-12-13",
    "history": [
     {
      "date": "2026-12-07",
