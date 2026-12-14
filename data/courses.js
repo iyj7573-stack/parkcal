@@ -953,7 +953,7 @@ window.COURSES = {
     "checked": "2026-12-09",
     "note": "파 수·홀 거리·주차 대수·화장실 등 편의시설은 공식 페이지에 없어 넣지 않음."
    },
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "memo": "운영 시간: 하절기(4~9월) 06:00~19:00, 동절기(10~3월) 07:00~17:00. 12:00~13:00은 이용 제한. 예약은 1인 1건, 인원별로 따로.",
    "province": "경남",
    "closures": [],
@@ -1380,7 +1380,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/71",
    "tistory_title": "/71 화천 산천어 파크골프장",
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "memo": "운영: 1구장 06:00~21:00(야간 가능), 2구장 06:00~일몰 전. 하루 최대 예약 500명(화천군 관광 누리집).",
    "history": [
     {
@@ -1482,7 +1482,7 @@ window.COURSES = {
    },
    "tistory": "",
    "tistory_title": "",
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "memo": "함안 다른 구장 휴장: 군북·여항산 월요일, 함안파크골프장(27홀) 수요일. 날씨: 호우·태풍 특보 때 운영 안 함, 7~8월 12~15시 쉼.",
    "history": [
     {
@@ -1679,7 +1679,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/86",
    "tistory_title": "/86 부산 화명생태공원 파크골프장 45홀",
-   "checked": "2026-12-03",
+   "checked": "2026-12-14",
    "memo": "운영: 해 뜰 때부터 해 질 때까지. 주차 무료(부산시 생활체육포털).",
    "province": "부산",
    "closures": []
@@ -2200,7 +2200,7 @@ window.COURSES = {
    },
    "tistory": "",
    "tistory_title": "",
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "memo": "",
    "history": [
     {
