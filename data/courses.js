@@ -1,5 +1,5 @@
 window.COURSES = {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "rules": "칸마다 v(값)와 src(공식 출처 주소)를 둔다. 공식 페이지에서 확인 못 한 칸은 v를 '확인 중', src를 빈칸으로 둔다. closed_days는 0=일 1=월 … 6=토.",
  "courses": [
   {
@@ -24,12 +24,12 @@ window.COURSES = {
     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=CD02N004777"
    },
    "open_rule": {
-    "v": "확인 중",
-    "src": ""
+    "v": "해당 없음 (예약 필요 없음)",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=CD02N004777"
    },
    "open_time": {
-    "v": "확인 중",
-    "src": ""
+    "v": "해당 없음",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=CD02N004777"
    },
    "open_schedule": [],
    "closed_days": {
@@ -55,7 +55,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/65",
    "tistory_title": "/65 예산 무한천 파크골프장",
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "history": [
     {
      "date": "2026-12-07",
@@ -211,7 +211,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/67",
    "tistory_title": "/67 아산 이순신 파크골프장",
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "memo": "운영: 아산시 체육진흥과 직영.",
    "province": "충남",
    "closures": []
@@ -584,7 +584,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/73",
    "tistory_title": "/73 세종 금강 파크골프장 예약 방법·관외 이용료",
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "memo": "운영: 세종시설관리공단.",
    "province": "세종",
    "closures": [],
@@ -1590,7 +1590,7 @@ window.COURSES = {
    },
    "tistory": "",
    "tistory_title": "",
-   "checked": "2026-12-03",
+   "checked": "2026-12-14",
    "memo": "",
    "province": "충북",
    "closures": [],
@@ -1742,7 +1742,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/64",
    "tistory_title": "/64 청양 왕진나루 파크골프장",
-   "checked": "2026-12-03",
+   "checked": "2026-12-14",
    "memo": "관외 이용자 월례대회 등 자체 대회 금지(군청 페이지).",
    "province": "충남",
    "closures": [],
@@ -2073,8 +2073,8 @@ window.COURSES = {
    "region": "대구",
    "sigun": "대구 달성군",
    "address": {
-    "v": "확인 중",
-    "src": ""
+    "v": "대구 달성군 다사읍 매곡리 91",
+    "src": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007484"
    },
    "holes": {
     "v": "18홀",
@@ -2125,7 +2125,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/74",
    "tistory_title": "/74 대구 강창",
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "memo": "",
    "history": [
     {
@@ -2134,6 +2134,13 @@ window.COURSES = {
      "category": "예약 방법",
      "kind": "정보 추가",
      "src": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007496"
+    },
+    {
+     "date": "2026-12-14",
+     "text": "주소 추가: 다사읍 매곡리 91 (공단 강창 구장 안내)",
+     "category": "주소",
+     "kind": "정보 추가",
+     "src": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007484"
     }
    ],
    "province": "대구",
@@ -2264,7 +2271,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/78",
    "tistory_title": "/78 춘천 소양강",
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "memo": "운영 시간 08:00~17:00. 겨울에는 휴장하며 날짜는 전화로 확인해 주세요.",
    "province": "강원",
    "closures": [],
