@@ -1047,8 +1047,8 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/84",
    "tistory_title": "/84 부산 대저생태공원 파크골프장 90홀",
-   "checked": "2026-12-09",
-   "memo": "운영: 해 뜰 때부터 해 질 때까지. 주차 무료(부산시 생활체육포털).",
+   "checked": "2026-12-15",
+   "memo": "운영: 해 뜰 때부터 해 질 때까지. 주차 무료(부산시 생활체육포털). 낙동강관리본부 12월 11일 공지: 12월 12일부터 대저 1·3구장 개장, 2구장은 제외. 가기 전에 전화(051-310-6091)로 확인하세요.",
    "province": "부산",
    "closures": [],
    "course_guide": {
@@ -2354,7 +2354,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/80",
    "tistory_title": "/80 익산 목천지구 이리로",
-   "checked": "2026-12-12",
+   "checked": "2026-12-15",
    "memo": "운영 시간 여름 07:00~18:00, 겨울 08:00~17:00. 겨울 휴장 날짜는 전화로 확인해 주세요.",
    "history": [
     {
@@ -2858,7 +2858,7 @@ window.COURSES = {
     "src": "https://www.namgu.gwangju.kr/sports/reserveView.es?mid=a10202000000&eap_seq=11&eas_code=EACD005&search_yn=Y&eap_code=C02",
     "note": "인터넷 예약, 로그인 필요"
    },
-   "checked": "2026-12-13",
+   "checked": "2026-12-15",
    "history": [
     {
      "date": "2026-12-13",
