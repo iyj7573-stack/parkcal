@@ -270,7 +270,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/68",
    "tistory_title": "/68 서산 파크골프장",
-   "checked": "2026-12-12",
+   "checked": "2026-12-16",
    "history": [
     {
      "date": "2026-12-07",
@@ -1890,7 +1890,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/72",
    "tistory_title": "/72 양평 파크골프장",
-   "checked": "2026-12-13",
+   "checked": "2026-12-17",
    "memo": "운영 09:00~18:00(군청 페이지).",
    "history": [
     {
@@ -3023,7 +3023,7 @@ window.COURSES = {
     "src": "https://crs.uljusiseol.or.kr/etc/introduce_detail?mem_id=B0000204&seek=&selKeyword=",
     "note": "인터넷 예약"
    },
-   "checked": "2026-12-13",
+   "checked": "2026-12-16",
    "history": [
     {
      "date": "2026-12-13",

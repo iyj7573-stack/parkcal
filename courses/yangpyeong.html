@@ -35,6 +35,7 @@ dl{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 
 .src{font-size:17px;color:#1a4fa0;word-break:break-all}.note{font-size:20px;color:var(--sub)}
 .pending{display:inline-block;background:var(--warn);color:var(--warn-ink);border-radius:8px;padding:0 8px;font-weight:bold}
 .stamp{border:2px solid var(--green);border-radius:12px;padding:10px 16px;margin:14px 0;background:#fff;font-size:19px}
+.how{font-size:22px;background:#fff;border:3px solid var(--green);border-radius:12px;padding:12px 16px;margin:14px 0 0}
 ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18px}a{color:#1a4fa0}
 </style>
 <meta property="og:type" content="website"><meta property="og:site_name" content="파크골프장 예약 달력"><meta property="og:locale" content="ko_KR"><meta property="og:url" content="https://parkcal.kr/courses/yangpyeong.html"><meta property="og:title" content="양평 파크골프장 예약 방법, 여는 날·요금·휴장일"><meta property="og:description" content="양평 파크골프장 예약 안내. 예약 방법: 양평군민은 현장 매표. 관외는 카카오톡·스마트양평톡톡 사전 예약(추첨). 예약 여는 날: 이용일 7일 전 오전 10시~오후 1시 카카오톡 신청, 같은 날 오후 1시 5분 당첨 발표. 관외 요금: 관외 평일 8,000원(65세 이상·유공…"><meta property="og:image" content="https://parkcal.kr/img/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><style>@import url(https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css);body{font-family:"Pretendard Variable",Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;letter-spacing:-0.012em;-webkit-font-smoothing:antialiased;text-wrap:pretty}h1,h2,h3{letter-spacing:-0.03em;text-wrap:balance}.btn{letter-spacing:-0.02em}dt{letter-spacing:-0.02em}body{word-break:keep-all;overflow-wrap:break-word}.btn{word-break:keep-all}a.src{display:none}</style></head>
@@ -43,8 +44,9 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
   <p><a href="../index.html">← 처음으로 (구장 찾기)</a></p>
   <h1>양평 파크골프장</h1>
   <p class="where">양평군</p>
-  <p class="today" id="today"></p>
+  <p class="how"><b>예약 방법</b> 양평군민은 현장 매표. 관외는 카카오톡·스마트양평톡톡 사전 예약(추첨)</p>
   <div class="btns"><a class="btn reserve" href="https://pf.kakao.com/_KExntxd" target="_blank" rel="noopener">양평 파크골프장 예약하러 가기</a><a class="btn tel" href="tel:0317702947">전화 걸기 031-770-2947</a></div>
+  <p class="today" id="today"></p>
   
   <details class="guide"><summary>🖼 그림으로 보는 예약 순서</summary><ol><li>카카오톡에서 &#x27;스마트 양평톡톡&#x27; 채널을 추가합니다.<a href="../img/yangpyeong-1.png" target="_blank"><img src="../img/yangpyeong-1.png" alt="1단계 화면" loading="lazy"></a></li><li>채널에서 파크골프장 사전 예약을 신청합니다. 추첨으로 정해집니다.</li><li>어려우면 예약문의 031-770-2947로 전화합니다.</li></ol><p class="note">채널 안의 예약 메뉴는 확인하지 않았어요.</p></details>
   <div class="btns"><button type="button" class="btn mine" id="mine">☆ 내 구장으로 정하기</button><button type="button" class="btn share" id="share">💬 카톡으로 보내기</button></div>
@@ -56,7 +58,7 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
   document.getElementById("share").onclick=function(){if(navigator.share)navigator.share({title:document.title,text:document.querySelector("h1").textContent+" 예약 정보예요. 같이 치러 가요!",url:url}).catch(function(e){if(e.name!=="AbortError")copy();});else copy();};
   document.querySelectorAll("#save li").forEach(function(li){var d=new Date(li.dataset.at),t=new Date();var n=Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/86400000);
   if(n>=0){var s=document.createElement("span");s.className="dday";s.textContent=n===0?"오늘":n===1?"내일":n+"일 뒤";li.insertBefore(s,li.firstChild);}});})();</script>
-  <dl><dt>외지인 요금</dt><dd>관외 평일 8,000원(65세 이상·유공자 4,000원) / 주말 10,000원(65세 이상·유공자 5,000원)</dd><dt>쉬는 날</dt><dd>매월 첫째·셋째 월요일, 설·추석 연휴</dd><dt>홀 수</dt><dd>81홀 (1구장 36홀, 2구장 27홀, 장애인 18홀)</dd></dl><p class="note">정보 확인일 2026년 12월 13일</p>
+  <dl><dt>외지인 요금</dt><dd>관외 평일 8,000원(65세 이상·유공자 4,000원) / 주말 10,000원(65세 이상·유공자 5,000원)</dd><dt>쉬는 날</dt><dd>매월 첫째·셋째 월요일, 설·추석 연휴</dd><dt>홀 수</dt><dd>81홀 (1구장 36홀, 2구장 27홀, 장애인 18홀)</dd></dl><p class="note">정보 확인일 2026년 12월 17일</p>
   <div class="btns"><a class="btn post" href="../calendar.html?c=yangpyeong">이 구장 월 달력 보기</a><a class="btn post" href="https://creativezone.tistory.com/72" target="_blank" rel="noopener">양평 파크골프장 자세히 알아보기</a></div>
   <script>(function(){var b=document.getElementById("mine"),m=document.getElementById("minemsg"),id="yangpyeong";
   function get(){try{return localStorage.getItem("pg-mine");}catch(e){return null;}}
@@ -81,7 +83,7 @@ ul.near{padding-left:1.2em}footer{margin-top:30px;color:var(--sub);font-size:18p
 
   <h2>양평 파크골프장 예약 달력</h2><p class="pending">예약 여는 날과 휴장 규칙이 아직 공식 안내로 다 확인되지 않았어요. 전화로 확인해 주세요. <a href="tel:0317702947">031-770-2947</a></p>
 
-  <p class="stamp">정보 상태 <b>확인 완료</b><br>정보 확인일 <b>2026년 12월 13일</b><br>출처: 양평군청</p>
+  <p class="stamp">정보 상태 <b>확인 완료</b><br>정보 확인일 <b>2026년 12월 17일</b><br>출처: 양평군청</p>
   <p><a href="../report.html?c=yangpyeong">틀리거나 빠진 정보 알려주기</a></p>
 
   <h2>정보 출처</h2>

@@ -85,39 +85,59 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
 .menu{margin-top:14px}
 .dday{display:inline-block;background:#c62828;color:#fff;border-radius:8px;padding:0 10px;margin-right:8px;font-weight:bold;font-size:20px}
 .regions button small{display:block;font-size:16px;font-weight:normal;line-height:1.2}.regions button.zero{opacity:.35}
+
+/* 첫 화면 단순화 (2026-12-16, 사장님 승인) */
+.ask-q{font-size:26px;font-weight:bold;margin:4px 0 0;color:var(--green-dark)}
+.search::placeholder{color:#222;opacity:1}
+.regions,.regions[class]{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.regions button{font-size:23px;min-height:58px;padding:10px 6px;width:100%}
+@media (min-width:700px){.regions,.regions[class]{grid-template-columns:repeat(4,1fr)}}
+#listBox{scroll-margin-top:12px}
+.region-page{display:block;font-size:21px;margin:6px 0 4px;color:#1a4fa0;text-decoration:underline}
+.more{display:block;width:100%;font:inherit;font-size:22px;font-weight:bold;min-height:56px;background:#fff;color:var(--green-dark);border:3px solid var(--green);border-radius:12px;cursor:pointer;margin:6px 0}
+details.small{border:2px solid #bbb;border-radius:12px;margin-top:22px}
+details.small summary{font-size:21px;color:#333;min-height:52px;display:flex;align-items:center}
+footer details{border:0;padding:0;margin:8px 0}
+footer details summary{font-size:20px;color:#222;padding:10px 0;min-height:52px}
+footer .sublinks a{font-size:18px}
 </style>
 <style>@import url(https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css);body{font-family:"Pretendard Variable",Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;letter-spacing:-0.012em;-webkit-font-smoothing:antialiased;text-wrap:pretty}h1,h2,h3{letter-spacing:-0.03em;text-wrap:balance}.btn{letter-spacing:-0.02em}dt{letter-spacing:-0.02em}body{word-break:keep-all;overflow-wrap:break-word}.btn{word-break:keep-all}a.src{display:none}</style><meta property="og:type" content="website"><meta property="og:site_name" content="파크골프장 예약 달력"><meta property="og:locale" content="ko_KR"><meta property="og:url" content="https://parkcal.kr/"><meta property="og:title" content="파크골프장 예약 달력"><meta property="og:description" content="전국 공공 파크골프장의 예약 여는 날, 쉬는 날, 공식 예약 주소와 전화번호를 한 화면에 모았습니다."><meta property="og:image" content="https://parkcal.kr/img/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"파크골프장 예약 달력","url":"https://parkcal.kr/","inLanguage":"ko"}</script></head>
 <body>
 <div class="wrap">
   <header>
     <h1>파크골프장 예약 달력</h1>
-    <p class="today" id="today"></p>
+    <p class="ask-q">어느 구장에 가시나요?</p>
     <nav class="menu"><a class="cal" href="calendar.html">&#128197; 월 달력 보기</a></nav>
-    <input type="search" id="q" class="search" placeholder="구장 이름이나 지역을 써 보세요 (예: 창원, 오학)" aria-label="구장 찾기" autocomplete="off">
+    <input type="search" id="q" class="search" placeholder="구장 이름 (예: 창원)" aria-label="구장 찾기" autocomplete="off">
     <nav class="regions" id="regions" aria-label="지역 선택"></nav>
   </header>
 
   <div id="mine"></div>
+
+  <section id="listBox">
+    <h2 id="courseTitle">구장</h2>
+    <div id="regionPage"></div>
+    <div id="courses"><h3>충남</h3><ul><li><a href="courses/seosan.html">서산 파크골프장 예약 방법</a></li><li><a href="courses/dangjin-haenaru.html">당진 해나루 파크골프장 (2구장) 예약 방법</a></li><li><a href="courses/cheonan-yugwansun.html">천안 유관순 파크골프장 예약 방법</a></li><li><a href="courses/taean.html">태안군 생활체육공원 파크골프장 예약 방법</a></li></ul><h3>대전·세종</h3><ul><li><a href="courses/daejeon-gapcheon.html">대전 갑천 파크골프장 (1·2구장) 예약 방법</a></li></ul><h3>경상</h3><ul><li><a href="courses/changwon-daesan.html">창원 대산면 파크골프장 예약 방법</a></li><li><a href="courses/gumi.html">구미 파크골프장 (낙동강체육공원) 예약 방법</a></li><li><a href="courses/haman-gangnaru.html">함안 강나루 파크골프장 예약 방법</a></li></ul><h3>부산</h3><ul><li><a href="courses/busan-daejeo.html">부산 대저생태공원 파크골프장 예약 방법</a></li><li><a href="courses/busan-samnak.html">부산 삼락생태공원 파크골프장 예약 방법</a></li><li><a href="courses/busan-hwamyeong.html">부산 화명생태공원 파크골프장 예약 방법</a></li></ul><h3>경기</h3><ul><li><a href="courses/yeoju-ohak.html">여주 오학 파크골프장 (점동·대신 포함) 예약 방법</a></li><li><a href="courses/yangpyeong.html">양평 파크골프장 예약 방법</a></li><li><a href="courses/pyeongtaek-jinwi.html">평택 진위 파크골프장 예약 방법</a></li></ul><h3>강원</h3><ul><li><a href="courses/hwacheon-sancheoneo.html">화천 산천어 파크골프장 (1·2구장) 예약 방법</a></li></ul><h3>충북</h3><ul><li><a href="courses/cheongju-mihogang.html">청주 미호강 파크골프장 (오송구장 포함) 예약 방법</a></li></ul><h3>전북</h3><ul><li><a href="courses/iksan-mokcheon.html">익산 목천지구 파크골프장 예약 방법</a></li></ul><h3>전남</h3><ul><li><a href="courses/hwasun.html">화순 화순파크골프장 예약 방법</a></li><li><a href="courses/hwasun-neungju.html">화순 능주파크골프장 예약 방법</a></li></ul><h3>인천</h3><ul><li><a href="courses/incheon-songdo.html">인천 연수구 송도 파크골프장 예약 방법</a></li></ul><h3>광주</h3><ul><li><a href="courses/seungchon.html">광주 남구 승촌파크골프장 예약 방법</a></li></ul><h3>서울</h3><ul><li><a href="courses/seoul-seonam.html">서울 강서구 서남센터 파크골프장 예약 방법</a></li></ul><h3>울산</h3><ul><li><a href="courses/ulsan-ulju.html">울산 울주 울주파크골프장 예약 방법</a></li><li><a href="courses/ulsan-donggu.html">울산 동구 동구파크골프장 예약 방법</a></li></ul></div>
+  </section>
 
   <div id="soonBox">
     <h2>곧 예약 열려요</h2>
     <div id="openSoon"></div>
   </div>
 
-  <h2 id="courseTitle">전체 구장</h2>
-  <div id="courses"><h3>충남</h3><ul><li><a href="courses/seosan.html">서산 파크골프장 예약 방법</a></li><li><a href="courses/dangjin-haenaru.html">당진 해나루 파크골프장 (2구장) 예약 방법</a></li><li><a href="courses/cheonan-yugwansun.html">천안 유관순 파크골프장 예약 방법</a></li><li><a href="courses/taean.html">태안군 생활체육공원 파크골프장 예약 방법</a></li></ul><h3>대전·세종</h3><ul><li><a href="courses/daejeon-gapcheon.html">대전 갑천 파크골프장 (1·2구장) 예약 방법</a></li></ul><h3>경상</h3><ul><li><a href="courses/changwon-daesan.html">창원 대산면 파크골프장 예약 방법</a></li><li><a href="courses/gumi.html">구미 파크골프장 (낙동강체육공원) 예약 방법</a></li><li><a href="courses/haman-gangnaru.html">함안 강나루 파크골프장 예약 방법</a></li></ul><h3>부산</h3><ul><li><a href="courses/busan-daejeo.html">부산 대저생태공원 파크골프장 예약 방법</a></li><li><a href="courses/busan-samnak.html">부산 삼락생태공원 파크골프장 예약 방법</a></li><li><a href="courses/busan-hwamyeong.html">부산 화명생태공원 파크골프장 예약 방법</a></li></ul><h3>경기</h3><ul><li><a href="courses/yeoju-ohak.html">여주 오학 파크골프장 (점동·대신 포함) 예약 방법</a></li><li><a href="courses/yangpyeong.html">양평 파크골프장 예약 방법</a></li><li><a href="courses/pyeongtaek-jinwi.html">평택 진위 파크골프장 예약 방법</a></li></ul><h3>강원</h3><ul><li><a href="courses/hwacheon-sancheoneo.html">화천 산천어 파크골프장 (1·2구장) 예약 방법</a></li></ul><h3>충북</h3><ul><li><a href="courses/cheongju-mihogang.html">청주 미호강 파크골프장 (오송구장 포함) 예약 방법</a></li></ul><h3>전북</h3><ul><li><a href="courses/iksan-mokcheon.html">익산 목천지구 파크골프장 예약 방법</a></li></ul><h3>전남</h3><ul><li><a href="courses/hwasun.html">화순 화순파크골프장 예약 방법</a></li><li><a href="courses/hwasun-neungju.html">화순 능주파크골프장 예약 방법</a></li></ul><h3>인천</h3><ul><li><a href="courses/incheon-songdo.html">인천 연수구 송도 파크골프장 예약 방법</a></li></ul><h3>광주</h3><ul><li><a href="courses/seungchon.html">광주 남구 승촌파크골프장 예약 방법</a></li></ul><h3>서울</h3><ul><li><a href="courses/seoul-seonam.html">서울 강서구 서남센터 파크골프장 예약 방법</a></li></ul><h3>울산</h3><ul><li><a href="courses/ulsan-ulju.html">울산 울주 울주파크골프장 예약 방법</a></li><li><a href="courses/ulsan-donggu.html">울산 동구 동구파크골프장 예약 방법</a></li></ul></div>
-
-  <details id="closedBox"><summary>이번 주 쉬는 곳 보기</summary><div id="closedWeek"></div></details>
+  <details id="closedBox" class="small"><summary>이번 주 쉬는 곳 보기</summary><div id="closedWeek"></div></details>
 
   <nav style="margin:24px 0;font-size:20px;line-height:2.4"><b>지역별 예약 안내</b><br><a href="region-gyeonggi.html">경기 파크골프장</a> · <a href="region-chungnam.html">충남 파크골프장</a> · <a href="region-jeonnam.html">전남 파크골프장</a> · <a href="region-busan.html">부산 파크골프장</a> · <a href="region-ulsan.html">울산 파크골프장</a></nav><footer>
-    <details style="margin:14px 0;font-size:20px;color:#222">
-<summary style="padding:12px 0;cursor:pointer;font-weight:700">휴대폰 바탕화면에 바로가기 만드는 법</summary>
+    <details>
+<summary style="cursor:pointer;font-weight:700">휴대폰 바탕화면에 바로가기 만드는 법</summary>
 <p><b>갤럭시(크롬·삼성 인터넷)</b><br>메뉴(점 세 개 또는 줄 세 개)를 누르고 '홈 화면에 추가'를 누르세요.</p>
 <p><b>아이폰(사파리)</b><br>공유 버튼(네모에 화살표)을 누르고 '홈 화면에 추가'를 누르세요.</p>
 </details>
-<p class="sublinks"><a href="changes.html">변경사항</a> <a href="report.html">틀린 정보 알리기</a></p>
-    <p>지자체·시설공단·협회 안내에서 확인했고, 전화로 확인한 값은 따로 표시했습니다. 구장마다 '정보 확인일'을 적었고, 출처는 구장 화면에서 볼 수 있습니다. '확인 중'은 아직 공식 안내를 찾지 못한 칸입니다.</p>
-    <p>요금과 휴장일은 바뀔 수 있으니 가시기 전에 전화로 한 번 더 확인하세요. <span id="updated"></span></p>
+    <details>
+<summary style="cursor:pointer;font-weight:700">정보는 어디서 가져왔나요</summary>
+<p>시·군청, 시설공단, 협회 공식 안내에서 확인했습니다. 출처와 확인일은 구장 화면에 있습니다. 가시기 전에 전화로 한 번 더 확인해 주세요. <span id="updated"></span></p>
+</details>
+<p class="sublinks"><a href="report.html">틀린 정보 알리기</a> <a href="changes.html">변경사항</a></p>
   <p style="margin-top:24px;font-size:18px"><a href="about.html">사이트 소개</a> · <a href="privacy.html">개인정보 처리방침</a> · <a href="contact.html">문의</a></p></footer>
 </div>
 
@@ -128,9 +148,20 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
   var DATA = window.COURSES || { courses: [] };
   var REGIONS = ["전체","서울","경기","인천","강원","충북","충남","대전","세종","전북","전남","경북","경남","부산","울산","대구","광주","제주"];
   var DAY = ["일", "월", "화", "수", "목", "금", "토"];
-  var region = "전체";
-  try { region = localStorage.getItem("pg-region") || "전체"; } catch (e) {}
-  if (REGIONS.indexOf(region) < 0) region = "전체";
+  // 처음에는 아무 지역도 펼치지 않는다. 지난번에 고른 지역(전체 말고)이 있으면 그 지역만 펼친다.
+  var region = "";
+  try { region = localStorage.getItem("pg-region") || ""; } catch (e) {}
+  if (REGIONS.indexOf(region) < 0 || region === "전체") region = "";
+  var SOON_SHOW = 3, soonAll = false;
+  // 빌드가 꼬리말 위에 넣는 '지역별 예약 안내' 링크 줄을 화면에서 떼어 내고, 지역을 펼쳤을 때 그 지역 링크만 보여 준다.
+  // (지역 안내 페이지는 지우지 않고 색인용으로 남긴다. 검색로봇은 원래 HTML에서 링크를 본다.)
+  var REGION_PAGE = {};
+  Array.prototype.slice.call(document.querySelectorAll("nav")).forEach(function (n) {
+    var as = n.querySelectorAll('a[href^="region-"]');
+    if (!as.length) return;
+    Array.prototype.slice.call(as).forEach(function (a) { REGION_PAGE[a.textContent.split(" ")[0]] = a.getAttribute("href"); });
+    n.parentNode.removeChild(n);
+  });
 
   var now = new Date();
   var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
@@ -153,25 +184,37 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
   var query = "";
   function norm(s) { return String(s || "").replace(/\s+/g, "").toLowerCase(); }
   function inRegion(c) {
-    if (region !== "전체" && c.province !== region) return false;
+    if (!query && region && region !== "전체" && c.province !== region) return false;
     if (!query) return true;
     var hay = norm([c.name, c.province, c.region, c.sigun, c.address && c.address.v].join(""));
     return hay.indexOf(norm(query)) >= 0;
   }
 
-  document.getElementById("today").textContent = "오늘은 " + today.getFullYear() + "년 " + md(today) + "입니다.";
-  document.getElementById("updated").textContent = "자료 마지막 업데이트: " + (DATA.updated || "") + " · 매주 월요일 점검";
+  document.getElementById("updated").textContent = "자료 확인: " + (DATA.updated || "") + ", 매주 월요일 점검.";
 
+  // 지역 버튼: 개수 글자 없이 이름만, 구장이 없는 지역은 버튼을 만들지 않는다.
+  // 누르면 그 지역 구장만 펼치고 목록으로 부드럽게 내려간다. 같은 지역을 다시 누르면 접는다.
   function drawRegions() {
     var nav = document.getElementById("regions");
     nav.innerHTML = "";
     REGIONS.forEach(function (r) {
+      var cnt = DATA.courses.filter(function (c) { return r === "전체" || c.province === r; }).length;
+      if (!cnt) return;
       var b = document.createElement("button");
       b.type = "button";
-      var cnt = DATA.courses.filter(function (c) { return r === "전체" || c.province === r; }).length;
-      b.innerHTML = r + "<small>" + cnt + "곳</small>"; if (!cnt) b.className = "zero";
-      b.setAttribute("aria-pressed", r === region ? "true" : "false");
-      b.onclick = function () { region = r; try { localStorage.setItem("pg-region", r); } catch (e) {} draw(); };
+      b.textContent = r;
+      b.setAttribute("aria-pressed", r === region && !query ? "true" : "false");
+      b.onclick = function () {
+        var qe = document.getElementById("q");
+        if (qe) qe.value = ""; query = "";
+        region = region === r ? "" : r;
+        try { region ? localStorage.setItem("pg-region", region) : localStorage.removeItem("pg-region"); } catch (e) {}
+        draw();
+        if (region) {
+          var box = document.getElementById("listBox");
+          try { box.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { box.scrollIntoView(); }
+        }
+      };
       nav.appendChild(b);
     });
   }
@@ -227,11 +270,21 @@ body{font-size:23px} h1{font-size:36px} h2{font-size:30px} .card h3{font-size:29
       if (dd <= t0 + 14 * day) soon.push({ t: d.getTime(), h: row(c, dday(d) + md(d) + " " + hm(d)) });
     });
     soon.sort(function (a, b) { return a.t - b.t; });
-    document.getElementById("openSoon").innerHTML = soon.map(function (x) { return x.h; }).join("");
+    var shown = soonAll ? soon : soon.slice(0, SOON_SHOW);
+    var soonHtml = shown.map(function (x) { return x.h; }).join("");
+    if (soon.length > SOON_SHOW) soonHtml += '<button type="button" class="more" id="soonMore">' + (soonAll ? "접기" : "전체 보기 (" + soon.length + "곳)") + "</button>";
+    document.getElementById("openSoon").innerHTML = soonHtml;
+    var sm = document.getElementById("soonMore");
+    if (sm) sm.onclick = function () { soonAll = !soonAll; draw(); };
     document.getElementById("soonBox").style.display = !searching && soon.length ? "" : "none";
 
+    // 구장 목록은 지역을 고르거나 검색할 때만 펼친다 (첫 화면에 전체 목록을 늘어놓지 않음)
+    var open = searching || !!region;
+    document.getElementById("listBox").style.display = open ? "" : "none";
     document.getElementById("courseTitle").textContent = (query ? "찾은 구장" : (region === "전체" ? "전체" : region) + " 구장") + " (" + list.length + "곳)";
-    document.getElementById("courses").innerHTML = list.length ? list.map(function (c) { return row(c, esc(c.sigun)); }).join("") : '<p class="empty">해당하는 구장이 없습니다.</p>';
+    var rp = !query && REGION_PAGE[region];
+    document.getElementById("regionPage").innerHTML = rp ? '<a class="region-page" href="' + esc(rp) + '">' + esc(region) + " 구장 예약 방법 한 번에 보기</a>" : "";
+    document.getElementById("courses").innerHTML = !open ? "" : list.length ? list.map(function (c) { return row(c, esc(c.sigun)); }).join("") : '<p class="empty">해당하는 구장이 없습니다.</p>';
 
     var week = [], unknown = [];
     list.forEach(function (c) {
