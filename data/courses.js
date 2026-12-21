@@ -270,7 +270,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/68",
    "tistory_title": "/68 서산 파크골프장",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "history": [
     {
      "date": "2026-12-07",
@@ -673,7 +673,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/76",
    "tistory_title": "/76 천안 유관순 파크골프장 예약 방법",
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": [
     {
      "date": "2026-12-07",
@@ -1261,7 +1261,7 @@ window.COURSES = {
    },
    "fee_out": {
     "v": "여주시 외 10,000원 / 65세 이상 8,000원",
-    "note": "여주시민 2,000원",
+    "note": "여주시민 2,000원\n* 2027년 1월 1일부터 바뀜: 여주시 외 70세 미만 20,000원 / 70세 이상 16,000원, 여주시민 70세 미만 3,000원 / 70세 이상 2,000원. 오학은 결제액이 5,000원을 넘으면 관광상품권 5,000원 환급",
     "src": "https://golf.yeojuuc.or.kr/"
    },
    "reserve_method": {
@@ -1311,8 +1311,8 @@ window.COURSES = {
     "checked": "2026-12-10",
     "note": "코스 길이는 9홀을 합친 거리예요."
    },
-   "checked": "2026-12-10",
-   "memo": "운영 시간은 달마다 다름: 1~2월 08:00~17:00, 7~8월 06:00~20:00, 11~12월 08:00~17:30. 관외 한 시간대 정원 오학 50~55명, 점동 25명, 대신 80~90명.",
+   "checked": "2026-12-21",
+   "memo": "운영 시간은 달마다 다름: 1~2월 08:00~17:00, 7~8월 06:00~20:00, 11~12월 08:00~17:30. 관외 한 시간대 정원 오학 50~55명, 점동 25명, 대신 80~90명. 2027년 1월 1일부터는 1인 1일 최대 6시간.",
    "province": "경기",
    "closures": [],
    "cal": {
@@ -1338,7 +1338,15 @@ window.COURSES = {
      "사람이 몰리면 대기 화면이 나옵니다. 새로고침하지 말고 기다립니다."
     ],
     "note": "예약 화면 안쪽은 확인하지 않았어요. 화면은 2026년 12월 9일에 찍었고, 바뀔 수 있어요."
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-21",
+     "text": "2027년 1월 1일부터 요금 인상, 고령 요금 기준 70세로 변경, 1일 최대 6시간 (여주도시공사 안내)",
+     "before": "여주시 외 10,000원 / 65세 이상 8,000원, 여주시민 2,000원 (2026년 말까지)",
+     "after": "여주시 외 70세 미만 20,000원 / 70세 이상 16,000원, 여주시민 70세 미만 3,000원 / 70세 이상 2,000원"
+    }
+   ]
   },
   {
    "id": "hwacheon-sancheoneo",
@@ -1908,7 +1916,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/72",
    "tistory_title": "/72 양평 파크골프장",
-   "checked": "2026-12-19",
+   "checked": "2026-12-21",
    "memo": "운영 09:00~18:00(군청 페이지).",
    "history": [
     {
@@ -2498,7 +2506,7 @@ window.COURSES = {
     "v": "확인 중",
     "src": ""
    },
-   "checked": "2026-12-08",
+   "checked": "2026-12-21",
    "memo": "운영 09:00~18:00, 점심 12:00~13:00.",
    "closures": [],
    "guide": {
@@ -2567,7 +2575,7 @@ window.COURSES = {
     "src": "https://www.uic.or.kr/ulsanpark/institution/institution07.do",
     "note": "온라인 사전예약"
    },
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": [
     {
      "date": "2026-12-12",
@@ -2648,7 +2656,7 @@ window.COURSES = {
     "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S02&M=0101000000",
     "note": "인터넷 예약 또는 현장 접수. 20명 이상 단체만 전화 예약"
    },
-   "checked": "2026-12-13",
+   "checked": "2026-12-21",
    "history": [
     {
      "date": "2026-12-13",
@@ -2729,7 +2737,7 @@ window.COURSES = {
     "src": "https://www.hwasun.go.kr/hanium/contents.do?S=S03&M=0101000000",
     "note": "인터넷 예약 또는 현장 접수. 20명 이상 단체만 전화 예약"
    },
-   "checked": "2026-12-13",
+   "checked": "2026-12-21",
    "history": [
     {
      "date": "2026-12-13",
