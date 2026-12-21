@@ -1406,7 +1406,7 @@ window.COURSES = {
    },
    "tistory": "https://creativezone.tistory.com/71",
    "tistory_title": "/71 화천 산천어 파크골프장",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "memo": "운영: 1구장 06:00~21:00(야간 가능), 2구장 06:00~일몰 전. 하루 최대 예약 500명(화천군 관광 누리집).",
    "history": [
     {
@@ -1508,7 +1508,7 @@ window.COURSES = {
    },
    "tistory": "",
    "tistory_title": "",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "memo": "함안 다른 구장 휴장: 군북·여항산 월요일, 함안파크골프장(27홀) 수요일. 날씨: 호우·태풍 특보 때 운영 안 함, 7~8월 12~15시 쉼.",
    "history": [
     {
@@ -2818,7 +2818,7 @@ window.COURSES = {
     "src": "https://www.insiseol.or.kr/park/songdo/rental/golf.jsp",
     "note": "당일 현장 또는 인터넷 접수"
    },
-   "checked": "2026-12-13",
+   "checked": "2026-12-21",
    "history": [
     {
      "date": "2026-12-13",
