@@ -231,7 +231,8 @@ window.COURSES = {
    },
    "fee_out": {
     "v": "무료",
-    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254",
+    "note": "시 조례(2026-12-21)에는 위탁 운영을 할 때 다른 지역 이용자 1회 5,000원으로 적혀 있어요. 지금 받는지는 전화로 확인하세요"
    },
    "reserve_method": {
     "v": "공유누리로는 예약을 받지 않음. 041-660-3984로 전화 문의",
@@ -247,9 +248,12 @@ window.COURSES = {
    },
    "open_schedule": [],
    "closed_days": {
-    "v": "없음\n* 평일·토요일·휴일 종일 개방",
-    "days": [],
-    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
+    "v": "매주 월요일, 1월 1일, 설날, 추석",
+    "days": [
+     1
+    ],
+    "src": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2199469",
+    "note": "2026년 12월 21일에 바뀐 시 조례 기준이에요. 바뀐 지 얼마 안 됐으니 월요일에 가신다면 전화로 확인하세요"
    },
    "season_closed": {
     "v": "확인 중",
@@ -301,6 +305,16 @@ window.COURSES = {
      "after": "54홀",
      "text": "36홀에서 54홀로 확장 개장(11월)",
      "src": "https://www.facebook.com/100067996853263/posts/1464127832530431/"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "정기 휴장일",
+     "kind": "값 변경",
+     "field": "정기 휴장일",
+     "before": "없음 (평일·토요일·휴일 종일 개방)",
+     "after": "매주 월요일, 1월 1일, 설날, 추석",
+     "text": "정기 휴장일 바뀜",
+     "src": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2199469"
     }
    ],
    "memo": "수용 인원 250명(공유누리). 체육진흥과 대표 041-660-2078(서산시청 체육시설 현황 페이지).",
@@ -329,7 +343,7 @@ window.COURSES = {
     "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
    },
    "open_rule": {
-    "v": "예약 페이지에 공지한 날짜 오전 9시에 열림 (12월은 1~18일분·19~31일분 두 번, 1월분은 12/24)",
+    "v": "예약 페이지에 공지한 날짜 오전 9시에 열림 (1월 2~17일분은 12월 24일, 1월 19~31일분은 1월 14일, 2월분은 1월 25일)",
     "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
    },
    "open_time": {
@@ -349,12 +363,22 @@ window.COURSES = {
     },
     {
      "opens": "2026-12-24T09:00",
-     "for": "1월 이용분",
+     "for": "1월 2일~17일 이용분",
+     "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+    },
+    {
+     "opens": "2027-01-14T09:00",
+     "for": "1월 19일~31일 이용분",
+     "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+    },
+    {
+     "opens": "2027-01-25T09:00",
+     "for": "2월 이용분",
      "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
     }
    ],
    "closed_days": {
-    "v": "매주 월요일\n* 날씨에 따라 임시 휴장",
+    "v": "매주 월요일, 1월 1일\n* 날씨에 따라 임시 휴장",
     "days": [
      1
     ],
@@ -402,6 +426,26 @@ window.COURSES = {
      "before": "보름 단위로 공지한 날 오전 9시에 열림",
      "after": "예약 페이지에 공지한 날짜 오전 9시에 열림 (12월은 1~18일분·19~31일분 두 번, 1월분은 12/24)",
      "text": "예약 여는 규칙 안내 수정",
+     "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "예약 여는 규칙",
+     "kind": "값 변경",
+     "field": "예약 여는 규칙",
+     "before": "예약 페이지에 공지한 날짜 오전 9시에 열림 (12월은 1~18일분·19~31일분 두 번, 1월분은 12/24)",
+     "after": "예약 페이지에 공지한 날짜 오전 9시에 열림 (1월 2~17일분은 12월 24일, 1월 19~31일분은 1월 14일, 2월분은 1월 25일)",
+     "text": "예약 여는 규칙 바뀜",
+     "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "정기 휴장일",
+     "kind": "값 변경",
+     "field": "정기 휴장일",
+     "before": "매주 월요일 (날씨에 따라 임시 휴장)",
+     "after": "매주 월요일, 1월 1일 (날씨에 따라 임시 휴장)",
+     "text": "정기 휴장일 바뀜",
      "src": "https://www.dangjin.go.kr/fmres/rent/info/?centerId=DJ0226&facilityId=F0490"
     }
    ],
@@ -817,12 +861,12 @@ window.COURSES = {
     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
    },
    "holes": {
-    "v": "확인 중",
-    "src": ""
+    "v": "54홀",
+    "src": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2064503"
    },
    "fee_out": {
     "v": "1일 6,000원 (기본요금)",
-    "note": "2027년 1월 1일부터 부여군민 무료화 예정(군청 보도자료). 관외 요금이 바뀌는지는 확인 중",
+    "note": "2027년 1월 1일부터 부여군민 무료화 예정(군청 보도자료). 관외 요금이 바뀌는지는 확인 중. 65세 이상·국가유공자·등록장애인 등은 50% 감면(군 조례).",
     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
    },
    "reserve_method": {
@@ -830,22 +874,24 @@ window.COURSES = {
     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
    },
    "open_rule": {
-    "v": "확인 중",
-    "src": ""
+    "v": "해당 없음 (개인은 예약 없이 현장 접수)",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
    },
    "open_time": {
-    "v": "확인 중",
-    "src": ""
+    "v": "해당 없음",
+    "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
    },
    "open_schedule": [],
    "closed_days": {
-    "v": "확인 중",
+    "v": "1월 1일, 설날·추석 연휴",
     "days": [],
-    "src": ""
+    "src": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2064503",
+    "note": "군 조례 기준. 매주 쉬는 요일은 적혀 있지 않아요"
    },
    "season_closed": {
-    "v": "확인 중",
-    "src": ""
+    "v": "1~4월은 잔디 보호 기간이라 전체 또는 일부 구장이 쉴 수 있음",
+    "src": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2064503",
+    "note": "해마다 정하므로 가기 전에 전화로 확인하세요"
    },
    "reserve_url": {
     "v": "",
@@ -894,9 +940,59 @@ window.COURSES = {
      "after": "2026-12-31까지 시설 개선 전면 휴장, 2027-01-01 재개장 예정",
      "text": "12월 말까지 휴장",
      "src": "https://www.buyeo.go.kr/_prog/_board/?code=news_07&site_dvs_cd=kr&menu_dvs_cd=0408&mode=V&no=sIwd1b7WyoqHXYqEqwYGUQ"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "홀 수",
+     "kind": "새로 확인",
+     "field": "홀 수",
+     "before": "확인 중",
+     "after": "54홀",
+     "text": "홀 수 새로 확인",
+     "src": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2064503"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "정기 휴장일",
+     "kind": "새로 확인",
+     "field": "정기 휴장일",
+     "before": "확인 중",
+     "after": "1월 1일, 설날·추석 연휴",
+     "text": "정기 휴장일 새로 확인",
+     "src": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2064503"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "기간 휴장",
+     "kind": "새로 확인",
+     "field": "기간 휴장",
+     "before": "확인 중",
+     "after": "1~4월은 잔디 보호 기간이라 전체 또는 일부 구장이 쉴 수 있음",
+     "text": "기간 휴장 새로 확인",
+     "src": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2064503"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "예약 여는 규칙",
+     "kind": "새로 확인",
+     "field": "예약 여는 규칙",
+     "before": "확인 중",
+     "after": "해당 없음 (개인은 예약 없이 현장 접수)",
+     "text": "예약 여는 규칙 새로 확인",
+     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "예약 여는 시각",
+     "kind": "새로 확인",
+     "field": "예약 여는 시각",
+     "before": "확인 중",
+     "after": "해당 없음",
+     "text": "예약 여는 시각 새로 확인",
+     "src": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=CD09K5859398"
     }
    ],
-   "memo": "2026-12-31까지 잔디 보식·시설 정비로 출입 전면 통제, 2027-01-01 재개장 예정(부여군청 보도자료 12/3).",
+   "memo": "2026-12-31까지 잔디 보식·시설 정비로 출입 전면 통제, 2027-01-01 재개장 예정(부여군청 보도자료 12/3). 운영 시간 08:00~12:00, 14:00~18:00(12~14시는 쉬는 시간, 해 뜨고 지는 때에 따라 바뀜). 군 조례에는 1월 1일이 휴장일이라 재개장 첫날은 전화로 확인하세요.",
    "province": "충남",
    "closures": [
     {
@@ -2603,9 +2699,11 @@ window.COURSES = {
    },
    "open_schedule": [],
    "closed_days": {
-    "v": "확인 중",
-    "days": [],
-    "src": ""
+    "v": "매주 월요일",
+    "days": [
+     1
+    ],
+    "src": "https://www.uic.or.kr/ulsanpark/introduction/intro02_2.do"
    },
    "season_closed": {
     "v": "확인 중",
@@ -2632,6 +2730,16 @@ window.COURSES = {
      "kind": "정보 추가",
      "text": "울산대공원 파크골프장 추가",
      "src": "https://www.uic.or.kr/ulsanpark/institution/institution07.do"
+    },
+    {
+     "date": "2026-12-23",
+     "category": "정기 휴장일",
+     "kind": "새로 확인",
+     "field": "정기 휴장일",
+     "before": "확인 중",
+     "after": "매주 월요일",
+     "text": "정기 휴장일 새로 확인",
+     "src": "https://www.uic.or.kr/ulsanpark/introduction/intro02_2.do"
     }
    ],
    "memo": "1~6월·9~12월은 09:30, 13:00, 15:30 시작(3회). 7~8월은 07:10, 09:30, 13:00, 15:30 시작(4회).",
@@ -3237,7 +3345,7 @@ window.COURSES = {
      "src": "https://crs.donggu.ulsan.kr/park_golf/park_golf_facility_view.jsp?selItemKind=&mem_id=B0000025&item_id=G0000001"
     }
    ],
-   "memo": "4명이 1팀. 운영 5~10월 09:00, 14:00 / 11~2월 08:30, 13:30 시작.",
+   "memo": "4명이 1팀. 운영 5~10월 09:00, 14:00 / 11~2월 08:30, 13:30 시작. 설·추석·어린이날 대체공휴일에도 쉼(구 조례).",
    "province": "울산",
    "closures": [],
    "guide": {
