@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//parkcal.kr//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chuncheon-soyanggang-202612290900@parkcal.kr
+DTSTAMP:20261223T040106Z
+DTSTART:20261229T000000Z
+DTEND:20261229T003000Z
+SUMMARY:춘천 소양강 파크골프장 예약 여는 날
+DESCRIPTION:2027년 1월 5일(화)부터 이용분 (관외 첫 온라인 
+ 예약)\n공식 예약: https://rev.cuc.or.kr\n전화: 033-240-7150\n일
+ 정은 바뀔 수 있어요. https://parkcal.kr/courses/chuncheon-soyang
+ gang.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:춘천 소양강 파크골프장 예약 여는 날
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:춘천 소양강 파크골프장 예약 여는 날
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
